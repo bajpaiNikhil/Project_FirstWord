@@ -4,6 +4,14 @@ How fast and how safely can a ~22M-parameter model make a chat app feel instant?
 Experiment code for Article 1: a tiny classifier picks an instant "opening response"
 while the main LLM is still generating.
 
+<p align="center">
+  <img src="media/demo.gif" width="400" alt="The firstword app: a message is typed, its category appears on the pause, and an opening reply appears on send. Two messages match a category; the third gets No clear match.">
+</p>
+
+The Android app, fully offline. The category appears when you pause, and the opening reply when you send.
+On the last message the model isn't sure enough, so it says so instead of guessing.
+*Recorded on an emulator, so ignore the times on screen. On a real phone (Snapdragon 8+ Gen 1) the median is 10.7 ms while typing.*
+
 ## Setup
 ```
 python3 -m venv .venv && .venv/bin/pip install -e '.[dev]'
