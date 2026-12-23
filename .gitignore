@@ -34,3 +34,8 @@ work/*
 # Kept on this Mac only: article drafts and design notes
 /articles/
 /docs/
+
+# Kept on this Mac only: working notes and superseded runs
+/LAB_LOG.md
+/results/val_v1_raw/
+/work/clean/pilot2/
