@@ -1,0 +1,36 @@
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Editors, OS, assistant scratch
+.idea/
+.vscode/
+.DS_Store
+.superpowers/
+.claude/
+Claude outputs/
+
+# Secrets and signing keys
+.env
+.env.*
+*.jks
+*.keystore
+
+# Model weights: too big for git, rebuilt by the scripts (see README)
+*.pt
+*.pkl
+*.onnx
+
+# Intermediates: rebuilt by the stages.
+# Kept: the cleaned training data, and the subtopic list the generator used.
+work/*
+!work/clean/
+!work/subtopics.json
+
+# Kept on this Mac only: article drafts and design notes
+/articles/
+/docs/

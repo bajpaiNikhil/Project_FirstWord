@@ -1,0 +1,4 @@
+kind,text,true,opener,conf
+casual_or_wrong,need help with frozen bank account,card_trouble,urgent_security,0.908
+generic,spirit mastercard card was taken,urgent_security,fallback(generic),0.372
+generic,i need you to act swiftly and freeze all activity on my capital one checking,urgent_security,fallback(generic),0.666

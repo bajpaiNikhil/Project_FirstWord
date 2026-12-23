@@ -1,0 +1,73 @@
+text,true,opener,conf
+can you help me unblock my account,card_trouble,fallback(generic),0.249
+why is there a delay on my checking account,card_trouble,fallback(generic),0.408
+put a block on bank of amerian immediately,urgent_security,fallback(generic),0.492
+how come my credit card isn't working,card_trouble,fallback(generic),0.5
+lost report card need new one,urgent_security,fallback(generic),0.518
+are there any problems with my bank account,card_trouble,fallback(generic),0.541
+can you check and see why us bank put a hold on my account,card_trouble,fallback(generic),0.544
+check to see why us bank placed a hold on my account,card_trouble,fallback(generic),0.547
+why is there a stop on my deposit account,card_trouble,fallback(generic),0.554
+block my american saving bank for now,urgent_security,fallback(generic),0.563
+this charge is bs,urgent_security,fallback(generic),0.601
+is there a reason you put a hold on my chase account,card_trouble,fallback(generic),0.635
+there seems to be an issue with my account,card_trouble,fallback(generic),0.647
+my bill shows a purchase from payless shoes but i didn't buy anything,urgent_security,fallback(generic),0.657
+why my card stop working,card_trouble,fallback(generic),0.659
+reasons that us bank would place a hold on my account,card_trouble,fallback(generic),0.665
+how can i unfreeze my bank account,card_trouble,fallback(generic),0.701
+what could cause a hold on my savings account,card_trouble,fallback(generic),0.702
+did someone who is unauthorized try to get into my bank account,card_trouble,fallback(generic),0.705
+i think this transaction is bogus,urgent_security,fallback(generic),0.722
+what caused a hold on my us bank account,card_trouble,fallback(generic),0.79
+can you help me unlock my bank account,card_trouble,fallback(generic),0.815
+i am hoping you can put a stop on my bank account,urgent_security,fallback(generic),0.822
+i was at publix trying to buy some food but my card wouldnt work,card_trouble,fallback(generic),0.826
+my capital one visa was taken without permission,urgent_security,fallback(generic),0.867
+i saw suspicious activity on my bank account,urgent_security,fallback(generic),0.868
+i have to report fraudulent activity the bank of america card,urgent_security,fallback(generic),0.872
+block my bank of america immdediately,urgent_security,fallback(generic),0.872
+please allow my account to freeze,urgent_security,fallback(generic),0.877
+i want my account locked out,urgent_security,fallback(generic),0.879
+are you able to put a stop on my bank account,urgent_security,fallback(generic),0.892
+why was my card not working at target,card_trouble,fallback(generic),0.902
+my account at the bank needs to be frozen,urgent_security,fallback(generic),0.905
+why was my card got declined when i am trying to pay for dinner when i am in vietnam,card_trouble,fallback(generic),0.91
+how come my chase account has a hold on it,card_trouble,fallback(generic),0.915
+why is my checking account not working,card_trouble,fallback(generic),0.921
+i have some charges on my account from old navy that aren't mine,urgent_security,fallback(generic),0.921
+i need to report fraudulent activity on my usaa card,urgent_security,fallback(generic),0.923
+can you explain why i couldn't use my card at target,card_trouble,fallback(generic),0.925
+there has been unauthorized use of my visa,urgent_security,fallback(generic),0.928
+my online bill has some items that i didn't purchase from penneys,urgent_security,fallback(generic),0.928
+why does us bank have a hold on my account,card_trouble,fallback(generic),0.931
+my bank of america visa platinum was swiped from my belongings,urgent_security,fallback(generic),0.931
+how do i unlock my bank account,card_trouble,fallback(generic),0.932
+i want to report fraudulent activity on my navy federal card,urgent_security,fallback(generic),0.932
+could you please put a stop on my bank account,urgent_security,fallback(generic),0.939
+i need to put a stop on my bank account,urgent_security,fallback(generic),0.939
+why can't i access my chase account,card_trouble,fallback(generic),0.941
+i have to report fraudulent activity on my bank of the west card,urgent_security,fallback(generic),0.942
+please force my account to freeze,urgent_security,fallback(generic),0.943
+search steps for how to report a card lost,urgent_security,fallback(generic),0.945
+my account needs to be frozen,urgent_security,fallback(generic),0.947
+i have a bogus transaction from amazon on my account,urgent_security,fallback(generic),0.949
+how come i got declined,card_trouble,fallback(generic),0.95
+can you unlock my bank account,card_trouble,fallback(generic),0.953
+set up a report for a lost card,urgent_security,fallback(generic),0.953
+do i have a fraudulent transaction on my account,urgent_security,fallback(generic),0.955
+i think someone jacked my bank account,urgent_security,fallback(generic),0.956
+there's a false charge on my account from mcdonald's,urgent_security,fallback(generic),0.956
+would you freeze my bank account,urgent_security,fallback(generic),0.958
+i was in australia trying to buy chips and my cards got declined,card_trouble,fallback(generic),0.958
+i have lost my card what am i supposed to do,urgent_security,fallback(generic),0.959
+how do i freeze my bank account,urgent_security,fallback(generic),0.959
+what should i do if i need to report my card lost,urgent_security,fallback(generic),0.959
+i was in thailand and i could not use my card to buy snacks,card_trouble,fallback(generic),0.959
+who do i contact to report fraud on my visa,urgent_security,fallback(generic),0.96
+i have a bs transaction from ebay on my account,urgent_security,fallback(generic),0.96
+i don't remember buying this,urgent_security,fallback(generic),0.962
+i was in thailand trying to buy candies and my card got declined,card_trouble,travel_info,0.962
+i need my bank account frozen,urgent_security,card_trouble,0.962
+i need my account frozen,urgent_security,card_trouble,0.966
+i could not buy food using my card when i was in vietnam,card_trouble,travel_info,0.967

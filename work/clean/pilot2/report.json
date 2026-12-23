@@ -1,0 +1,87 @@
+{
+ "steps": [
+  {
+   "rule": "0 raw rows",
+   "before": 176,
+   "after": 176,
+   "dropped": 0
+  },
+  {
+   "rule": "1 normalise (rows changed)",
+   "before": 176,
+   "after": 176,
+   "dropped": 0,
+   "rows_changed": 0
+  },
+  {
+   "rule": "2 bad shape",
+   "before": 176,
+   "after": 176,
+   "dropped": 0,
+   "by_reason": {}
+  },
+  {
+   "rule": "3 near-copy of CLINC val/test (>=.80)",
+   "before": 176,
+   "after": 174,
+   "dropped": 2
+  },
+  {
+   "rule": "4 text under >1 intent (drop all)",
+   "before": 174,
+   "after": 174,
+   "dropped": 0,
+   "conflicting_texts": 0,
+   "of_which_across_groups": 0
+  },
+  {
+   "rule": "5 exact dedup",
+   "before": 174,
+   "after": 173,
+   "dropped": 1
+  },
+  {
+   "rule": "6 near-dup in intent (>=.85)",
+   "before": 173,
+   "after": 173,
+   "dropped": 0
+  },
+  {
+   "rule": "7 cap 50/intent + short top-up",
+   "before": 173,
+   "after": 150,
+   "dropped": 23,
+   "short_rows_added": 0
+  },
+  {
+   "rule": "8 TF-IDF+LR disagreement (p>=0.7)",
+   "before": 150,
+   "after": 150,
+   "dropped": 0
+  }
+ ],
+ "near_miss": {
+  "near_miss_rows": 28,
+  "near_miss_pred_as_lookalike": 0.0,
+  "near_miss_pred_not_target": 0.17857142857142858,
+  "normal_rows_pred_not_target": 0.00819672131147541
+ },
+ "final": {
+  "rows": 150,
+  "per_group": {
+   "account_lookup": 50,
+   "car_help": 50,
+   "leave": 50
+  },
+  "per_style": {
+   "short": 28,
+   "casual": 28,
+   "polite": 24,
+   "long": 15,
+   "command": 27,
+   "indian": 28
+  },
+  "short_share": 0.12666666666666668,
+  "per_intent_min": 50
+ }
+}

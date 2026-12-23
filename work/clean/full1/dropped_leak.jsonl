@@ -1,0 +1,73 @@
+{"intent": "change_ai_name", "text": "what should i call you"}
+{"intent": "change_speed", "text": "go faster"}
+{"intent": "change_speed", "text": "Talk faster."}
+{"intent": "change_speed", "text": "Speak more quickly."}
+{"intent": "credit_limit", "text": "what is my credit card spending limit"}
+{"intent": "credit_limit_change", "text": "increase my credit limit asap"}
+{"intent": "credit_score", "text": "What's my current credit rating?"}
+{"intent": "current_location", "text": "Where am I"}
+{"intent": "current_location", "text": "Where am I?"}
+{"intent": "current_location", "text": "where am I"}
+{"intent": "date", "text": "what's the date today"}
+{"intent": "date", "text": "tell me today's date"}
+{"intent": "direct_deposit", "text": "set up direct deposit"}
+{"intent": "direct_deposit", "text": "set up direct deposit"}
+{"intent": "direct_deposit", "text": "set up direct deposit"}
+{"intent": "exchange_rate", "text": "What's the current exchange rate between USD and EUR?"}
+{"intent": "find_phone", "text": "where's my phone"}
+{"intent": "gas_type", "text": "How often should I change oil"}
+{"intent": "goodbye", "text": "bye"}
+{"intent": "goodbye", "text": "goodbye"}
+{"intent": "goodbye", "text": "bye"}
+{"intent": "goodbye", "text": "see ya"}
+{"intent": "greeting", "text": "hello"}
+{"intent": "greeting", "text": "hey what's up"}
+{"intent": "greeting", "text": "Hi"}
+{"intent": "greeting", "text": "Hello"}
+{"intent": "greeting", "text": "Hey there"}
+{"intent": "greeting", "text": "hi"}
+{"intent": "greeting", "text": "hey"}
+{"intent": "greeting", "text": "hello"}
+{"intent": "how_old_are_you", "text": "how old are you"}
+{"intent": "how_old_are_you", "text": "how many years have you been active"}
+{"intent": "how_old_are_you", "text": "how old are you"}
+{"intent": "last_maintenance", "text": "when was the last time my car got serviced"}
+{"intent": "lost_luggage", "text": "Where is my luggage"}
+{"intent": "maybe", "text": "not sure"}
+{"intent": "maybe", "text": "undecided"}
+{"intent": "maybe", "text": "not sure"}
+{"intent": "meeting_schedule", "text": "cancel"}
+{"intent": "next_song", "text": "next track"}
+{"intent": "next_song", "text": "next song"}
+{"intent": "next_song", "text": "play the next one"}
+{"intent": "next_song", "text": "Skip to the next track"}
+{"intent": "next_song", "text": "Play the next one"}
+{"intent": "next_song", "text": "next track"}
+{"intent": "next_song", "text": "next song"}
+{"intent": "next_song", "text": "Next track"}
+{"intent": "no", "text": "stop it"}
+{"intent": "payday", "text": "when do i get my next check"}
+{"intent": "shopping_list", "text": "shopping list"}
+{"intent": "shopping_list", "text": "tell me the items in my shopping list"}
+{"intent": "timezone", "text": "what time zone is london in"}
+{"intent": "user_name", "text": "my name"}
+{"intent": "user_name", "text": "what's my name"}
+{"intent": "user_name", "text": "My name?"}
+{"intent": "user_name", "text": "What's my name?"}
+{"intent": "user_name", "text": "Tell me my name"}
+{"intent": "user_name", "text": "my name"}
+{"intent": "user_name", "text": "What's my name on file?"}
+{"intent": "weather", "text": "current weather"}
+{"intent": "what_can_i_ask_you", "text": "how can you help"}
+{"intent": "what_is_your_name", "text": "what is your name"}
+{"intent": "what_is_your_name", "text": "what do i call you?"}
+{"intent": "what_is_your_name", "text": "What's your name?"}
+{"intent": "what_is_your_name", "text": "Your name please."}
+{"intent": "what_is_your_name", "text": "What should I call you?"}
+{"intent": "whisper_mode", "text": "whisper mode"}
+{"intent": "whisper_mode", "text": "hush"}
+{"intent": "whisper_mode", "text": "Enable whisper mode"}
+{"intent": "who_do_you_work_for", "text": "who made you"}
+{"intent": "who_made_you", "text": "Who programmed you?"}
+{"intent": "who_made_you", "text": "who made you"}
+{"intent": "who_made_you", "text": "Who made you?"}

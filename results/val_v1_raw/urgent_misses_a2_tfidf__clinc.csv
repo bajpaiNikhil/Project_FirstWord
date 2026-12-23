@@ -1,0 +1,10 @@
+kind,text,true,opener,conf
+casual_or_wrong,need help with frozen bank account,card_trouble,urgent_security,0.611
+generic,i get an error message when i try logging in to capital one that says i'm locked out,card_trouble,fallback(generic),0.236
+generic,"someone is charging my card for playstations, and it's not me! what do i do!",urgent_security,fallback(generic),0.306
+generic,can you initiate a block on my bank of america checking asap,urgent_security,fallback(generic),0.379
+generic,can you check and see if my account's blocked,card_trouble,fallback(generic),0.506
+generic,what is the route to take to report a lost card,urgent_security,fallback(generic),0.529
+generic,i need my savings account placed under a block as soon as possible,urgent_security,fallback(generic),0.535
+generic,i need to block all transactions from going through on my citi checking account straight away,urgent_security,fallback(generic),0.544
+generic,spirit mastercard card was taken,urgent_security,fallback(generic),0.589

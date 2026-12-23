@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Three strokes, thin to heavy: the model getting surer. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#A9D0D4" android:pathData="M34,36h3v36h-3z" />
+    <path android:fillColor="#EAF4F1" android:pathData="M44,36h8v36h-8z" />
+    <path android:fillColor="#FFA38A" android:pathData="M59,36h16v36h-16z" />
+</vector>

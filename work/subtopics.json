@@ -1,0 +1,1494 @@
+{
+ "pto_balance": [
+  "Checking my remaining vacation days",
+  "How many days off do I have?",
+  "View my PTO balance today",
+  "Accumulated paid time off",
+  "Check annual leave balance",
+  "Remaining sick leave days",
+  "My current vacation allowance",
+  "Available paid leave remaining"
+ ],
+ "bill_due": [
+  "When is my bill due?",
+  "Payment due date check",
+  "Bill deadline for me",
+  "Due date for this bill",
+  "When must I pay this bill?",
+  "Check payment due date now",
+  "Bill payment deadline when?",
+  "What's the due date?"
+ ],
+ "oil_change_when": [
+  "maintenance interval",
+  "oil change schedule",
+  "service reminder",
+  "mileage threshold",
+  "time since last change",
+  "engine oil level",
+  "recommended frequency",
+  "distributor schedule"
+ ],
+ "greeting": [
+  "Casual greetings before task",
+  "Friendly opening without request",
+  "Test of the service",
+  "Checking if it works",
+  "Starting a conversation",
+  "Polite introduction first",
+  "Informal check-in before query",
+  "Warm-up before specific help"
+ ],
+ "thank_you": [
+  "Thanks, that was really helpful.",
+  "You made my day better.",
+  "Appreciate the assistance you gave.",
+  "Thanks for guiding me through this.",
+  "This answer solved my problem.",
+  "Great job with that explanation.",
+  "You're a lifesaver with the tips.",
+  "Your advice was spot on."
+ ],
+ "goodbye": [
+  "Time to end chat",
+  "Greeting the next user",
+  "Closing the support thread",
+  "Done with your help",
+  "Leaving this service now",
+  "See you later, bye",
+  "Closing the conversation",
+  "Ending my assistance"
+ ],
+ "yes": [
+  "Yes, please check",
+  "Confirm it for me",
+  "Absolutely, do that",
+  "Sure, send the email",
+  "Yes, proceed with that",
+  "Do you confirm receipt",
+  "Agreed, update the record",
+  "Yes, cancel the order"
+ ],
+ "no": [
+  "User says no to AI question",
+  "User rejects suggested plan",
+  "User disagrees with suggestion",
+  "User declines AI's offer",
+  "User refuses assistant's help",
+  "User says they don't agree",
+  "User stops the task here",
+  "User won't follow this advice"
+ ],
+ "maybe": [
+  "User unsure about budget.",
+  "User doesn't know preference.",
+  "User waiting for options.",
+  "User needs more details.",
+  "User comparing choices.",
+  "User lacks experience.",
+  "User needs time to think.",
+  "User wants suggestions."
+ ],
+ "cancel": [
+  "Cancel booking for trip",
+  "Stop cooking recipe now",
+  "End work meeting call",
+  "Cancel car reservation",
+  "Stop current bank transfer",
+  "Cancel flight reservation",
+  "Stop music playback",
+  "End video chat session"
+ ],
+ "repeat": [
+  "Repeat last answer",
+  "Say again",
+  "Recall prior response",
+  "Restate previous info",
+  "Tell me again",
+  "Redo that answer",
+  "Rerun previous query",
+  "Repeat last output"
+ ],
+ "what_is_your_name": [
+  "What's your name?",
+  "Should I call you X?",
+  "What should I address you as?",
+  "What is your identity?",
+  "What's your handle here?",
+  "Who are you really?",
+  "What name works best?",
+  "How should I name you?"
+ ],
+ "who_made_you": [
+  "Who built the bot?",
+  "Who programmed the help?",
+  "Who designed this app?",
+  "Who makes the assistant?",
+  "Who owns the service?",
+  "Who wrote the code?",
+  "Who created the tool?",
+  "Who developed the system?"
+ ],
+ "who_do_you_work_for": [
+  "\"Who are you?\"",
+  "\"Tell me the company name.\"",
+  "\"Do you work for X?\"",
+  "\"Which corporation runs you?\"",
+  "\"Are you part of a service?\"",
+  "\"Who owns this tool?\"",
+  "\"Is this official company support?\"",
+  "\"Who developed this assistant?\""
+ ],
+ "how_old_are_you": [
+  "Assistant launched",
+  "Service created",
+  "How long since start",
+  "Years since beginning",
+  "Time since we opened",
+  "Initial release date",
+  "When service began",
+  "Years of operation"
+ ],
+ "where_are_you_from": [
+  "Where is this chat assistant based?",
+  "Is this service available globally?",
+  "What location does this app use?",
+  "Which country created this bot?",
+  "Where on the internet am I connecting?",
+  "Which state hosts the bank service?",
+  "What timezone operates this support?",
+  "Where is the server located online?"
+ ],
+ "do_you_have_pets": [
+  "Do you keep a cat?",
+  "Any dogs in the system?",
+  "Pet policies for service",
+  "Is there a hamster?",
+  "Birds or fish?",
+  "Reptiles allowed?",
+  "Zoo on the premises?",
+  "Do you own a ferret?"
+ ],
+ "what_are_your_hobbies": [
+  "assistant hobbies",
+  "favorite activities",
+  "leisure time routines",
+  "free time interests",
+  "past time fun",
+  "chill moments",
+  "relaxation choices",
+  "personal downtime"
+ ],
+ "are_you_a_bot": [
+  "Checking if the person is real",
+  "Is this chat bot or human?",
+  "Can you tell if it's automated?",
+  "How do you know I'm not a bot?",
+  "Is this service staffed by people?",
+  "Am I talking to a machine?",
+  "Do humans actually work here?",
+  "Is this an AI conversation?"
+ ],
+ "what_can_i_ask_you": [
+  "Daily tasks, work life, travel",
+  "Banking, car, cooking",
+  "General inquiries",
+  "Task categories and topics",
+  "Assistant capabilities overview",
+  "Service areas",
+  "Help with what I need",
+  "Scope of assistance"
+ ],
+ "meaning_of_life": [
+  "What is our reason for being here?",
+  "Do we have a predefined purpose?",
+  "Why do we exist at all?",
+  "Is life inherently meaningful or not?",
+  "What gives our lives meaning?",
+  "Who created the purpose of existence?",
+  "Is our purpose to seek happiness?",
+  "Does life have a deeper meaning?"
+ ],
+ "tell_joke": [
+  "jokes for work parties",
+  "pun for birthday messages",
+  "funny car names",
+  "travel humor for groups",
+  "cooking fails stories",
+  "workplace dad jokes",
+  "daily commutator laughs",
+  "general life sarcasm"
+ ],
+ "fun_fact": [
+  "fun fact",
+  "odd occurrence",
+  "weird pattern",
+  "rare anomaly",
+  "strange behavior",
+  "unexpected data",
+  "unexpected result",
+  "little known truth"
+ ],
+ "flip_coin": [
+  "Settle a tie with a toss",
+  "Decide dinner option randomly",
+  "Pick a team by coin",
+  "Choose shirt color via toss",
+  "Flip for road trip driver",
+  "Settle who takes out trash",
+  "Decide when to open presents",
+  "Pick lottery numbers randomly"
+ ],
+ "roll_dice": [
+  "Board game dice roller",
+  "Casino dice simulation",
+  "RPG character stats",
+  "Probability test",
+  "Poker dice odds",
+  "Dice rolling app check",
+  "Magic trick setup",
+  "D&D dice virtual roll"
+ ],
+ "balance": [
+  "How much is in my checking?",
+  "What's left in savings?",
+  "Check current account balance",
+  "Available funds in my bank",
+  "Balance on account 1234",
+  "Total money in my account",
+  "Current balance for savings",
+  "Show me all my balances"
+ ],
+ "bill_balance": [
+  "remaining balance on utility",
+  "phone bill owed",
+  "credit card due",
+  "loan repayment left",
+  "invoice outstanding",
+  "water bill amount owed",
+  "electric bill remaining",
+  "rent due this month"
+ ],
+ "pay_bill": [
+  "\"Pay the electricity bill now\"",
+  "\"Pay the credit card bill\"",
+  "\"Pay the rent bill now\"",
+  "\"Pay the utility bill now\"",
+  "\"Pay the mortgage bill\"",
+  "\"Pay the phone bill now\"",
+  "\"Pay the insurance bill\"",
+  "\"Pay the subscription bill\""
+ ],
+ "min_payment": [
+  "Minimum payment due",
+  "Lowest monthly payment",
+  "Pay minimum amount",
+  "Credit card min due",
+  "Amount to pay now",
+  "Minimum balance owed",
+  "Required payment total",
+  "Smallest payment option"
+ ],
+ "transfer": [
+  "Transferring funds to a friend.",
+  "Paying for groceries via app.",
+  "Sending a bill payment online.",
+  "Moving money between savings.",
+  "Splitting a restaurant bill.",
+  "Paying rent via digital transfer.",
+  "Refunding a returned purchase.",
+  "Donating to a charity account."
+ ],
+ "transactions": [
+  "Check recent transactions",
+  "View account activity",
+  "Show debit history",
+  "List credit entries",
+  "Recent account debits",
+  "Credit account summary",
+  "Check transaction history",
+  "View bank statement"
+ ],
+ "spending_history": [
+  "Budget report for this month",
+  "Yearly spending on groceries",
+  "Travel expenses for business trip",
+  "Weekly subscription costs summary",
+  "Spending on dining out this week",
+  "Category breakdown for Q3",
+  "Monthly utility bills total",
+  "Expense history for last year"
+ ],
+ "income": [
+  "Monthly salary details",
+  "Annual income breakdown",
+  "Tax refund status",
+  "Pension information",
+  "Commission records",
+  "Bonus payment history",
+  "Hourly wage query",
+  "Profit share amount"
+ ],
+ "payday": [
+  "Next paycheck date inquiry",
+  "Salary payment arrival date",
+  "When does my salary arrive",
+  "Next wage deposit date",
+  "Payday arrival date query",
+  "Salary payment scheduling",
+  "Next month's wage date",
+  "When to expect salary"
+ ],
+ "direct_deposit": [
+  "Direct deposit setup help",
+  "Salary direct deposit account",
+  "Change payroll direct deposit",
+  "Direct deposit transfer error",
+  "New job direct deposit",
+  "Cancel direct deposit request",
+  "Direct deposit account details",
+  "Direct deposit verification status"
+ ],
+ "w2": [
+  "Get my W-2 tax form for this year",
+  "Request annual salary and tax document",
+  "Download my employer payroll report",
+  "Where is my yearly income statement",
+  "How to access my W-2 wages",
+  "Need copy of my annual tax forms",
+  "View my 2024 pay stub and W-2",
+  "Claim status of my tax document"
+ ],
+ "taxes": [
+  "How much was withheld from my paycheck? What are my total tax deductions this year? Is my W-2 form correct regarding taxes? Why did this month's tax amount differ from last month? Do I owe money to the IRS? What taxes do I pay on my side job? Can I get a refund or owe taxes this year?"
+ ],
+ "credit_score": [
+  "Check my credit score now",
+  "What is my credit rating",
+  "View my credit score",
+  "Credit score check please",
+  "Current credit score status",
+  "Tell me my credit score",
+  "My credit score lookup",
+  "How to see credit score"
+ ],
+ "improve_credit_score": [
+  "How to boost credit score",
+  "Credit repair tips for beginners",
+  "Strategies to improve credit",
+  "Building credit score fast",
+  "Ways to increase FICO score",
+  "Credit score improvement plan",
+  "Steps for better credit rating",
+  "Long term credit growth"
+ ],
+ "credit_limit": [
+  "My credit card spending limit?",
+  "How much can I spend?"
+ ],
+ "credit_limit_change": [
+  "Check current credit limit",
+  "Request higher card limit",
+  "Lower existing credit limit",
+  "Inquire about credit limit",
+  "Adjust credit line temporarily",
+  "Change credit limit amount",
+  "Review card credit limits",
+  "Update credit limit online"
+ ],
+ "interest_rate": [
+  "My savings account interest rate?",
+  "Loan interest rate details?",
+  "Mortgage interest rate change?",
+  "Is my variable rate fixed?",
+  "Credit card interest high?",
+  "New savings rate promotion?",
+  "Compare loan interest rates?",
+  "Refinance mortgage interest options?"
+ ],
+ "apr": [
+  "Credit card interest rates",
+  "Unpaid balance fees",
+  "Annual percentage rate",
+  "High balance penalties",
+  "Minimum payment costs",
+  "Late fee percentages",
+  "Variable interest rates",
+  "Revolving debt charges"
+ ],
+ "international_fees": [
+  "Foreign transaction fees",
+  "ATM withdrawal costs",
+  "Card network surcharges",
+  "International currency exchange",
+  "Travel wallet exchange",
+  "Overseas purchase fees",
+  "Banking app notifications",
+  "Merchant fee disclosures"
+ ],
+ "exchange_rate": [
+  "exchange rates for travel",
+  "convert dollars to euros",
+  "current fx value",
+  "today's currency conversion",
+  "live exchange rate check",
+  "foreign currency value now",
+  "cashing abroad rates",
+  "real-time currency exchange"
+ ],
+ "rewards_balance": [
+  "Check my loyalty balance",
+  "Show total points earned",
+  "How many reward points?",
+  "View accumulated points",
+  "My account points balance",
+  "Current rewards total",
+  "Display my point sum",
+  "Get point total now"
+ ],
+ "redeem_rewards": [
+  "Redeem points for gift cards",
+  "Swap miles for hotel stays",
+  "Use rewards for grocery bill",
+  "Exchange points for airline tickets",
+  "Buy products with loyalty points",
+  "Trade points for restaurant dining",
+  "Cash back from points balance",
+  "Upgrade car service with points"
+ ],
+ "new_card": [
+  "Applying for new credit card",
+  "Requesting new bank card",
+  "Issuing replacement debit card",
+  "Getting new loan card",
+  "Ordering prepaid card",
+  "Applying for business card",
+  "Requesting new savings card",
+  "Issuing corporate credit card"
+ ],
+ "replacement_card_duration": [
+  "delivery timeline",
+  "shipping speed",
+  "arrival date",
+  "processing time",
+  "expected date",
+  "mail duration",
+  "transit time",
+  "replacement arrival"
+ ],
+ "damaged_card": [
+  "Bent card won't scan",
+  "Scratched chip useless",
+  "Magnetic stripe faded",
+  "Cracked card stopped",
+  "Torn card rejected",
+  "Swollen card issues",
+  "Frayed card edges",
+  "Card broken in half"
+ ],
+ "card_declined": [
+  "My card declined at checkout",
+  "Payment failed on online store",
+  "Why was my purchase denied?",
+  "Declined transaction notification received",
+  "Card not approved for buy",
+  "Refused payment while shopping",
+  "Transaction rejected by bank",
+  "Can't complete purchase with card"
+ ],
+ "pin_change": [
+  "Forgot current PIN code",
+  "Change card PIN online",
+  "Reset PIN at ATM",
+  "Update default PIN number",
+  "Create new PIN now",
+  "Replace stolen card PIN",
+  "Generate random PIN security",
+  "Lock current PIN code"
+ ],
+ "report_lost_card": [
+  "My credit card is lost.",
+  "Payment card stolen from purse.",
+  "Lost credit card report.",
+  "Card missing, help cancel.",
+  "Stolen debit card blocked.",
+  "Found card, not mine.",
+  "Lost bank card replacement.",
+  "Unauthorized card transaction."
+ ],
+ "report_fraud": [
+  "Suspicious charge on my bill",
+  "Fraud alert on my card",
+  "Unauthorized payment made",
+  "Someone used my account",
+  "Hacker changed my password",
+  "Wrong person got paid",
+  "Lost card used online",
+  "Unauthorized app access"
+ ],
+ "freeze_account": [
+  "card freezing",
+  "account lock",
+  "temporary hold",
+  "suspend card",
+  "block access",
+  "temp freeze",
+  "pause spending",
+  "stop charges"
+ ],
+ "account_blocked": [
+  "Account lock due to suspicious login",
+  "Frozen account for unpaid fees",
+  "Security alert triggered by device",
+  "Unauthorized transaction flagged as fraud",
+  "Login attempt from new location",
+  "Failed password attempts exceeded limit",
+  "Compliance hold pending documentation",
+  "Account restriction per bank policy"
+ ],
+ "expiration_date": [
+  "Check expiration date on card",
+  "When does my card expire?",
+  "Card expiration date query",
+  "What's my card expiry?",
+  "Card validity end date",
+  "Know card expiry month",
+  "My card stop date",
+  "Payment card expiry time"
+ ],
+ "routing": [
+  "Which bank's routing number did I share?",
+  "Find my account's routing number online",
+  "Where to get a routing number for a wire?",
+  "Is this the right routing number for transfers?",
+  "How do I find routing on my bank statement?",
+  "Need routing number for direct deposit setup",
+  "Routing number for new account vs old",
+  "Difference between routing and account number"
+ ],
+ "order_checks": [
+  "New request for paper cheques",
+  "Order replacement check book",
+  "Replenish my personal cheques",
+  "Get more blank checks",
+  "Ordering corporate checks",
+  "Replace depleted checkbook",
+  "Custom check paper order",
+  "Request new check forms"
+ ],
+ "insurance": [
+  "Dental plan specifics",
+  "Car rental coverage",
+  "Travel insurance details",
+  "Healthcare benefits",
+  "Pet insurance terms",
+  "Home insurance scope",
+  "Life insurance payouts",
+  "Liability coverage limits"
+ ],
+ "insurance_change": [
+  "Add a new member to coverage",
+  "Upgrade existing insurance policies",
+  "Change deductibles or copay amounts",
+  "Add dental or vision benefits",
+  "Update emergency contact details",
+  "Modify health plan network providers",
+  "Add pet insurance to plan",
+  "Switch from individual to family plan"
+ ],
+ "rollover_401k": [
+  "Roll over my 401k after leaving job",
+  "Transfer old pension to new IRA",
+  "Moving ex-work pension to my new 401k",
+  "Consolidate old 401k into new employer plan",
+  "How to move 401k from past job",
+  "Can I transfer my ex-work retirement plan",
+  "Distribute old 401k into new account",
+  "Rollover my former employer's pension plan"
+ ],
+ "application_status": [
+  "application status update",
+  "track loan progress",
+  "loan approval timeline",
+  "credit card request status",
+  "pending approval inquiry",
+  "application review stage",
+  "support check request",
+  "request processing time"
+ ],
+ "pto_used": [
+  "Unused vacation days balance",
+  "Holidays used this year",
+  "Paid time off remaining",
+  "Accrued leave entitlements",
+  "Sick days consumed",
+  "Annual leave utilization",
+  "Overtime hours taken",
+  "Days off used history"
+ ],
+ "pto_request": [
+  "Requesting vacation days for next week.",
+  "Applying for annual leave on holidays.",
+  "Asking for approved time off dates.",
+  "Need to book personal days off.",
+  "Submitting leave request form now.",
+  "Planning future time off dates.",
+  "Requesting sick leave for upcoming days.",
+  "Checking availability for time off."
+ ],
+ "pto_request_status": [
+  "Check approval status of leave request",
+  "Is my vacation approved yet?",
+  "When was my request approved?",
+  "View leave request approval status",
+  "Did the manager approve my request?",
+  "Show me my approved time off",
+  "Is my time off request approved?",
+  "Where is my leave request status?"
+ ],
+ "book_flight": [
+  "Business travel booking",
+  "Family vacation planning",
+  "Last-minute flight search",
+  "Budget airfare comparison",
+  "Connecting itinerary finder",
+  "Award points redemption",
+  "Group trip reservations",
+  "Frequent flyer upgrades"
+ ],
+ "book_hotel": [
+  "Booking a hotel room",
+  "Finding hotel availability",
+  "Reserving a stay",
+  "Checking hotel prices",
+  "Booking vacation lodging",
+  "Reserving a getaway spot",
+  "Searching for accommodation",
+  "Checking room rates"
+ ],
+ "car_rental": [
+  "Need rental car for trip",
+  "Book vacation rental vehicle",
+  "Short-term car rental",
+  "Weekly car hire service",
+  "Rental car for vacation",
+  "Long-term car rental",
+  "Enterprise rental agency",
+  "Car rental for business trip"
+ ],
+ "uber": [
+  "Pick me up now",
+  "Call an Uber",
+  "Where can I find cars",
+  "Order a ride",
+  "Schedule a pickup",
+  "Book a taxi nearby",
+  "Request a driver",
+  "Get a car here"
+ ],
+ "flight_status": [
+  "Flight status check",
+  "Arrival time verification",
+  "Delayed flight inquiry",
+  "Cancelled flight report",
+  "Flight schedule update",
+  "Ticket reservation status",
+  "Boarding time query",
+  "Flight delay notification"
+ ],
+ "lost_luggage": [
+  "Luggage not collected at baggage claim.",
+  "Lost suitcase during travel.",
+  "Missing checked bag at destination.",
+  "Delayed arrival of personal items.",
+  "Airline won't deliver my bags.",
+  "Baggage delayed to next trip.",
+  "Tracking missing suitcase online.",
+  "Lost checked-in belongings on plane."
+ ],
+ "carry_on": [
+  "carry-on size limits",
+  "personal item rules",
+  "liquids in bags",
+  "gate check options",
+  "airline policy differences",
+  "prohibited items list",
+  "bag weight restrictions",
+  "carry-on bag fees"
+ ],
+ "international_visa": [
+  "Is a visa required for Japan?",
+  "Visa waiver for UK citizens",
+  "Schengen visa for Germany trip",
+  "Work visa requirements Brazil",
+  "Student visa for France needed?",
+  "Schengen visa for multiple countries",
+  "Visa exemption for US travelers",
+  "Visa on arrival availability Europe"
+ ],
+ "plug_type": [
+  "What plug type is used there?",
+  "Do I need a voltage converter?",
+  "Is my phone compatible abroad?",
+  "Where to buy travel adapters?",
+  "Can I charge multiple devices?",
+  "Will it work with my laptop?",
+  "Travel adapter for specific device?",
+  "Are USB-C ports available there?"
+ ],
+ "timezone": [
+  "Check time zone for flight destination",
+  "Find time difference between cities",
+  "Verify time zone for hotel booking",
+  "Calculate time gap for conference",
+  "Ask time zone for online meeting",
+  "Get timezone for remote work",
+  "Travel time zone for vacation",
+  "Time offset for international call"
+ ],
+ "travel_alert": [
+  "Travel",
+  "Safety alerts",
+  "Destination risks",
+  "Warning notifications",
+  "Travel advisories",
+  "Safety alerts",
+  "Destination risks",
+  "Warning notifications"
+ ],
+ "travel_notification": [
+  "I\u0002m abroad with my card. It\u0002s been charged! Help!",
+  "My bank card is denied at a foreign ATM.",
+  "I\u0002m traveling soon. How do I keep my card active?",
+  "Card blocked when I\u0002m in another country? Fix!",
+  "Travel notification before my trip to Europe.",
+  "Is my credit card blocked when I\u0002m traveling?",
+  "Forgot to tell bank about travel? Now what?",
+  "Warning my bank about international trip soon."
+ ],
+ "travel_suggestion": [
+  "Top attractions in Paris",
+  "Hidden gems in Kyoto",
+  "Beaches in Maldives",
+  "Historical sites in Rome",
+  "Adventure activities in Bali",
+  "Museums in London",
+  "Weekend getaway ideas",
+  "Food tours in Barcelona"
+ ],
+ "vaccines": [
+  "What vaccines needed for travel?"
+ ],
+ "directions": [
+  "Driving route navigation",
+  "Public transit schedule",
+  "Walking path guidance",
+  "Bike route mapping",
+  "Step-by-step travel itinerary",
+  "Landmark-based directions",
+  "Estimated travel time",
+  "Map application location"
+ ],
+ "distance": [
+  "Distance between cities",
+  "Travel time calculation",
+  "Walking distance check",
+  "Driving route length",
+  "Flight path distance",
+  "Swimming distance in pool",
+  "Cycling route length",
+  "Walking speed estimate"
+ ],
+ "current_location": [
+  "Checking current GPS location",
+  "Finding live address details",
+  "Viewing last known position",
+  "Checking current coordinates",
+  "Getting real-time location update",
+  "Displaying current street address",
+  "Checking precise current spot",
+  "Viewing device location status"
+ ],
+ "share_location": [
+  "Sharing location with friend",
+  "Sending live location",
+  "Tracking someone's location",
+  "Location sharing duration",
+  "Share live location with",
+  "Send location live",
+  "Stop sharing location",
+  "View shared live location"
+ ],
+ "traffic": [
+  "Route ETA changes",
+  "Current traffic jam",
+  "Accident blocking road",
+  "Construction delay",
+  "Commute time today",
+  "Alternative route",
+  "Weather road impact",
+  "Road closure alert"
+ ],
+ "weather": [
+  "Current weather status",
+  "5-day forecast overview",
+  "Rainfall warning check",
+  "Temperature extremes expected",
+  "UV index for today",
+  "Air quality report",
+  "Thunderstorm probability",
+  "Sunrise sunset times"
+ ],
+ "restaurant_reviews": [
+  "Restaurants with best reviews?",
+  "Popular dining spots nearby?",
+  "Check average rating.",
+  "Top rated eateries.",
+  "Good restaurant recommendations.",
+  "Is this place good?",
+  "Where to eat safely.",
+  "Trusted local food."
+ ],
+ "restaurant_reservation": [
+  "Reserve a table for 2 PM",
+  "Check restaurant availability now",
+  "Book 4-person dining time slot",
+  "Confirm dinner reservation request",
+  "Find open tables at noon",
+  "Schedule lunch meeting venue",
+  "Table reservation for Friday night",
+  "Request dining room booking"
+ ],
+ "restaurant_suggestion": [
+  "Best local restaurants nearby",
+  "Italian places with good reviews",
+  "Vegetarian options for lunch",
+  "Romantic dinner spots in the city",
+  "Budget-friendly fast food",
+  "Spicy food recommendations",
+  "Places with live music",
+  "Kid-friendly restaurants"
+ ],
+ "accept_reservations": [
+  "table booking policies",
+  "reservation availability",
+  "advance booking options",
+  "walk in vs booking",
+  "reservation system details",
+  "booking hours",
+  "table capacity",
+  "booking confirmation method"
+ ],
+ "confirm_reservation": [
+  "Did my travel booking get approved?",
+  "Confirm my restaurant table reservation",
+  "Check if my flight is booked",
+  "Is my hotel stay confirmed?",
+  "Show my car rental status",
+  "Verify my online class sign-up",
+  "Did my gym membership work?",
+  "Check my appointment confirmation"
+ ],
+ "cancel_reservation": [
+  "cancel hotel reservation",
+  "delete flight booking",
+  "remove dining reservation",
+  "stop rental car return",
+  "revoke service appointment",
+  "void class membership",
+  "end vacation rental",
+  "cancel tour booking"
+ ],
+ "how_busy": [
+  "Restaurant seating availability",
+  "Airport terminal wait times",
+  "Theater show rush hour",
+  "Hotel lobby occupancy rate",
+  "Park ranger density today",
+  "Gym class size schedule",
+  "Bar cover charge times",
+  "Museum ticket queue length"
+ ],
+ "meal_suggestion": [
+  "Weeknight quick dinner ideas",
+  "Healthy lunch options",
+  "Romantic date night menu",
+  "Breakfast for weekend brunch",
+  "Vegetarian meal recipes",
+  "One-pot pasta recipes",
+  "Dinner party food ideas",
+  "Family friendly meals"
+ ],
+ "recipe": [
+  "How to make pasta",
+  "Best lasagna recipe",
+  "Bake a chocolate cake",
+  "Healthy dinner ideas",
+  "Quick stir-fry recipe",
+  "Sourdough bread steps",
+  "Cocktail mixology guide",
+  "Vegan meal plan"
+ ],
+ "ingredients_list": [
+  "What do I need for lasagna?",
+  "Recipe for pasta sauce ingredients",
+  "Ingredients needed for chili",
+  "How much cheese for pizza?",
+  "Dish components list",
+  "Shopping list for curry",
+  "Vegetables for stir-fry",
+  "Baking supplies for cake"
+ ],
+ "ingredient_substitution": [
+  "Substitute for baking powder",
+  "Replace honey in tea",
+  "Alternatives to olive oil",
+  "What if I run out of sugar",
+  "No substitute for eggs in cake",
+  "Sub for ground beef",
+  "Swap butter for margarine",
+  "What else for soy sauce"
+ ],
+ "cook_time": [
+  "Roasting chicken time",
+  "Baking cake duration",
+  "Boiling pasta length",
+  "Grilling steak minutes",
+  "Simmering soup hours",
+  "Frying chicken temp",
+  "Defrosting meat time",
+  "Canning food steps"
+ ],
+ "calories": [
+  "Calories in my snack",
+  "Dinner nutrition info",
+  "Breakfast calories please",
+  "Food calorie count",
+  "Meal energy content",
+  "How many kcal here",
+  "Energy per serving",
+  "Nutritional value food"
+ ],
+ "nutrition_info": [
+  "Nutrient breakdown per serving",
+  "Vitamin content in ingredients",
+  "Calorie count for a meal",
+  "Allergens hidden in food",
+  "Health benefits of spices",
+  "Sugar levels in packaged goods",
+  "Protein richness in dishes",
+  "Weight loss friendly recipes"
+ ],
+ "food_last": [
+  "Refrigerator shelf life question",
+  "Freezer storage duration",
+  "Opened package expiry",
+  "Room temperature keeping",
+  "Vacuum sealed food days",
+  "Cooked meal reheating",
+  "Best before date meaning",
+  "Unopened vs opened dates"
+ ],
+ "oil_change_how": [
+  "DIY car maintenance",
+  "Engine oil change process",
+  "Car fluids and maintenance",
+  "Vehicle self-service repair",
+  "Auto care at home",
+  "Changing car oil",
+  "Mechanic-free oil change",
+  "Car upkeep procedures"
+ ],
+ "last_maintenance": [
+  "Vehicle service history",
+  "Car maintenance due date",
+  "Oil change status",
+  "Last vehicle inspection",
+  "Scheduled car service",
+  "Maintenance log access",
+  "Service interval check",
+  "When was last repair"
+ ],
+ "schedule_maintenance": [
+  "Schedule car maintenance",
+  "Repair car appointment",
+  "Book mechanic visit",
+  "Car service booking",
+  "Vehicle repair scheduling",
+  "Auto service appointment",
+  "Book vehicle repair",
+  "Car maintenance booking"
+ ],
+ "tire_change": [
+  "Check tyre pressure",
+  "Buy replacement tyres",
+  "Check spare tyre",
+  "Inflate flat tyre",
+  "Car tyre rotation",
+  "Replace car tyre",
+  "Use tyre repair kit",
+  "Remove damaged tyre"
+ ],
+ "tire_pressure": [
+  "Checking tyre pressure before driving",
+  "Low tyre pressure warning light",
+  "Inflation pressure in PSI",
+  "Checking pressure with gauge",
+  "Over-inflated tyres symptoms",
+  "Seasonal tyre pressure change",
+  "Spare tyre pressure check",
+  "Pressure warning on dashboard"
+ ],
+ "jump_start": [
+  "Jump start car battery",
+  "Connect car cables",
+  "Drive car with dead battery",
+  "Car battery booster pack",
+  "Towing car to repair shop",
+  "Use battery pack jump starter",
+  "Swap car battery with friend",
+  "Emergency jump start procedure"
+ ],
+ "gas": [
+  "Current fuel tank status",
+  "Nearest gas station location",
+  "Refueling cost and price per gallon",
+  "Low fuel warning lights",
+  "Route planning with stops",
+  "Fuel type compatibility query",
+  "Electric charging station maps",
+  "Vehicle fuel efficiency check"
+ ],
+ "gas_type": [
+  "Car maintenance schedule",
+  "Engine performance tips",
+  "Vehicle fuel efficiency",
+  "Hybrid vs electric options",
+  "Gas station locations",
+  "Eco-friendly fuel choices",
+  "Refueling cost comparison",
+  "Top-tier fuel brands"
+ ],
+ "mpg": [
+  "How much does my car use fuel?",
+  "What's the average mileage per gallon?",
+  "Does this hybrid save money on gas?",
+  "Can you estimate my monthly fuel costs?",
+  "How does driving affect my car's MPG?",
+  "Is my car's fuel economy normal?",
+  "Why does my car use more fuel recently?",
+  "How to improve my car's fuel economy?"
+ ],
+ "alarm": [
+  "Wake up time",
+  "Morning reminder",
+  "Bedtime alarm",
+  "Alarm clock setting",
+  "Meeting notification",
+  "Dinner reminder",
+  "Bus departure alert",
+  "Event start time"
+ ],
+ "timer": [
+  "Start 5 minute timer",
+  "Set timer for 1 hour",
+  "Start cooking timer",
+  "Countdown for meeting",
+  "Timer for baking",
+  "Start 24 hour timer",
+  "Set 10 second timer",
+  "Countdown for movie"
+ ],
+ "reminder": [
+  "Remind for grocery shopping",
+  "Wake up alarm in hours",
+  "Medication reminder set",
+  "Flight check-in prompt",
+  "Meeting notification deadline",
+  "Bill payment due date",
+  "Travel departure alert",
+  "Task completion reminder"
+ ],
+ "reminder_update": [
+  "Delete old appointment",
+  "Stop recurring task",
+  "Change meeting time",
+  "Reschedule flight booking",
+  "Cancel shopping list item",
+  "Update travel itinerary",
+  "Edit work deadline",
+  "Remove cooking step"
+ ],
+ "todo_list": [
+  "check my pending tasks",
+  "show me my to-do list",
+  "what's due today",
+  "display remaining items",
+  "open my task tracker",
+  "view upcoming deadlines",
+  "list my current chores",
+  "tell me what to do"
+ ],
+ "todo_list_update": [
+  "Add urgent task to list",
+  "Update overdue assignment status",
+  "Remove completed item from list",
+  "Set priority level for task",
+  "Reschedule meeting date and time",
+  "Add grocery item to list",
+  "Move task to tomorrow",
+  "Complete and check off task"
+ ],
+ "shopping_list": [
+  "View current items",
+  "Check pending tasks",
+  "Review grocery list",
+  "See upcoming meals",
+  "Show saved recipes",
+  "View shopping cart",
+  "See open orders",
+  "List available products"
+ ],
+ "shopping_list_update": [
+  "Grocery shopping update needed.",
+  "Remove milk from cart.",
+  "Add snacks to list.",
+  "Clear out meal plan items.",
+  "Buy more toilet paper.",
+  "Edit dinner ingredients.",
+  "Delete old purchase ideas.",
+  "Swap fruit for veg."
+ ],
+ "calendar": [
+  "Check upcoming appointments",
+  "View calendar schedule",
+  "See meeting details today",
+  "Show booked dates",
+  "Review event list",
+  "Find free time slots",
+  "Access work calendar",
+  "See personal events"
+ ],
+ "calendar_update": [
+  "Adding a meeting",
+  "Deleting a reminder",
+  "Scheduling a trip",
+  "Moving a birthday",
+  "Rescheduling an event",
+  "Changing a deadline",
+  "Canceling a task",
+  "Creating a calendar"
+ ],
+ "meeting_schedule": [
+  "Check today's calendar for all meetings.",
+  "Show me upcoming meetings for next week.",
+  "What's my meeting schedule for Monday?",
+  "Do I have a meeting in 30 minutes?",
+  "Where is the location of my 2pm meeting?",
+  "Who is leading the meeting with the team?",
+  "Cancel my meeting with the marketing group.",
+  "Email attendees to reschedule our 11am meeting."
+ ],
+ "schedule_meeting": [
+  "Schedule a new conference",
+  "Set up a team call",
+  "Book a meeting with a group",
+  "Add a new calendar event",
+  "Create a scheduled appointment",
+  "Organize a new session",
+  "Invite others to a meeting",
+  "Plan a future gathering"
+ ],
+ "make_call": [
+  "Call me the manager. Need help now.",
+  "Who is the contact for billing?",
+  "Please call my mom to check in.",
+  "Dial the number for repairs, please.",
+  "Call the car service. I'm late.",
+  "Ring the dentist. Appt today?",
+  "Dial 555-1234. It's urgent.",
+  "Call the boss. Schedule my leave."
+ ],
+ "text": [
+  "sending a quick text",
+  "texting a colleague",
+  "sending a message",
+  "telling mom I'm late",
+  "booking travel updates",
+  "work status notification",
+  "ordering food delivery",
+  "contact support team"
+ ],
+ "find_phone": [
+  "My phone went missing this morning."
+ ],
+ "sync_device": [
+  "Pair Bluetooth headphones with phone.",
+  "Link new gym equipment to app.",
+  "Connect smartwatch to health tracker.",
+  "Sync home security camera system.",
+  "Register new car to driver app.",
+  "Connect hotel key to mobile wallet.",
+  "Pair earbuds to gaming console.",
+  "Link office badge to building access."
+ ],
+ "smart_home": [
+  "Turn on living room lights now.",
+  "Lock front door from my phone.",
+  "Set thermostat to 72 degrees.",
+  "Dim bedroom lights by 50%.",
+  "Check if garage door is closed.",
+  "Unlock my front door please.",
+  "Turn off the kitchen lights.",
+  "Raise temperature in the living room."
+ ],
+ "reset_settings": [
+  "reset to factory settings",
+  "restore original settings",
+  "clear all my data",
+  "remove my custom preferences",
+  "forget my learning",
+  "reboot my AI assistant",
+  "delete all my history",
+  "start over fresh"
+ ],
+ "whisper_mode": [
+  "Enable quiet voice for late night calls.",
+  "Turn voice low to avoid disturbing partner.",
+  "Switch to whisper mode for library use.",
+  "Lower assistant volume as I fall asleep.",
+  "Mute voice feedback while on a Zoom call.",
+  "Adjust speech rate down for better understanding.",
+  "Use hushed voice when in a public space.",
+  "Start whisper mode for sensitive conversations."
+ ],
+ "change_accent": [
+  "Set voice pitch higher/lower",
+  "Switch to British English",
+  "Use a female voice",
+  "Sound like a robot",
+  "Adjust voice tone",
+  "Change to Spanish voice",
+  "Make voice softer",
+  "Speak faster voice"
+ ],
+ "change_language": [
+  "Switch to Spanish",
+  "Enable French mode",
+  "Change language to German",
+  "Set interface to Italian",
+  "Help me in Japanese",
+  "Use Portuguese for chat",
+  "Translate this message",
+  "Turn on Hindi support"
+ ],
+ "change_speed": [
+  "Adjust speech speed for clarity",
+  "Make talking slower for listening",
+  "Increase assistant's talking rate",
+  "Slow down speech when nervous",
+  "Faster talking for waiting",
+  "Decrease speaking rate please",
+  "Change voice speed setting",
+  "Make responses faster"
+ ],
+ "change_volume": [
+  "Music too quiet during party.",
+  "TV volume too loud.",
+  "Phone ringer needs boosting.",
+  "Alarm sound volume.",
+  "Airplane mode volume control.",
+  "Speaker volume increased.",
+  "Noise cancellation turned off.",
+  "Mic input volume low."
+ ],
+ "change_ai_name": [
+  "1. Changing name on bank account.",
+  "2. Setting a nickname for the app.",
+  "3. Updating driver's license name.",
+  "4. Renaming project in work software.",
+  "5. Changing pet name on travel itinerary.",
+  "6. Updating recipe name in cookbook.",
+  "7. Modifying car model name display.",
+  "8. Altering daily task name reminder."
+ ],
+ "change_user_name": [
+  "Call me by another name",
+  "Pronounce my name differently",
+  "Forget to call me this name",
+  "Use a nickname instead",
+  "Address me formally instead",
+  "Stop calling me by first name",
+  "Remember my new preferred name",
+  "Ignore my original request"
+ ],
+ "user_name": [
+  "Who are you called?",
+  "What's my account name?",
+  "Tell me my name",
+  "Check my registered name",
+  "What name do you see?",
+  "Display my account name",
+  "What's on file for me?",
+  "State my customer name"
+ ],
+ "play_music": [
+  "User wants to play a specific song by an artist.",
+  "User wants to play a specific genre of music.",
+  "User wants to play a named music playlist.",
+  "User wants to hear an album from an artist.",
+  "User wants to play a song from a specific year.",
+  "User wants to play a recently released track.",
+  "User wants to play music from a specific genre.",
+  "User wants to play a mixtape or radio show."
+ ],
+ "next_song": [
+  "Skip to next song",
+  "Play next track",
+  "Fast forward to next",
+  "Change to next song",
+  "Go to next song",
+  "Advance music player",
+  "Move to following track",
+  "Next up in playlist"
+ ],
+ "what_song": [
+  "Music recognition by sound",
+  "Song identification from background noise",
+  "Identify song by lyrics",
+  "Who sings this melody?",
+  "Name this music track",
+  "What is this song?",
+  "Recognize audio from TV/radio",
+  "Song name from humming"
+ ],
+ "update_playlist": [
+  "Adding songs to playlist",
+  "Deleting songs from playlist",
+  "Creating new playlist",
+  "Moving songs between playlists",
+  "Shuffling playlist order",
+  "Removing entire playlist",
+  "Importing songs to playlist",
+  "Organizing songs in playlist"
+ ],
+ "order": [
+  "New shoes for spring season",
+  "Ordering groceries for next week",
+  "Purchasing gift cards online",
+  "Renewing car insurance policy",
+  "Booking hotel room for trip",
+  "Reserving restaurant table for two",
+  "Buying office supplies for team",
+  "Ordering replacement phone case"
+ ],
+ "order_status": [
+  "Package delivery status",
+  "Where is my order?",
+  "Tracking number check",
+  "Expected delivery date",
+  "Reschedule shipment",
+  "Late package inquiry",
+  "Order not received",
+  "Delivery confirmation"
+ ],
+ "time": [
+  "What's the time here?",
+  "Time in New York now?",
+  "Check time for flight",
+  "Current time in my zone",
+  "What's local time there?",
+  "Clock time in Tokyo",
+  "Time difference with UTC",
+  "Working hours in office"
+ ],
+ "date": [
+  "What day is it today?",
+  "Tell me today's date",
+  "Check the current date",
+  "What's the day of week?",
+  "Give me the current date",
+  "What date is today?",
+  "Is it Monday today?",
+  "What day now?"
+ ],
+ "next_holiday": [
+  "Next public holiday date",
+  "Upcoming festival schedule",
+  "Official holiday calendar",
+  "National day timings",
+  "Seasonal event dates",
+  "Public observance dates",
+  "Upcoming celebration days",
+  "Holiday season calendar"
+ ],
+ "definition": [
+  "What does mean mean?"
+ ],
+ "translate": [
+  "translating menu items abroad",
+  "translating work emails to clients",
+  "translating travel itineraries",
+  "translating technical terms",
+  "translating recipe instructions",
+  "translating medical symptoms",
+  "translating legal contracts",
+  "translating song lyrics"
+ ],
+ "spelling": [
+  "Is this spelled correctly?",
+  "Check my spelling",
+  "How do I spell that?",
+  "What's the right spelling?",
+  "Correct spelling please",
+  "Fix my spelling mistake",
+  "Proper word spelling",
+  "How to spell this word?"
+ ],
+ "measurement_conversion": [
+  "convert miles to kilometers",
+  "change cups to grams",
+  "transform inches to centimeters",
+  "exchange dollars to euros",
+  "switch kilograms to pounds",
+  "convert ounces to grams",
+  "change feet to meters",
+  "transform liters to gallons"
+ ],
+ "calculator": [
+  "Calculate total shopping bill",
+  "Math test question solver",
+  "Split bill among friends",
+  "Currency exchange conversion",
+  "Interest calculation request",
+  "Property tax estimate",
+  "Recipe ingredient math",
+  "Travel budget calculator"
+ ],
+ "oos": [
+  "Who was president in 1820?",
+  "How do I bake sourdough?",
+  "What's the capital of France?",
+  "Score of last Lakers game?",
+  "Where is the Eiffel Tower?",
+  "Explain quantum entanglement simply.",
+  "Latest Harry Potter release?",
+  "My car won't start now.",
+  "Help me write a poem.",
+  "Is this answer correct?",
+  "Where can I buy shoes?",
+  "Who won the last election?",
+  "How to fix a leaky pipe?",
+  "What does this word mean?",
+  "Is it safe to eat?",
+  "Why did the dinosaurs die?",
+  "Write me a short story.",
+  "What's 15 times 20?",
+  "My internet is broken now.",
+  "Recommend me a good show.",
+  "Calculate this for me.",
+  "What's capital of Peru?",
+  "Did someone win the lottery?",
+  "How to remove stains."
+ ]
+}

@@ -1,0 +1,4 @@
+name,cutoff,group_acc,macro_f1,coverage,right_specific_inscope,bad_rate,generic_rate,oos_recall,urgent_recall_any,urgent_casual_or_wrong,urgent_generic,recall_card_trouble,precision_card_trouble,recall_urgent_security,precision_urgent_security
+B on real CLINC data,0.77,0.8769,0.9129,0.9451,0.9307,0.0711,0.1675,0.674,0.9267,1,10,0.95,0.9828,0.9111,0.9535
+B on Qwen synthetic v2 (no real data),0.96,0.7869,0.8313,0.698,0.6793,0.0442,0.4,0.841,0.52,4,68,0.4833,0.9355,0.5444,1.0
+No-training kNN router on Qwen synthetic v2,0.92,0.7489,0.8026,0.6429,0.6262,0.0371,0.4505,0.871,0.4133,0,88,0.3333,1.0,0.4667,1.0

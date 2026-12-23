@@ -1,0 +1,42 @@
+kind,text,true,opener,conf
+generic,there's something fishy on my card report it,urgent_security,fallback(generic),0.351
+generic,can you assist me on my fradulent activity on my chase card,urgent_security,fallback(generic),0.373
+generic,please put a hold on my retirement account right now,urgent_security,fallback(generic),0.383
+generic,i want a block placed on my college fund account immediately,urgent_security,fallback(generic),0.419
+generic,can you initiate a block on my bank of america checking asap,urgent_security,fallback(generic),0.44
+generic,please put a block on my regions account immediately,urgent_security,fallback(generic),0.449
+generic,i need you to act swiftly and freeze all activity on my capital one checking,urgent_security,fallback(generic),0.451
+generic,can you please freeze my account,urgent_security,fallback(generic),0.454
+generic,i need to block all transactions from going through on my citi checking account straight away,urgent_security,fallback(generic),0.463
+generic,my card just got declined when i was in home depot buying tile,card_trouble,fallback(generic),0.47
+generic,was there a problem with my card yesterday,card_trouble,fallback(generic),0.474
+generic,i want a block placed on my checking account right away,urgent_security,fallback(generic),0.477
+generic,amazon visa card is stolen,urgent_security,fallback(generic),0.487
+generic,need help with frozen bank account,card_trouble,fallback(generic),0.492
+generic,looks like my card is being used by someone else report it,urgent_security,fallback(generic),0.505
+generic,please put a block on my discover account immediately,urgent_security,fallback(generic),0.527
+generic,can you place a stop on my account,urgent_security,fallback(generic),0.531
+generic,please put a block on my capital one account immediately,urgent_security,fallback(generic),0.549
+generic,please put a block on my wells fargo account immediately,urgent_security,fallback(generic),0.557
+generic,i was at walmart trying to buy toilet paper and my card got declined,card_trouble,fallback(generic),0.59
+generic,my card is lost i would like to report it,urgent_security,fallback(generic),0.591
+generic,i was trying to buy a chainsaw at the tractor store and they said my card was declined,card_trouble,fallback(generic),0.602
+generic,what is the process of reporting a lost card,urgent_security,fallback(generic),0.636
+generic,my disney visa card is stolen,urgent_security,fallback(generic),0.651
+generic,my card is lost and i need to know how to report it,urgent_security,fallback(generic),0.652
+generic,please put a block on my us bank account immediately,urgent_security,fallback(generic),0.66
+generic,what is the route to take to report a lost card,urgent_security,fallback(generic),0.663
+generic,may you stop a paymet on my account,urgent_security,fallback(generic),0.664
+generic,someone is charging my card for playstations and it's not me what do i do,urgent_security,fallback(generic),0.664
+generic,please immediately block my navy federal credit union account,urgent_security,fallback(generic),0.671
+generic,i get an error message when i try logging in to capital one that says i'm locked out,card_trouble,fallback(generic),0.681
+generic,can we stop my bank account,urgent_security,fallback(generic),0.692
+generic,i need a block placed right away on my joint checking account,urgent_security,fallback(generic),0.711
+generic,place a hold on my chase money market market account at once,urgent_security,fallback(generic),0.718
+generic,i need my savings account placed under a block as soon as possible,urgent_security,fallback(generic),0.719
+generic,i was in target about to buy a chair when my card got declined,card_trouble,fallback(generic),0.719
+generic,spirit mastercard card was taken,urgent_security,fallback(generic),0.73
+generic,can you check and see if my account's blocked,card_trouble,fallback(generic),0.742
+generic,what are the steps to take to report a lost card,urgent_security,fallback(generic),0.743
+generic,i lost a card and i need to report it,urgent_security,fallback(generic),0.747
+generic,i need the information on how to report a lost card,urgent_security,fallback(generic),0.769

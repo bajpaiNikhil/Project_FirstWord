@@ -1,0 +1,71 @@
+kind,text,true,opener,conf
+generic,i need you to act swiftly and freeze all activity on my capital one checking,urgent_security,fallback(generic),0.184
+generic,can you place a stop on my account,urgent_security,fallback(generic),0.234
+generic,please put a block on my regions account immediately,urgent_security,fallback(generic),0.243
+generic,can you please freeze my account,urgent_security,fallback(generic),0.266
+generic,can you initiate a block on my bank of america checking asap,urgent_security,fallback(generic),0.309
+generic,please put a block on my capital one account immediately,urgent_security,fallback(generic),0.318
+generic,i was at walmart trying to buy toilet paper and my card got declined,card_trouble,fallback(generic),0.342
+generic,can you assist me on my fradulent activity on my chase card,urgent_security,fallback(generic),0.345
+generic,please put a block on my discover account immediately,urgent_security,fallback(generic),0.347
+generic,i was in target about to buy a chair when my card got declined,card_trouble,fallback(generic),0.391
+generic,i need to block all transactions from going through on my citi checking account straight away,urgent_security,fallback(generic),0.416
+generic,can we stop my bank account,urgent_security,fallback(generic),0.438
+generic,i want a block placed on my college fund account immediately,urgent_security,fallback(generic),0.447
+generic,please immediately block my navy federal credit union account,urgent_security,fallback(generic),0.453
+generic,i want to report fraudulent activity on my capital one,urgent_security,fallback(generic),0.453
+generic,i was trying to buy a chainsaw at the tractor store and they said my card was declined,card_trouble,fallback(generic),0.454
+generic,may you stop a paymet on my account,urgent_security,fallback(generic),0.471
+generic,i want to report fraudulent activity on my visa,urgent_security,fallback(generic),0.483
+generic,please put a hold on my retirement account right now,urgent_security,fallback(generic),0.49
+generic,my card is lost i would like to report it,urgent_security,fallback(generic),0.494
+generic,please put a block on my wells fargo account immediately,urgent_security,fallback(generic),0.498
+generic,there's something fishy on my card report it,urgent_security,fallback(generic),0.498
+generic,please put a block on my us bank account immediately,urgent_security,fallback(generic),0.503
+generic,i want a block placed on my checking account right away,urgent_security,fallback(generic),0.52
+generic,what is the route to take to report a lost card,urgent_security,fallback(generic),0.532
+generic,i want to report fraud on my american express,urgent_security,fallback(generic),0.538
+generic,i need to know why you declined my card yesterday,card_trouble,fallback(generic),0.541
+generic,what is the process of reporting a lost card,urgent_security,fallback(generic),0.542
+generic,what are the steps to take to report a lost card,urgent_security,fallback(generic),0.546
+generic,why was my card declined just now when i tried to buy a jeep at carmax,card_trouble,fallback(generic),0.548
+generic,please tell me the reason for the hold on my bb t account,card_trouble,fallback(generic),0.554
+generic,my card is lost and i need to know how to report it,urgent_security,fallback(generic),0.555
+generic,my card was rejected at the zoo could you tell me why,card_trouble,fallback(generic),0.558
+generic,i need the information on how to report a lost card,urgent_security,fallback(generic),0.585
+generic,how we stop my account,urgent_security,fallback(generic),0.59
+generic,my debit card was rejected at ella's and i want to know why,card_trouble,fallback(generic),0.593
+generic,my card just got declined when i was in home depot buying tile,card_trouble,fallback(generic),0.598
+generic,tell me why my card was declined at auto zone why,card_trouble,fallback(generic),0.601
+generic,need help with frozen bank account,card_trouble,fallback(generic),0.604
+generic,my disney visa card is stolen,urgent_security,fallback(generic),0.613
+generic,i would like to report a fraud on my wells fargo card please,urgent_security,fallback(generic),0.615
+generic,i lost a card and i need to report it,urgent_security,fallback(generic),0.624
+generic,place a hold on my chase money market market account at once,urgent_security,fallback(generic),0.634
+generic,target declined my card and i don't know why,card_trouble,fallback(generic),0.637
+generic,my card was declined at mcdonald's and i want to know why,card_trouble,fallback(generic),0.646
+generic,looks like my card is being used by someone else report it,urgent_security,fallback(generic),0.653
+generic,someone is charging my card for playstations and it's not me what do i do,urgent_security,fallback(generic),0.666
+generic,amazon visa card is stolen,urgent_security,fallback(generic),0.686
+generic,is there a reason my card was declined,card_trouble,fallback(generic),0.694
+generic,i was just at target and they declined my card and i can't understand why,card_trouble,fallback(generic),0.694
+generic,i need my savings account placed under a block as soon as possible,urgent_security,fallback(generic),0.697
+generic,my card was rejected at shakey's and i am wondering why,card_trouble,fallback(generic),0.698
+generic,i have a card that was lost i need to report,urgent_security,fallback(generic),0.704
+generic,was there a problem with my card yesterday,card_trouble,fallback(generic),0.708
+generic,tell me why my card was declined,card_trouble,fallback(generic),0.708
+generic,how do i report fraud on my chase bank card,urgent_security,fallback(generic),0.709
+generic,help i'm a victim of credit card fraud,urgent_security,fallback(generic),0.709
+generic,why did you freeze my bank account,card_trouble,fallback(generic),0.711
+generic,i think there has been a fraud on my black visa card can i report it,urgent_security,fallback(generic),0.712
+generic,can you show me how to report a lost card,urgent_security,fallback(generic),0.714
+generic,how did my bank account is frozen,card_trouble,fallback(generic),0.715
+generic,contact the bank about fraud activity on my card,urgent_security,fallback(generic),0.717
+generic,i lost my card how do i report it,urgent_security,fallback(generic),0.723
+generic,i can't figure out why my card was declined at target,card_trouble,fallback(generic),0.723
+generic,i need to report a stolen card,urgent_security,fallback(generic),0.733
+generic,do you know why my card was declined at target i can't figure out why,card_trouble,fallback(generic),0.741
+generic,i want to report a stolen card,urgent_security,fallback(generic),0.742
+generic,spirit mastercard card was taken,urgent_security,fallback(generic),0.75
+generic,report a card lost for me,urgent_security,fallback(generic),0.754
+generic,i need a block placed right away on my joint checking account,urgent_security,fallback(generic),0.758

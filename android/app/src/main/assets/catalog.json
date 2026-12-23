@@ -1,0 +1,273 @@
+{
+ "cutoff": 0.77,
+ "max_tokens": 64,
+ "fallback": 23,
+ "model_file": "minilm.onnx",
+ "model_id": "cb6579f38b81",
+ "groups": [
+  {
+   "key": "greeting",
+   "label": "Greeting",
+   "urgent": false,
+   "openers": [
+    "Hi there! How can I help you today?",
+    "Hello! What can I do for you?",
+    "Hey! Good to see you. What do you need?",
+    "Hi! I'm here, what can I help with?"
+   ]
+  },
+  {
+   "key": "thanks",
+   "label": "Thanks",
+   "urgent": false,
+   "openers": [
+    "You're welcome!",
+    "Happy to help!",
+    "Anytime, glad I could help.",
+    "My pleasure!"
+   ]
+  },
+  {
+   "key": "goodbye",
+   "label": "Goodbye",
+   "urgent": false,
+   "openers": [
+    "Goodbye! Have a great day.",
+    "Bye for now, take care!",
+    "See you later!",
+    "Talk to you soon, take care."
+   ]
+  },
+  {
+   "key": "urgent_security",
+   "label": "Urgent security",
+   "urgent": true,
+   "openers": [
+    "I'm sorry, that sounds urgent. Let me help you secure this right away.",
+    "Let's deal with this immediately. I'm starting on it now.",
+    "I understand this is serious. Let me get this protected right now.",
+    "Okay, we'll act on this straight away. One moment while I begin."
+   ]
+  },
+  {
+   "key": "card_trouble",
+   "label": "Card trouble",
+   "urgent": true,
+   "openers": [
+    "I'm sorry about the trouble. Let me look into what's going on right away.",
+    "That must be frustrating. I'm checking into it now.",
+    "Sorry about that. Let me find out what's happening with it.",
+    "I understand, let me investigate this for you straight away."
+   ]
+  },
+  {
+   "key": "account_lookup",
+   "label": "Account lookup",
+   "urgent": false,
+   "openers": [
+    "Let me look at your account details…",
+    "One moment while I pull up your account.",
+    "Let me check that for you…",
+    "Sure, I'm opening up your details now."
+   ]
+  },
+  {
+   "key": "finance_info",
+   "label": "Finance info",
+   "urgent": false,
+   "openers": [
+    "Let me find the details on that…",
+    "Good question, let me look that up for you.",
+    "One moment while I find that information.",
+    "Let me pull up what we have on that."
+   ]
+  },
+  {
+   "key": "leave",
+   "label": "Leave",
+   "urgent": false,
+   "openers": [
+    "Let me look at your leave details…",
+    "One moment while I check your time-off information.",
+    "Sure, let me pull up your leave records.",
+    "Let me take a look at your time off…"
+   ]
+  },
+  {
+   "key": "pay_docs",
+   "label": "Pay documents",
+   "urgent": false,
+   "openers": [
+    "Let me look at your pay details…",
+    "One moment while I check your pay and tax information.",
+    "Sure, let me pull up your pay records.",
+    "Let me find that in your payroll details…"
+   ]
+  },
+  {
+   "key": "money_action",
+   "label": "Money action",
+   "urgent": false,
+   "openers": [
+    "Sure, let me get that started for you.",
+    "Okay, I'll help you set that up.",
+    "Let me start on that request…",
+    "Happy to help with that. Getting it started now."
+   ]
+  },
+  {
+   "key": "card_service",
+   "label": "Card service",
+   "urgent": false,
+   "openers": [
+    "Let me help you with your card…",
+    "Sure, let me look into your card options.",
+    "One moment while I sort out the card details.",
+    "Okay, I'll help you with that card."
+   ]
+  },
+  {
+   "key": "status_check",
+   "label": "Status check",
+   "urgent": false,
+   "openers": [
+    "Let me check the status for you…",
+    "One moment while I look up the latest update.",
+    "Sure, I'm checking on that now.",
+    "Let me see where that stands…"
+   ]
+  },
+  {
+   "key": "booking",
+   "label": "Booking",
+   "urgent": false,
+   "openers": [
+    "Sure, let me get that set up for you.",
+    "Okay, I'll help you with that booking.",
+    "Let me start working on that…",
+    "Happy to arrange that. One moment please."
+   ]
+  },
+  {
+   "key": "travel_info",
+   "label": "Travel info",
+   "urgent": false,
+   "openers": [
+    "Let me look up the travel details for you…",
+    "One moment while I find the travel information.",
+    "Good question, let me check on that for your trip.",
+    "Let me find what you need for your travels."
+   ]
+  },
+  {
+   "key": "food_info",
+   "label": "Food info",
+   "urgent": false,
+   "openers": [
+    "Let me look that up for you…",
+    "One moment while I find some food info.",
+    "Sure, let me check on that.",
+    "Let me search for that…"
+   ]
+  },
+  {
+   "key": "car_help",
+   "label": "Car help",
+   "urgent": false,
+   "openers": [
+    "Let me look up that car info for you…",
+    "One moment while I check on your vehicle question.",
+    "Sure, let me find the details for your car.",
+    "Let me check on that for your vehicle…"
+   ]
+  },
+  {
+   "key": "quick_task",
+   "label": "Quick task",
+   "urgent": false,
+   "openers": [
+    "Sure, I'll take care of that.",
+    "Okay, let me set that up.",
+    "Got it, working on that now.",
+    "On it, one moment."
+   ]
+  },
+  {
+   "key": "calendar",
+   "label": "Calendar",
+   "urgent": false,
+   "openers": [
+    "Let me check your calendar…",
+    "One moment while I look at your schedule.",
+    "Sure, let me open up your calendar.",
+    "Let me take a look at your schedule…"
+   ]
+  },
+  {
+   "key": "do_it_now",
+   "label": "Do it now",
+   "urgent": false,
+   "openers": [
+    "On it!",
+    "Sure, doing that now.",
+    "Okay, right away.",
+    "Got it, one moment."
+   ]
+  },
+  {
+   "key": "settings_change",
+   "label": "Settings change",
+   "urgent": false,
+   "openers": [
+    "Sure, let me change that setting.",
+    "Okay, I'll update that for you.",
+    "One moment while I adjust that.",
+    "Let me take care of that setting…"
+   ]
+  },
+  {
+   "key": "quick_lookup",
+   "label": "Quick lookup",
+   "urgent": false,
+   "openers": [
+    "Let me check that…",
+    "One moment…",
+    "Sure, let me look that up.",
+    "Give me a second to find that."
+   ]
+  },
+  {
+   "key": "chitchat_fun",
+   "label": "Just for fun",
+   "urgent": false,
+   "openers": [
+    "Ha, let me think of something…",
+    "Ooh, fun one. One moment!",
+    "Sure, give me a second.",
+    "Okay, let me see…"
+   ]
+  },
+  {
+   "key": "about_assistant",
+   "label": "About the assistant",
+   "urgent": false,
+   "openers": [
+    "Happy to tell you a bit about myself.",
+    "Good question, let me answer that.",
+    "Sure, let me tell you about me.",
+    "Ha, a question about me. One moment!"
+   ]
+  },
+  {
+   "key": "fallback",
+   "label": "Something else",
+   "urgent": false,
+   "openers": [
+    "One moment…",
+    "Let me look into that…",
+    "Give me a second…",
+    "Let me see what I can do…"
+   ]
+  }
+ ]
+}

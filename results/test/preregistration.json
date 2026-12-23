@@ -1,0 +1,25 @@
+{
+ "written_at": "2026-12-21T00:50:38",
+ "rule": "Chosen from VALIDATION only. For each family take the smallest cutoff where bad-opener rate <= 2% on validation. Run once. No reruns, no changes after seeing test numbers.",
+ "runs": [
+  {
+   "name": "B on real CLINC data",
+   "student": "b_minilm",
+   "arm": "clinc",
+   "cutoff": 0.77
+  },
+  {
+   "name": "B on Qwen synthetic v2 (no real data)",
+   "student": "b_minilm",
+   "arm": "qwen9b_v2",
+   "cutoff": 0.96
+  },
+  {
+   "name": "No-training kNN router on Qwen synthetic v2",
+   "student": "a1_knn",
+   "arm": "qwen9b_v2",
+   "cutoff": 0.92
+  }
+ ],
+ "note": "Models are the ones already trained and validated. B weights are loaded from disk (best epoch was picked on validation). Nothing is retrained."
+}

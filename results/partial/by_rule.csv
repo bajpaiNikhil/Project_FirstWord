@@ -1,0 +1,5 @@
+rule,shown_for,wrong,before_last_word,median_share_typed
+1 in a row,2967,0.5143,0.9663,0.3333
+2 in a row,2684,0.2392,0.8785,0.6
+3 in a row,2169,0.1263,0.8156,0.7273
+full message,2858,0.021,0.0,1.0

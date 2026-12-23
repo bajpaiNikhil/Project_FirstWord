@@ -1,0 +1,8 @@
+kind,text,true,opener,conf
+casual_or_wrong,need help with frozen bank account,card_trouble,urgent_security,0.893
+generic,someone is charging my card for playstations and it's not me what do i do,urgent_security,fallback(generic),0.251
+generic,there's something fishy on my card report it,urgent_security,fallback(generic),0.415
+generic,spirit mastercard card was taken,urgent_security,fallback(generic),0.528
+generic,looks like my card is being used by someone else report it,urgent_security,fallback(generic),0.566
+generic,i need you to act swiftly and freeze all activity on my capital one checking,urgent_security,fallback(generic),0.638
+generic,what is the route to take to report a lost card,urgent_security,fallback(generic),0.761

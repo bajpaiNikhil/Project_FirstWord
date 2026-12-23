@@ -1,0 +1,10 @@
+kind,text,true,opener,conf
+generic,spirit mastercard card was taken,urgent_security,fallback(generic),0.463
+generic,please put a block on my discover account immediately,urgent_security,fallback(generic),0.494
+generic,place a hold on my chase money market market account at once,urgent_security,fallback(generic),0.565
+generic,please put a block on my regions account immediately,urgent_security,fallback(generic),0.629
+generic,there's something fishy on my card report it,urgent_security,fallback(generic),0.635
+generic,please immediately block my navy federal credit union account,urgent_security,fallback(generic),0.697
+generic,need help with frozen bank account,card_trouble,fallback(generic),0.716
+generic,i need my savings account placed under a block as soon as possible,urgent_security,fallback(generic),0.734
+generic,can you assist me on my fradulent activity on my chase card,urgent_security,fallback(generic),0.769

@@ -1,0 +1,58 @@
+what,measure,value,unit
+"while typing, 1 threads",p50,17.6711,ms
+"while typing, 1 threads",p95,23.5619,ms
+"while typing, 1 threads",p99,27.3141,ms
+"while typing, 2 threads",p50,10.6771,ms
+"while typing, 2 threads",p95,14.903,ms
+"while typing, 2 threads",p99,21.5595,ms
+"while typing, 4 threads",p50,12.1276,ms
+"while typing, 4 threads",p95,20.6424,ms
+"while typing, 4 threads",p99,24.9057,ms
+"back to back, 1 threads",p50,7.1703,ms
+"back to back, 1 threads",p95,11.5178,ms
+"back to back, 1 threads",p99,14.1569,ms
+"back to back, 2 threads",p50,5.1472,ms
+"back to back, 2 threads",p95,7.6497,ms
+"back to back, 2 threads",p99,9.1767,ms
+"back to back, 4 threads",p50,3.8093,ms
+"back to back, 4 threads",p95,5.59,ms
+"back to back, 4 threads",p99,7.5994,ms
+model load in a fresh process,median,251.9692,ms
+model load in a fresh process,slowest,300.4051,ms
+full,group accuracy,0.9606,share
+full,coverage at 0.77,0.944,share
+full,bad openers at 0.77,0.0194,share
+full,coverage at own cutoff,0.944,share
+full,bad openers at own cutoff,0.0194,share
+full,own 2% cutoff,0.77,confidence
+full,p50,4.9162,ms
+full,p95,7.3151,ms
+full,p99,8.985,ms
+int8,group accuracy,0.9565,share
+int8,coverage at 0.77,0.9357,share
+int8,bad openers at 0.77,0.019,share
+int8,coverage at own cutoff,0.9377,share
+int8,bad openers at own cutoff,0.0197,share
+int8,own 2% cutoff,0.74,confidence
+int8,p50,2.1329,ms
+int8,p95,2.9633,ms
+int8,p99,3.625,ms
+"memory, bare process",before load,33.3722,MB
+"memory, bare process",after load,208.041,MB
+"memory, bare process",after 1000 runs,163.4324,MB
+"memory, bare process",added by the model after load,174.6688,MB
+"memory, bare process",added by the model after 1000 runs,130.0603,MB
+10 min idle,battery at start,32.6,°C
+10 min idle,battery change,-0.7,°C
+10 min idle,battery peak,32.7,°C
+10 min idle,worst thermal status (0 = none),0.0,level
+10 min typing,battery at start,31.9,°C
+10 min typing,battery change,-0.5,°C
+10 min typing,battery peak,32.0,°C
+10 min typing,worst thermal status (0 = none),0.0,level
+10 min typing,messages scored,3001.0,runs
+10 min typing,p50 first minute,10.4622,ms
+10 min typing,p50 last minute,10.5849,ms
+10 min typing,p95 whole run,14.5219,ms
+full,file size,91.0485,MB
+int8,file size,23.3453,MB

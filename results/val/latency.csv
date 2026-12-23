@@ -1,0 +1,10 @@
+student,p50_ms,p95_ms,size_mb,threads
+a2_tfidf__qwen9b_v1,0.48,0.52,15.51,8
+a2_tfidf__qwen9b_v2,0.48,0.5,20.31,8
+a2_tfidf__clinc,0.48,0.51,13.37,8
+a2_tfidf__mixed,0.48,0.5,26.93,8
+a1_centroid(any arm),3.14,3.5,91.63,8
+b_minilm__qwen9b_v1,2.71,2.98,91.86,8
+b_minilm__qwen9b_v2,2.72,2.97,91.86,8
+b_minilm__clinc,2.75,3.02,91.86,8
+b_minilm__mixed,2.72,3.05,91.86,8

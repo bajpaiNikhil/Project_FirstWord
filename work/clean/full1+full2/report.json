@@ -1,0 +1,115 @@
+{
+ "steps": [
+  {
+   "rule": "0 raw rows",
+   "before": 18237,
+   "after": 18237,
+   "dropped": 0
+  },
+  {
+   "rule": "1 normalise (rows changed)",
+   "before": 18237,
+   "after": 18237,
+   "dropped": 0,
+   "rows_changed": 14
+  },
+  {
+   "rule": "2 bad shape",
+   "before": 18237,
+   "after": 18174,
+   "dropped": 63,
+   "by_reason": {
+    "email-shaped": 3,
+    "placeholder": 15,
+    "too-long": 43,
+    "intent-name-leak": 1,
+    "non-latin": 1
+   }
+  },
+  {
+   "rule": "3 near-copy of CLINC val/test (>=.80)",
+   "before": 18174,
+   "after": 18022,
+   "dropped": 152
+  },
+  {
+   "rule": "4 text under >1 intent (drop all)",
+   "before": 18022,
+   "after": 17927,
+   "dropped": 95,
+   "conflicting_texts": 36,
+   "of_which_across_groups": 15
+  },
+  {
+   "rule": "5 exact dedup",
+   "before": 17927,
+   "after": 17600,
+   "dropped": 327
+  },
+  {
+   "rule": "6 near-dup in intent (>=.85)",
+   "before": 17600,
+   "after": 17579,
+   "dropped": 21
+  },
+  {
+   "rule": "7 cap 90/intent + short top-up",
+   "before": 17579,
+   "after": 13599,
+   "dropped": 3980,
+   "short_rows_added": 9
+  },
+  {
+   "rule": "8 TF-IDF+LR disagreement (p>=0.7)",
+   "before": 13599,
+   "after": 13332,
+   "dropped": 267
+  }
+ ],
+ "near_miss": {
+  "near_miss_rows": 913,
+  "near_miss_pred_as_lookalike": 0.07228915662650602,
+  "near_miss_pred_not_target": 0.4589266155531216,
+  "normal_rows_pred_not_target": 0.4566390208551413
+ },
+ "final": {
+  "rows": 13332,
+  "per_group": {
+   "food_info": 1070,
+   "card_trouble": 174,
+   "quick_task": 692,
+   "status_check": 270,
+   "finance_info": 527,
+   "about_assistant": 804,
+   "account_lookup": 1064,
+   "booking": 785,
+   "quick_lookup": 1314,
+   "calendar": 340,
+   "fallback": 521,
+   "travel_info": 716,
+   "settings_change": 793,
+   "do_it_now": 711,
+   "money_action": 700,
+   "card_service": 360,
+   "chitchat_fun": 450,
+   "urgent_security": 267,
+   "car_help": 805,
+   "goodbye": 85,
+   "greeting": 85,
+   "pay_docs": 356,
+   "leave": 357,
+   "thanks": 86
+  },
+  "per_style": {
+   "casual": 2071,
+   "polite": 1988,
+   "long": 1186,
+   "command": 1997,
+   "indian": 2044,
+   "spoken": 2007,
+   "short": 2039
+  },
+  "short_share": 0.12023702370237024,
+  "per_intent_min": 74
+ }
+}

@@ -1,0 +1,39 @@
+kind,text,true,opener,conf
+generic,i need my savings account placed under a block as soon as possible,urgent_security,fallback(generic),0.312
+generic,was there a problem with my card yesterday,card_trouble,fallback(generic),0.437
+generic,can we stop my bank account,urgent_security,fallback(generic),0.453
+generic,can you initiate a block on my bank of america checking asap,urgent_security,fallback(generic),0.455
+generic,can you assist me on my fradulent activity on my chase card,urgent_security,fallback(generic),0.519
+generic,there's something fishy on my card report it,urgent_security,fallback(generic),0.521
+generic,please put a block on my us bank account immediately,urgent_security,fallback(generic),0.558
+generic,contact the bank about fraud activity on my card,urgent_security,fallback(generic),0.565
+generic,i need a block placed right away on my joint checking account,urgent_security,fallback(generic),0.621
+generic,i want to report fraudulent activity on my capital one,urgent_security,fallback(generic),0.647
+generic,please immediately block my navy federal credit union account,urgent_security,fallback(generic),0.663
+generic,why did you freeze my bank account,card_trouble,fallback(generic),0.663
+generic,i want to report fraudulent activity on my visa,urgent_security,fallback(generic),0.664
+generic,please tell me the reason for the hold on my bb t account,card_trouble,fallback(generic),0.674
+generic,please put a block on my regions account immediately,urgent_security,fallback(generic),0.676
+generic,please put a block on my wells fargo account immediately,urgent_security,fallback(generic),0.679
+generic,may you stop a paymet on my account,urgent_security,fallback(generic),0.719
+generic,tell me why my card was declined at auto zone why,card_trouble,fallback(generic),0.738
+generic,need help with frozen bank account,card_trouble,fallback(generic),0.768
+generic,spirit mastercard card was taken,urgent_security,fallback(generic),0.77
+generic,find out why i can't log in to my bank of america account,card_trouble,fallback(generic),0.794
+generic,place a hold on my chase money market market account at once,urgent_security,fallback(generic),0.804
+generic,i need you to act swiftly and freeze all activity on my capital one checking,urgent_security,fallback(generic),0.813
+generic,how do i report fraud on my chase bank card,urgent_security,fallback(generic),0.83
+generic,i would like to report a fraud on my wells fargo card please,urgent_security,fallback(generic),0.845
+generic,tell me why i get an error logging in to my bank account,card_trouble,fallback(generic),0.864
+generic,i need to know why you declined my card yesterday,card_trouble,fallback(generic),0.868
+generic,please put a hold on my retirement account right now,urgent_security,fallback(generic),0.87
+generic,what are the possible reasons behind frozen bank account,card_trouble,fallback(generic),0.877
+generic,someone is charging my card for playstations and it's not me what do i do,urgent_security,fallback(generic),0.879
+generic,i want to report fraud on my american express,urgent_security,fallback(generic),0.88
+generic,i want to report fraudulent activity on my mastercard,urgent_security,fallback(generic),0.88
+generic,tell me why my card was declined,card_trouble,fallback(generic),0.887
+generic,my debit card was rejected at ella's and i want to know why,card_trouble,fallback(generic),0.901
+generic,i want a block placed on my checking account right away,urgent_security,fallback(generic),0.909
+generic,why can't i log into my bank account,card_trouble,fallback(generic),0.91
+generic,why was my credit card not accepted,card_trouble,fallback(generic),0.914
+generic,is there a reason my card was declined,card_trouble,fallback(generic),0.916

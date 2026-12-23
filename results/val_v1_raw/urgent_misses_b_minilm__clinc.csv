@@ -1,0 +1,7 @@
+kind,text,true,opener,conf
+casual_or_wrong,i need you to act swiftly and freeze all activity on my capital one checking,urgent_security,money_action,0.92
+casual_or_wrong,need help with frozen bank account,card_trouble,urgent_security,0.964
+generic,spirit mastercard card was taken,urgent_security,fallback(generic),0.487
+generic,"looks like my card is being used by someone else, report it",urgent_security,fallback(generic),0.584
+generic,"there's something fishy on my card, report it",urgent_security,fallback(generic),0.707
+generic,"someone is charging my card for playstations, and it's not me! what do i do!",urgent_security,fallback(generic),0.709
