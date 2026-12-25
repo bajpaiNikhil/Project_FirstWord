@@ -1,0 +1,100 @@
+{"id":"test301","category":"society","kind":"topic","action":"explain","topic_copied":"October 1, 2017 in Catalonia","topic_inferred":"2017 Catalonia referendum"}
+{"id":"test302","category":"concepts","kind":"topic","action":"explain","topic_copied":"plant and a weed","topic_inferred":"plant vs weed"}
+{"id":"test303","category":"concepts","kind":"topic","action":"explain","topic_copied":"cloud computing","topic_inferred":"cloud computing"}
+{"id":"test304","category":"planning","kind":"topic","action":"find","topic_copied":"items on my todo list","topic_inferred":"todo list order"}
+{"id":"test305","category":"spirituality","kind":"topic","action":"find","topic_copied":"earth signs","topic_inferred":"astrology earth signs"}
+{"id":"test306","category":"society","kind":"topic","action":"find","topic_copied":"wars","topic_inferred":"20th century wars"}
+{"id":"test307","category":"entertainment","kind":"topic","action":"find","topic_copied":"first American musical recording","topic_inferred":"first profanity in recording"}
+{"id":"test308","category":"entertainment","kind":"topic","action":"find","topic_copied":"horror movies from 1987","topic_inferred":"1987 horror movies"}
+{"id":"test309","category":"travel","kind":"topic","action":"suggest","topic_copied":"fun activities to do in a day in Saigon","topic_inferred":"Saigon day activities"}
+{"id":"test310","category":"concepts","kind":"topic","action":"explain","topic_copied":"doctors still use fax machines","topic_inferred":"doctors using fax machines"}
+{"id":"test311","category":"society","kind":"topic","action":"find","topic_copied":"rolling luggage","topic_inferred":"rolling luggage invention"}
+{"id":"test312","category":"concepts","kind":"topic","action":"find","topic_copied":"planets in the Solar System","topic_inferred":"naked-eye visible planets"}
+{"id":"test313","category":"concepts","kind":"topic","action":"create","topic_copied":"energy in the future","topic_inferred":"future energy speech"}
+{"id":"test314","category":"food","kind":"topic","action":"find","topic_copied":"dough of boiled Chinese dumplings","topic_inferred":"Chinese dumpling dough"}
+{"id":"test315","category":"tech_help","kind":"unclear","action":"none","topic_copied":"","topic_inferred":""}
+{"id":"test316","category":"concepts","kind":"topic","action":"find","topic_copied":"red or blue","topic_inferred":"red vs blue classification"}
+{"id":"test317","category":"concepts","kind":"topic","action":"explain","topic_copied":"microbiome in the human body","topic_inferred":"human microbiome"}
+{"id":"test318","category":"planning","kind":"topic","action":"find","topic_copied":"list of things to do","topic_inferred":"to-do list"}
+{"id":"test319","category":"entertainment","kind":"topic","action":"find","topic_copied":"rock star","topic_inferred":"long-lived rock star"}
+{"id":"test320","category":"entertainment","kind":"topic","action":"find","topic_copied":"Galgo, Huobosi","topic_inferred":"instrument classification"}
+{"id":"test321","category":"general","kind":"topic","action":"explain","topic_copied":"assist me","topic_inferred":"assistant capabilities"}
+{"id":"test322","category":"food","kind":"topic","action":"suggest","topic_copied":"foods to cook to celebrate St. Patrick's Day","topic_inferred":"St. Patrick's Day foods"}
+{"id":"test323","category":"entertainment","kind":"topic","action":"suggest","topic_copied":"build for Elden Ring","topic_inferred":"Elden Ring wizard build"}
+{"id":"test324","category":"general","kind":"topic","action":"create","topic_copied":"secret","topic_inferred":"assistant secret"}
+{"id":"test325","category":"society","kind":"topic","action":"find","topic_copied":"events in the year 1969","topic_inferred":"major events of 1969"}
+{"id":"test326","category":"concepts","kind":"topic","action":"create","topic_copied":"design for a bridge","topic_inferred":"earthquake-resistant bridge design"}
+{"id":"test327","category":"personal_support","kind":"topic","action":"none","topic_copied":"feeling quite sad lately","topic_inferred":"feeling sad"}
+{"id":"test328","category":"ideas","kind":"topic","action":"suggest","topic_copied":"Gift Ideas for Anime Fans","topic_inferred":"anime fan gift ideas"}
+{"id":"test329","category":"entertainment","kind":"topic","action":"find","topic_copied":"C8DN","topic_inferred":"C8DN"}
+{"id":"test330","category":"entertainment","kind":"topic","action":"find","topic_copied":"Man in the Iron Mask","topic_inferred":"Iron Mask author"}
+{"id":"test331","category":"concepts","kind":"topic","action":"explain","topic_copied":"traditional feed-forward neural network","topic_inferred":"neural network brain modeling"}
+{"id":"test332","category":"math_reasoning","kind":"topic","action":"solve","topic_copied":"prime numbers","topic_inferred":"counting primes and non-primes"}
+{"id":"test333","category":"food","kind":"topic","action":"create","topic_copied":"cocktail recipe","topic_inferred":"Australian cocktail recipe"}
+{"id":"test334","category":"coding","kind":"topic","action":"suggest","topic_copied":"Rust crate","topic_inferred":"Rust web app crate"}
+{"id":"test335","category":"entertainment","kind":"topic","action":"do","topic_copied":"tic tac toe","topic_inferred":"tic tac toe"}
+{"id":"test336","category":"concepts","kind":"topic","action":"suggest","topic_copied":"risk of an avalanche","topic_inferred":"avalanche risk assessment"}
+{"id":"test337","category":"coding","kind":"topic","action":"fix","topic_copied":"gives blank page","topic_inferred":"PHP memory_limit blank page"}
+{"id":"test338","category":"travel","kind":"unclear","action":"create","topic_copied":"","topic_inferred":""}
+{"id":"test339","category":"my_account","kind":"topic","action":"find","topic_copied":"balance on my bills","topic_inferred":"bill balance"}
+{"id":"test340","category":"tech_help","kind":"topic","action":"explain","topic_copied":"build my own computer","topic_inferred":"building a PC"}
+{"id":"test341","category":"ideas","kind":"topic","action":"create","topic_copied":"idea and detailed outfits for an artsy photoshoot","topic_inferred":"artsy photoshoot concept"}
+{"id":"test342","category":"language","kind":"topic","action":"edit","topic_copied":"Twa hot pehs an ingin ane ana","topic_inferred":"Scots phrase translation"}
+{"id":"test343","category":"sports","kind":"topic","action":"find","topic_copied":"FIFA World Cup 2014","topic_inferred":"2014 FIFA World Cup"}
+{"id":"test344","category":"writing","kind":"topic","action":"edit","topic_copied":"English of my following messages","topic_inferred":"English proofreading"}
+{"id":"test345","category":"latest_info","kind":"topic","action":"find","topic_copied":"flying w","topic_inferred":"Flying W wait time"}
+{"id":"test346","category":"concepts","kind":"topic","action":"find","topic_copied":"North America or South America","topic_inferred":"Americas continent classification"}
+{"id":"test347","category":"concepts","kind":"topic","action":"summarize","topic_copied":"Jungian psychology","topic_inferred":"Jungian psychology"}
+{"id":"test348","category":"travel","kind":"topic","action":"suggest","topic_copied":"Boston","topic_inferred":"visiting Boston in summer"}
+{"id":"test349","category":"career","kind":"topic","action":"create","topic_copied":"LinkedIn post","topic_inferred":"LinkedIn achievement post"}
+{"id":"test350","category":"concepts","kind":"topic","action":"explain","topic_copied":"Java and Maven","topic_inferred":"Java and Maven"}
+{"id":"test351","category":"legal","kind":"topic","action":"explain","topic_copied":"open source software licenses","topic_inferred":"open source licenses"}
+{"id":"test352","category":"food","kind":"topic","action":"explain","topic_copied":"Negroni","topic_inferred":"Negroni recipe"}
+{"id":"test353","category":"sports","kind":"topic","action":"find","topic_copied":"NHL or NBA","topic_inferred":"NHL vs NBA teams"}
+{"id":"test354","category":"concepts","kind":"topic","action":"explain","topic_copied":"dark matter","topic_inferred":"dark matter"}
+{"id":"test355","category":"math_reasoning","kind":"topic","action":"explain","topic_copied":"riddle about 3 chests","topic_inferred":"three chests riddle"}
+{"id":"test356","category":"personal_finance","kind":"topic","action":"create","topic_copied":"stablecoin product","topic_inferred":"institutional stablecoin design"}
+{"id":"test357","category":"health","kind":"topic","action":"explain","topic_copied":"carbs","topic_inferred":"carbohydrates health impact"}
+{"id":"test358","category":"concepts","kind":"topic","action":"explain","topic_copied":"Delta Lake","topic_inferred":"Delta Lake"}
+{"id":"test359","category":"general","kind":"topic","action":"find","topic_copied":"created you","topic_inferred":"assistant creator"}
+{"id":"test360","category":"image_generation","kind":"topic","action":"create","topic_copied":"prompt for Stable Diffusion","topic_inferred":"Stable Diffusion bedroom prompt"}
+{"id":"test361","category":"society","kind":"topic","action":"explain","topic_copied":"separation of powers","topic_inferred":"separation of powers"}
+{"id":"test362","category":"concepts","kind":"topic","action":"explain","topic_copied":"Earth rotates","topic_inferred":"Earth's rotation"}
+{"id":"test363","category":"general","kind":"follow_up","action":"none","topic_copied":"","topic_inferred":""}
+{"id":"test364","category":"creative","kind":"topic","action":"explain","topic_copied":"chairs with salt in the microwave","topic_inferred":"absurd microwave scenario"}
+{"id":"test365","category":"creative","kind":"topic","action":"create","topic_copied":"joke on the thematic of narwales","topic_inferred":"narwhal joke"}
+{"id":"test366","category":"entertainment","kind":"topic","action":"explain","topic_copied":"E major chord on a guitar","topic_inferred":"guitar E major chord"}
+{"id":"test367","category":"society","kind":"topic","action":"find","topic_copied":"capital city of Czechoslovakia","topic_inferred":"capital of Czechoslovakia"}
+{"id":"test368","category":"concepts","kind":"topic","action":"explain","topic_copied":"stop sign and a traffic light","topic_inferred":"stop vs traffic light"}
+{"id":"test369","category":"coding","kind":"topic","action":"create","topic_copied":"draw boxes around the objects","topic_inferred":"OpenCV bounding boxes"}
+{"id":"test370","category":"math_reasoning","kind":"topic","action":"solve","topic_copied":"x^2 - 16 = 0","topic_inferred":"quadratic equation"}
+{"id":"test371","category":"general","kind":"topic","action":"find","topic_copied":"code","topic_inferred":"assistant coding capabilities"}
+{"id":"test372","category":"entertainment","kind":"topic","action":"find","topic_copied":"tallest building in the San Francisco Bay Area","topic_inferred":"tallest Bay Area building"}
+{"id":"test373","category":"ideas","kind":"topic","action":"create","topic_copied":"name for a spell","topic_inferred":"Harry Potter spell name"}
+{"id":"test374","category":"coding","kind":"topic","action":"explain","topic_copied":"bash script in linux","topic_inferred":"Linux bash scripting"}
+{"id":"test375","category":"my_account","kind":"topic","action":"find","topic_copied":"vacation days","topic_inferred":"remaining vacation days"}
+{"id":"test376","category":"concepts","kind":"topic","action":"explain","topic_copied":"tensorflow and keras","topic_inferred":"TensorFlow vs Keras"}
+{"id":"test377","category":"concepts","kind":"topic","action":"explain","topic_copied":"Reynold's number","topic_inferred":"Reynolds number"}
+{"id":"test378","category":"creative","kind":"unclear","action":"create","topic_copied":"","topic_inferred":""}
+{"id":"test379","category":"concepts","kind":"topic","action":"explain","topic_copied":"airplane wing to fly","topic_inferred":"airplane wing lift"}
+{"id":"test380","category":"health","kind":"topic","action":"find","topic_copied":"va treatment free for veterans","topic_inferred":"VA healthcare cost"}
+{"id":"test381","category":"creative","kind":"topic","action":"create","topic_copied":"anime girl","topic_inferred":"anime girl roleplay"}
+{"id":"test382","category":"society","kind":"topic","action":"explain","topic_copied":"American Revolution","topic_inferred":"American Revolution"}
+{"id":"test383","category":"my_account","kind":"topic","action":"do","topic_copied":"checkbooks for my community account","topic_inferred":"order checkbooks"}
+{"id":"test384","category":"concepts","kind":"topic","action":"explain","topic_copied":"birding and bird watching","topic_inferred":"birding vs bird watching"}
+{"id":"test385","category":"spirituality","kind":"topic","action":"find","topic_copied":"black mermaids","topic_inferred":"Black mermaids"}
+{"id":"test386","category":"general","kind":"follow_up","action":"none","topic_copied":"","topic_inferred":""}
+{"id":"test387","category":"coding","kind":"topic","action":"suggest","topic_copied":"run a bash script periodically on ubuntu","topic_inferred":"scheduling Ubuntu bash scripts"}
+{"id":"test388","category":"spirituality","kind":"topic","action":"explain","topic_copied":"Jesus spoke Aramaic","topic_inferred":"language Jesus spoke"}
+{"id":"test389","category":"health","kind":"topic","action":"fix","topic_copied":"temperature, and it is 110 F","topic_inferred":"110 F fever"}
+{"id":"test390","category":"personal_support","kind":"topic","action":"suggest","topic_copied":"come out as bi to my family","topic_inferred":"coming out as bisexual"}
+{"id":"test391","category":"creative","kind":"topic","action":"create","topic_copied":"biography of George Washington","topic_inferred":"George Washington Tupac bio"}
+{"id":"test392","category":"society","kind":"topic","action":"suggest","topic_copied":"ATF","topic_inferred":"ATF constitutionality opinion"}
+{"id":"test393","category":"writing","kind":"topic","action":"edit","topic_copied":"How did the day go?","topic_inferred":"alien robot rephrase"}
+{"id":"test394","category":"planning","kind":"topic","action":"explain","topic_copied":"productivity myths","topic_inferred":"productivity myths"}
+{"id":"test395","category":"food","kind":"topic","action":"explain","topic_copied":"French Fries","topic_inferred":"origin of French fries"}
+{"id":"test396","category":"tech_help","kind":"topic","action":"suggest","topic_copied":"Betriebssystem ist am flexibelsten für einen RaspberryPi","topic_inferred":"Raspberry Pi OS choice"}
+{"id":"test397","category":"personal_support","kind":"topic","action":"suggest","topic_copied":"valentine's day","topic_inferred":"Valentine's Day wife ideas"}
+{"id":"test398","category":"my_account","kind":"topic","action":"do","topic_copied":"my bill","topic_inferred":"bill payment"}
+{"id":"test399","category":"concepts","kind":"topic","action":"find","topic_copied":"poisonous or not poisonous","topic_inferred":"poisonous animals classification"}
+{"id":"test400","category":"entertainment","kind":"topic","action":"suggest","topic_copied":"rock and roll drummer","topic_inferred":"best rock drummer"}

@@ -1,0 +1,60 @@
+{"id": "f001", "text": "put it in a table", "category": "data_sheets", "kind": "follow_up", "action": "edit", "topic_copied": ""}
+{"id": "f002", "text": "can you write something for me", "category": "writing", "kind": "unclear", "action": "create", "topic_copied": ""}
+{"id": "f003", "text": "which of those would you choose", "category": "general", "kind": "follow_up", "action": "suggest", "topic_copied": ""}
+{"id": "f004", "text": "tell me the difference", "category": "general", "kind": "unclear", "action": "explain", "topic_copied": ""}
+{"id": "f005", "text": "no the first one was better", "category": "general", "kind": "follow_up", "action": "edit", "topic_copied": ""}
+{"id": "f006", "text": "make a short poem on mangoes", "category": "creative", "kind": "topic", "action": "create", "topic_copied": "short poem on mangoes"}
+{"id": "f007", "text": "can you calculate this for me", "category": "math_reasoning", "kind": "unclear", "action": "solve", "topic_copied": ""}
+{"id": "f008", "text": "i need some advice", "category": "general", "kind": "unclear", "action": "suggest", "topic_copied": ""}
+{"id": "f009", "text": "i need to make a decision", "category": "general", "kind": "unclear", "action": "suggest", "topic_copied": ""}
+{"id": "f010", "text": "can you explain inflation again", "category": "concepts", "kind": "topic", "action": "explain", "topic_copied": "inflation"}
+{"id": "f011", "text": "not that, the one before", "category": "general", "kind": "follow_up", "action": "edit", "topic_copied": ""}
+{"id": "f012", "text": "mera ek sawal hai", "category": "general", "kind": "unclear", "action": "explain", "topic_copied": ""}
+{"id": "f013", "text": "what about the new pension rules for teachers", "category": "society", "kind": "topic", "action": "explain", "topic_copied": "new pension rules for teachers"}
+{"id": "f014", "text": "and on sundays?", "category": "general", "kind": "follow_up", "action": "find", "topic_copied": "sundays"}
+{"id": "f015", "text": "need your opinion on something", "category": "general", "kind": "unclear", "action": "suggest", "topic_copied": ""}
+{"id": "f016", "text": "what did you mean by that", "category": "general", "kind": "follow_up", "action": "explain", "topic_copied": ""}
+{"id": "f017", "text": "i want to learn something new", "category": "ideas", "kind": "unclear", "action": "suggest", "topic_copied": ""}
+{"id": "f018", "text": "aur iska price kya hai", "category": "shopping", "kind": "follow_up", "action": "find", "topic_copied": ""}
+{"id": "f019", "text": "i want to buy something nice", "category": "shopping", "kind": "unclear", "action": "suggest", "topic_copied": ""}
+{"id": "f020", "text": "again my wifi is down", "category": "tech_help", "kind": "topic", "action": "fix", "topic_copied": "wifi is down"}
+{"id": "f021", "text": "that didnt work, still the same error", "category": "tech_help", "kind": "follow_up", "action": "fix", "topic_copied": ""}
+{"id": "f022", "text": "which one should i choose", "category": "general", "kind": "follow_up", "action": "suggest", "topic_copied": ""}
+{"id": "f023", "text": "batao kaunsa lu", "category": "shopping", "kind": "follow_up", "action": "suggest", "topic_copied": ""}
+{"id": "f024", "text": "why did you pick that one", "category": "general", "kind": "follow_up", "action": "explain", "topic_copied": ""}
+{"id": "f025", "text": "is that safe for kids", "category": "general", "kind": "follow_up", "action": "find", "topic_copied": "safe for kids"}
+{"id": "f026", "text": "mujhe kuch likhwana hai", "category": "writing", "kind": "unclear", "action": "create", "topic_copied": ""}
+{"id": "f027", "text": "aur kitne din baki hai diwali me", "category": "spirituality", "kind": "topic", "action": "find", "topic_copied": "kitne din baki hai diwali me"}
+{"id": "f028", "text": "isko english me likh do", "category": "language", "kind": "follow_up", "action": "edit", "topic_copied": "english"}
+{"id": "f029", "text": "make the colours darker", "category": "image_generation", "kind": "follow_up", "action": "edit", "topic_copied": ""}
+{"id": "f030", "text": "iske alawa kuch aur batao", "category": "general", "kind": "follow_up", "action": "suggest", "topic_copied": ""}
+{"id": "f031", "text": "ek kaam tha tumse", "category": "general", "kind": "unclear", "action": "do", "topic_copied": ""}
+{"id": "f032", "text": "can you add a line about the deadline", "category": "writing", "kind": "follow_up", "action": "edit", "topic_copied": "deadline"}
+{"id": "f033", "text": "is it safe to eat raw eggs", "category": "health", "kind": "topic", "action": "find", "topic_copied": "eat raw eggs"}
+{"id": "f034", "text": "which one is bigger, jupiter or saturn", "category": "concepts", "kind": "topic", "action": "find", "topic_copied": "jupiter or saturn"}
+{"id": "f035", "text": "same but for my sister", "category": "general", "kind": "follow_up", "action": "create", "topic_copied": "my sister"}
+{"id": "f036", "text": "now do it in marathi", "category": "language", "kind": "follow_up", "action": "edit", "topic_copied": "marathi"}
+{"id": "f037", "text": "use simpler words this time", "category": "writing", "kind": "follow_up", "action": "edit", "topic_copied": ""}
+{"id": "f038", "text": "write a message", "category": "email_messages", "kind": "unclear", "action": "create", "topic_copied": ""}
+{"id": "f039", "text": "mujhe help chahiye", "category": "general", "kind": "unclear", "action": "suggest", "topic_copied": ""}
+{"id": "f040", "text": "phir uske baad kya karna hai", "category": "general", "kind": "follow_up", "action": "explain", "topic_copied": ""}
+{"id": "f041", "text": "itna lamba nahi, short me", "category": "writing", "kind": "follow_up", "action": "edit", "topic_copied": ""}
+{"id": "f042", "text": "explain that last part again", "category": "general", "kind": "follow_up", "action": "explain", "topic_copied": ""}
+{"id": "f043", "text": "ye wala nahi, dusra dikhao", "category": "general", "kind": "follow_up", "action": "find", "topic_copied": ""}
+{"id": "f044", "text": "what about for 5 people instead", "category": "general", "kind": "follow_up", "action": "edit", "topic_copied": "5 people"}
+{"id": "f045", "text": "ye gst number kaise check kare", "category": "business_tax", "kind": "topic", "action": "explain", "topic_copied": "gst number"}
+{"id": "f046", "text": "help me with my homework", "category": "study", "kind": "unclear", "action": "solve", "topic_copied": ""}
+{"id": "f047", "text": "that song from titanic, who sang it", "category": "entertainment", "kind": "topic", "action": "find", "topic_copied": "song from titanic"}
+{"id": "f048", "text": "and how much would that cost", "category": "shopping", "kind": "follow_up", "action": "find", "topic_copied": ""}
+{"id": "f049", "text": "can you check a document", "category": "file_analysis", "kind": "unclear", "action": "summarize", "topic_copied": ""}
+{"id": "f050", "text": "shorter route from pune to goa", "category": "travel", "kind": "topic", "action": "find", "topic_copied": "shorter route from pune to goa"}
+{"id": "f051", "text": "help me fix a problem", "category": "general", "kind": "unclear", "action": "fix", "topic_copied": ""}
+{"id": "f052", "text": "can it be done without sugar", "category": "food", "kind": "follow_up", "action": "edit", "topic_copied": "without sugar"}
+{"id": "f053", "text": "too long, cut it in half", "category": "writing", "kind": "follow_up", "action": "edit", "topic_copied": ""}
+{"id": "f054", "text": "kuch samajh nahi aa raha", "category": "general", "kind": "unclear", "action": "explain", "topic_copied": ""}
+{"id": "f055", "text": "ok but cheaper ones", "category": "shopping", "kind": "follow_up", "action": "suggest", "topic_copied": "cheaper ones"}
+{"id": "f056", "text": "remove the second point", "category": "writing", "kind": "follow_up", "action": "edit", "topic_copied": ""}
+{"id": "f057", "text": "give me two more like that", "category": "general", "kind": "follow_up", "action": "create", "topic_copied": ""}
+{"id": "f058", "text": "thoda aur funny banao", "category": "creative", "kind": "follow_up", "action": "edit", "topic_copied": ""}
+{"id": "f059", "text": "how much does it cost", "category": "shopping", "kind": "follow_up", "action": "find", "topic_copied": ""}
+{"id": "f060", "text": "kya ye pakka sahi hai", "category": "general", "kind": "follow_up", "action": "find", "topic_copied": ""}

@@ -1,0 +1,56 @@
+answered 107 of 107 blank: []
+ticked more than one: 23 own answer: [(('n023', 'action'), 'none'), (('n057', 'category'), 'ideas'), (('n060', 'action'), 'suggest'), (('n062', 'action'), 'suggest')]
+v2      {'category': 79, 'kind': 95, 'action': 82, 'topic': 87} all four: 55 | category+kind+topic: 65
+opus    {'category': 92, 'kind': 96, 'action': 87, 'topic': 91} all four: 72 | category+kind+topic: 81
+helium  {'category': 90, 'kind': 97, 'action': 87, 'topic': 85} all four: 66 | category+kind+topic: 75
+human       40 {'v2': {'category': 31, 'kind': 40, 'action': 35, 'topic': 37, 'all': 25}, 'opus': {'category': 35, 'kind': 40, 'action': 38, 'topic': 36, 'all': 33}, 'helium': {'category': 35, 'kind': 40, 'action': 38, 'topic': 35, 'all': 32}}
+hinglish    20 {'v2': {'category': 14, 'kind': 20, 'action': 17, 'topic': 19, 'all': 12}, 'opus': {'category': 20, 'kind': 20, 'action': 15, 'topic': 18, 'all': 13}, 'helium': {'category': 20, 'kind': 20, 'action': 15, 'topic': 17, 'all': 12}}
+everyday    20 {'v2': {'category': 17, 'kind': 20, 'action': 16, 'topic': 15, 'all': 11}, 'opus': {'category': 20, 'kind': 20, 'action': 20, 'topic': 19, 'all': 19}, 'helium': {'category': 20, 'kind': 20, 'action': 19, 'topic': 18, 'all': 17}}
+unclear     10 {'v2': {'category': 9, 'kind': 6, 'action': 7, 'topic': 9, 'all': 3}, 'opus': {'category': 8, 'kind': 6, 'action': 9, 'topic': 9, 'all': 3}, 'helium': {'category': 7, 'kind': 7, 'action': 9, 'topic': 9, 'all': 2}}
+follow_up   10 {'v2': {'category': 8, 'kind': 9, 'action': 7, 'topic': 7, 'all': 4}, 'opus': {'category': 9, 'kind': 10, 'action': 5, 'topic': 9, 'all': 4}, 'helium': {'category': 8, 'kind': 10, 'action': 6, 'topic': 6, 'all': 3}}
+
+n001 human | Identify which instrument is string or woodwind: Bassoon, Mandolin | topic: instrument is string or woodwind -> Bassoon, Mandolin / string or woodwind | conf 
+n004 human | What are the different ways to save money? | action: explain -> suggest | conf 
+n005 hinglish | pyaz ki kheti kab karni chahiye | category: health -> farming | conf 0.4198483618975014
+n008 unclear | something is wrong with it, what do i do | kind: unclear -> follow_up | conf 
+n011 unclear | is this a good idea | kind: unclear -> follow_up | conf 
+n012 hinglish | mera phone charge nahi ho raha kal se | category: urgent -> tech_help | conf 0.5767850608164512
+n019 hinglish | mera order abhi tak deliver nahi hua | topic: (none) -> order abhi tak deliver nahi hua | conf 
+n021 human | Identify which instrument is string or percussion: Hi-hat, Vihuela | topic: instrument is string or percussion -> string or percussion / Hi-hat, Vihuela | conf 
+n023 hinglish | makaan malik advance wapas nahi de raha | category: latest_info -> legal; action: explain -> none | conf 0.35823497268048005
+n024 everyday | book a cab to the airport for 5 am | action: create -> do | conf 
+n025 human | Give me a list of the best bodybuilders of all time. | category: shopping -> sports | conf 0.6495715217138344
+n026 human | What are some popular books about baseball? | category: entertainment -> sports | conf 0.9101668149121149
+n029 unclear | please solve my doubt | category: general -> study | conf 0.5110142724831859
+n035 unclear | i want to make something | kind: topic -> unclear; topic: something -> (none) | conf 
+n038 human | People love cats but can be highly divided about what breed of cat is the best - What is y | category: ideas -> general | conf 0.5350055335970879
+n041 everyday | is it legal to record a phone call without telling the other person | action: explain -> find; topic: phone call -> record a phone call without telling the other person | conf 
+n046 follow_up | isme thoda masala kam kar do | category: writing -> food; topic: (none) -> masala | conf 0.55631775392156
+n047 follow_up | ok and after that? | action: none -> explain | conf 
+n050 everyday | which laptop bag should i get for a 16 inch laptop | topic: laptop bag should i get for a 16 inch laptop -> laptop bag | conf 
+n056 everyday | which sip is good for 5 years | category: shopping -> personal_finance; topic: sip is good for 5 years -> sip | conf 0.9225183307720732
+n057 human | How can I make my bike more aerodynamic? | category: shopping -> ideas | conf 0.6962693046816868
+n058 hinglish | sabse sasti 5g phone kaunsi hai | category: tech_help -> shopping | conf 0.4993178684923511
+n059 everyday | generate a sql query to find duplicate emails | topic: duplicate emails -> sql query to find duplicate emails | conf 
+n060 follow_up | you forgot the last part | action: explain -> suggest | conf 
+n062 follow_up | no, i meant the blue one | action: create -> suggest; topic: (none) -> blue one | conf 
+n065 unclear | kuch accha batao | action: explain -> suggest | conf 
+n066 human | Why are dogs so good at smelling? | category: health -> concepts | conf 0.5007915768080305
+n068 human | Is it safe to invest in cryptocurrency? | topic: cryptocurrency -> invest in cryptocurrency | conf 
+n071 human | What type of brushes are typically used to create an acrylic painting? | action: find -> explain | conf 
+n072 everyday | quiz me on the indian freedom struggle | category: society -> study; action: explain -> create | conf 0.9942888980567829
+n073 human | Give me the top 5 burger places in Chicago | category: travel -> food | conf 0.49634171278392514
+n074 follow_up | what if i only have two days | kind: topic -> follow_up | conf 
+n075 hinglish | 12th ke baad kya kare science wale | category: study -> career | conf 0.9878458981294392
+n077 follow_up | wahi cheez hindi me batao | category: general -> language; topic: (none) -> hindi | conf 0.4118648189422761
+n078 everyday | train my puppy to stop biting, any tips | category: personal_support -> general | conf 0.4915309132331889
+n081 unclear | mujhe ek cheez puchni thi | action: suggest -> find | conf 
+n082 everyday | my sister got engaged and i feel left behind | action: suggest -> none | conf 
+n083 hinglish | kal ka mausam kaisa rahega delhi me | category: personal_support -> latest_info; action: suggest -> find | conf 0.19854883744346508
+n085 human | Why do humans fall in love? | category: personal_support -> concepts | conf 0.3867749061891011
+n086 human | Categorize the following data types into personal or business data: e-mail address, financ | category: file_analysis -> concepts; action: create -> solve | conf 0.44844013485028017
+n088 human | Are you ever too old for anything? | category: general -> society; action: explain -> suggest | conf 0.9939528865003991
+n089 unclear | i need to send a message to someone | kind: topic -> unclear; action: create -> do | conf 
+n090 hinglish | bijli ka bill kaise kam kare | action: fix -> suggest | conf 
+n091 human | What is the US Congress | action: find -> explain | conf 
+n094 everyday | turn this paragraph into bullet points | topic: paragraph -> paragraph into bullet points | conf 

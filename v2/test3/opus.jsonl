@@ -1,0 +1,100 @@
+{"text": "write a complaint letter to the electricity board about frequent power cuts", "category": "email_messages", "kind": "topic", "action": "create", "topic": "complaint letter to the electricity board"}
+{"text": "wahi cheez hindi me batao", "category": "language", "kind": "follow_up", "action": "edit", "topic": "hindi"}
+{"text": "train my puppy to stop biting, any tips", "category": "general", "kind": "topic", "action": "suggest", "topic": "puppy to stop biting"}
+{"text": "Help me understand how I would grow a garden in my backyard", "category": "farming", "kind": "topic", "action": "explain", "topic": "garden in my backyard"}
+{"text": "Create a checklist of newborn essentials.", "category": "planning", "kind": "topic", "action": "create", "topic": "checklist of newborn essentials"}
+{"text": "mujhe ek cheez puchni thi", "category": "general", "kind": "unclear", "action": "find", "topic": ""}
+{"text": "my sister got engaged and i feel left behind", "category": "personal_support", "kind": "topic", "action": "none", "topic": "feel left behind"}
+{"text": "kal ka mausam kaisa rahega delhi me", "category": "latest_info", "kind": "topic", "action": "find", "topic": "mausam"}
+{"text": "is shabd ka matlab batao: utkrisht", "category": "language", "kind": "topic", "action": "find", "topic": "utkrisht"}
+{"text": "Why do humans fall in love?", "category": "concepts", "kind": "topic", "action": "explain", "topic": "humans fall in love"}
+{"text": "Categorize the following data types into personal or business data: e-mail address, financials, government identifiers, system designs, marketing materials, credit card numbers", "category": "concepts", "kind": "topic", "action": "solve", "topic": "personal or business data"}
+{"text": "help me prepare", "category": "general", "kind": "unclear", "action": "suggest", "topic": ""}
+{"text": "Are you ever too old for anything?", "category": "society", "kind": "topic", "action": "suggest", "topic": "too old for anything"}
+{"text": "i need to send a message to someone", "category": "email_messages", "kind": "unclear", "action": "create", "topic": ""}
+{"text": "bijli ka bill kaise kam kare", "category": "personal_finance", "kind": "topic", "action": "suggest", "topic": "bijli ka bill"}
+{"text": "What is the US Congress", "category": "society", "kind": "topic", "action": "explain", "topic": "US Congress"}
+{"text": "swap the second and third paragraph", "category": "writing", "kind": "follow_up", "action": "edit", "topic": ""}
+{"text": "python me loop kaise likhte hai", "category": "coding", "kind": "topic", "action": "explain", "topic": "python me loop"}
+{"text": "turn this paragraph into bullet points", "category": "writing", "kind": "topic", "action": "edit", "topic": "paragraph into bullet points"}
+{"text": "How many languages are spoken in the country of Nigeria?", "category": "society", "kind": "topic", "action": "find", "topic": "languages are spoken in the country of Nigeria"}
+{"text": "how long will it take", "category": "general", "kind": "follow_up", "action": "find", "topic": ""}
+{"text": "ghar pe pizza kaise banate hai bina oven ke", "category": "food", "kind": "topic", "action": "explain", "topic": "pizza kaise banate hai bina oven ke"}
+{"text": "karwa chauth kyu manate hai", "category": "spirituality", "kind": "topic", "action": "explain", "topic": "karwa chauth"}
+{"text": "Who played Billy the Kid in The Left Handed Gun", "category": "entertainment", "kind": "topic", "action": "find", "topic": "Billy the Kid in The Left Handed Gun"}
+{"text": "make an invitation card image for a housewarming", "category": "image_generation", "kind": "topic", "action": "create", "topic": "invitation card image for a housewarming"}
+{"text": "Identify which instrument is string or woodwind: Bassoon, Mandolin", "category": "entertainment", "kind": "topic", "action": "find", "topic": "string or woodwind"}
+{"text": "mummy papa meri baat nahi samajhte", "category": "personal_support", "kind": "topic", "action": "none", "topic": "mummy papa meri baat nahi samajhte"}
+{"text": "Is caffeine good for mental health?", "category": "health", "kind": "topic", "action": "explain", "topic": "caffeine good for mental health"}
+{"text": "What are the different ways to save money?", "category": "personal_finance", "kind": "topic", "action": "suggest", "topic": "ways to save money"}
+{"text": "pyaz ki kheti kab karni chahiye", "category": "farming", "kind": "topic", "action": "find", "topic": "pyaz ki kheti"}
+{"text": "In the series A Song of Ice and Fire, who is the founder of House Oakheart?", "category": "entertainment", "kind": "topic", "action": "find", "topic": "founder of House Oakheart"}
+{"text": "how do vaccines work", "category": "concepts", "kind": "topic", "action": "explain", "topic": "vaccines"}
+{"text": "something is wrong with it, what do i do", "category": "general", "kind": "unclear", "action": "fix", "topic": ""}
+{"text": "boss ko sick leave ka message likh do", "category": "email_messages", "kind": "topic", "action": "create", "topic": "sick leave ka message"}
+{"text": "Why Netherland is famous?", "category": "travel", "kind": "topic", "action": "explain", "topic": "Netherland"}
+{"text": "is this a good idea", "category": "general", "kind": "follow_up", "action": "suggest", "topic": ""}
+{"text": "mera phone charge nahi ho raha kal se", "category": "tech_help", "kind": "topic", "action": "fix", "topic": "phone charge nahi ho raha"}
+{"text": "where do aliens come from", "category": "concepts", "kind": "topic", "action": "explain", "topic": "aliens"}
+{"text": "can you suggest a good one", "category": "general", "kind": "follow_up", "action": "suggest", "topic": ""}
+{"text": "What is the largest city in the South Hemisphere?", "category": "entertainment", "kind": "topic", "action": "find", "topic": "largest city in the South Hemisphere"}
+{"text": "What were the first ten states to enter the union of the United States?", "category": "society", "kind": "topic", "action": "find", "topic": "first ten states to enter the union"}
+{"text": "Why is there an Irish pub everywhere you go?", "category": "society", "kind": "topic", "action": "explain", "topic": "Irish pub everywhere"}
+{"text": "What are some good body weight exercises for shoulders?", "category": "health", "kind": "topic", "action": "suggest", "topic": "body weight exercises for shoulders"}
+{"text": "mera order abhi tak deliver nahi hua", "category": "my_account", "kind": "topic", "action": "fix", "topic": "order abhi tak deliver nahi hua"}
+{"text": "What are some common sauces or toppings for tacos?", "category": "food", "kind": "topic", "action": "suggest", "topic": "sauces or toppings for tacos"}
+{"text": "Identify which instrument is string or percussion: Hi-hat, Vihuela", "category": "entertainment", "kind": "topic", "action": "find", "topic": "string or percussion"}
+{"text": "Name four pork products I could expect to find in a delicatessen", "category": "food", "kind": "topic", "action": "find", "topic": "pork products"}
+{"text": "makaan malik advance wapas nahi de raha", "category": "legal", "kind": "topic", "action": "fix", "topic": "makaan malik advance wapas nahi de raha"}
+{"text": "book a cab to the airport for 5 am", "category": "travel", "kind": "topic", "action": "do", "topic": "cab to the airport"}
+{"text": "Give me a list of the best bodybuilders of all time.", "category": "sports", "kind": "topic", "action": "suggest", "topic": "best bodybuilders of all time"}
+{"text": "What are some popular books about baseball?", "category": "sports", "kind": "topic", "action": "suggest", "topic": "books about baseball"}
+{"text": "summarize the attached research paper in five points", "category": "file_analysis", "kind": "topic", "action": "summarize", "topic": "attached research paper"}
+{"text": "What are the best hikes near Portland Oregon.", "category": "travel", "kind": "topic", "action": "suggest", "topic": "hikes near Portland Oregon"}
+{"text": "please solve my doubt", "category": "study", "kind": "unclear", "action": "solve", "topic": ""}
+{"text": "How many episodes of the second season of Game of Thrones did Alan Taylor direct?", "category": "entertainment", "kind": "topic", "action": "find", "topic": "second season of Game of Thrones"}
+{"text": "now explain it like im ten", "category": "general", "kind": "follow_up", "action": "explain", "topic": ""}
+{"text": "What is appealing about Charleston in South Carolina?", "category": "travel", "kind": "topic", "action": "explain", "topic": "Charleston in South Carolina"}
+{"text": "mere account se paise kat gaye bina otp ke", "category": "urgent", "kind": "topic", "action": "fix", "topic": "account se paise kat gaye bina otp ke"}
+{"text": "when will my replacement card arrive", "category": "my_account", "kind": "topic", "action": "find", "topic": "replacement card"}
+{"text": "i want to make something", "category": "general", "kind": "unclear", "action": "create", "topic": ""}
+{"text": "ek acchi si love story sunao", "category": "creative", "kind": "topic", "action": "create", "topic": "love story"}
+{"text": "resume me hobbies likhna chahiye kya", "category": "career", "kind": "topic", "action": "suggest", "topic": "resume me hobbies"}
+{"text": "People love cats but can be highly divided about what breed of cat is the best - What is your favorite, and why?", "category": "general", "kind": "topic", "action": "suggest", "topic": "breed of cat"}
+{"text": "someone withdrew cash from my atm card just now", "category": "urgent", "kind": "topic", "action": "fix", "topic": "someone withdrew cash from my atm card"}
+{"text": "how much protein is in 100 grams of paneer", "category": "health", "kind": "topic", "action": "find", "topic": "protein is in 100 grams of paneer"}
+{"text": "is it legal to record a phone call without telling the other person", "category": "legal", "kind": "topic", "action": "find", "topic": "record a phone call without telling the other person"}
+{"text": "Identify which instrument is string or percussion: Madhalam, Erhu", "category": "entertainment", "kind": "topic", "action": "find", "topic": "string or percussion"}
+{"text": "What happens if the sky falls down?", "category": "concepts", "kind": "topic", "action": "explain", "topic": "sky falls down"}
+{"text": "gst return bharne ki last date kya hai", "category": "business_tax", "kind": "topic", "action": "find", "topic": "gst return bharne ki last date"}
+{"text": "Tell me about toys that can help children learn to write.", "category": "shopping", "kind": "topic", "action": "suggest", "topic": "toys that can help children learn to write"}
+{"text": "isme thoda masala kam kar do", "category": "food", "kind": "follow_up", "action": "edit", "topic": "masala"}
+{"text": "ok and after that?", "category": "general", "kind": "follow_up", "action": "explain", "topic": ""}
+{"text": "When will we go interplanetary?", "category": "concepts", "kind": "topic", "action": "explain", "topic": "interplanetary"}
+{"text": "a little more formal please", "category": "writing", "kind": "follow_up", "action": "edit", "topic": ""}
+{"text": "which laptop bag should i get for a 16 inch laptop", "category": "shopping", "kind": "topic", "action": "suggest", "topic": "laptop bag"}
+{"text": "What should I do if I'm feeling depressed?", "category": "personal_support", "kind": "topic", "action": "fix", "topic": "feeling depressed"}
+{"text": "Can you brainstorm some ideas for blog posts about Kubernetes?", "category": "ideas", "kind": "topic", "action": "suggest", "topic": "blog posts about Kubernetes"}
+{"text": "What are some good kids activities on Lake Norman, NC?", "category": "travel", "kind": "topic", "action": "suggest", "topic": "kids activities on Lake Norman, NC"}
+{"text": "and which one is cheaper", "category": "shopping", "kind": "follow_up", "action": "find", "topic": ""}
+{"text": "suggest a 7 day vegetarian meal plan", "category": "food", "kind": "topic", "action": "create", "topic": "7 day vegetarian meal plan"}
+{"text": "which sip is good for 5 years", "category": "personal_finance", "kind": "topic", "action": "suggest", "topic": "sip"}
+{"text": "How can I make my bike more aerodynamic?", "category": "sports", "kind": "topic", "action": "suggest", "topic": "bike more aerodynamic"}
+{"text": "sabse sasti 5g phone kaunsi hai", "category": "shopping", "kind": "topic", "action": "suggest", "topic": "sabse sasti 5g phone"}
+{"text": "generate a sql query to find duplicate emails", "category": "coding", "kind": "topic", "action": "create", "topic": "sql query to find duplicate emails"}
+{"text": "you forgot the last part", "category": "general", "kind": "follow_up", "action": "edit", "topic": ""}
+{"text": "How would you train for a marathon?", "category": "sports", "kind": "topic", "action": "suggest", "topic": "train for a marathon"}
+{"text": "no, i meant the blue one", "category": "general", "kind": "follow_up", "action": "edit", "topic": "blue one"}
+{"text": "is baar ipl kaun jeeta", "category": "latest_info", "kind": "topic", "action": "find", "topic": "ipl"}
+{"text": "whats the score of the india match", "category": "latest_info", "kind": "topic", "action": "find", "topic": "score of the india match"}
+{"text": "kuch accha batao", "category": "general", "kind": "unclear", "action": "suggest", "topic": ""}
+{"text": "Why are dogs so good at smelling?", "category": "concepts", "kind": "topic", "action": "explain", "topic": "dogs so good at smelling"}
+{"text": "my earbuds only play sound on the left side", "category": "tech_help", "kind": "topic", "action": "fix", "topic": "earbuds only play sound on the left side"}
+{"text": "Is it safe to invest in cryptocurrency?", "category": "personal_finance", "kind": "topic", "action": "suggest", "topic": "invest in cryptocurrency"}
+{"text": "sar dard ho raha hai subah se kya karu", "category": "health", "kind": "topic", "action": "fix", "topic": "sar dard"}
+{"text": "convert 5 feet 8 inches to cm", "category": "math_reasoning", "kind": "topic", "action": "solve", "topic": "5 feet 8 inches to cm"}
+{"text": "What type of brushes are typically used to create an acrylic painting?", "category": "creative", "kind": "topic", "action": "find", "topic": "brushes"}
+{"text": "quiz me on the indian freedom struggle", "category": "study", "kind": "topic", "action": "create", "topic": "indian freedom struggle"}
+{"text": "Give me the top 5 burger places in Chicago", "category": "travel", "kind": "topic", "action": "suggest", "topic": "burger places in Chicago"}
+{"text": "what if i only have two days", "category": "travel", "kind": "follow_up", "action": "edit", "topic": "two days"}
+{"text": "12th ke baad kya kare science wale", "category": "career", "kind": "topic", "action": "suggest", "topic": "12th ke baad"}

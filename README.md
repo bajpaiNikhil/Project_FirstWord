@@ -45,11 +45,62 @@ Then `python -m firstword.phone_report` writes `results/phone/summary.csv`.
 ONNX Runtime's official builds report usage to Microsoft by default. The app removes its network permissions and
 reporting component, and both the app and `export_phone` set `ORT_DISABLE_TELEMETRY=1`.
 
+## Version 2: what the message is about, and a memory for the chat
+Version 1 (the demo above) names one category. Version 2 reads four things from a message, in one pass of one small model:
+
+| It reads | Choices | "fix my python code for sorting a list" |
+|---|---|---|
+| **Category** | 33, such as `coding`, `food`, `travel`, `urgent` | `coding` |
+| **Kind** | `topic`, `follow_up`, `greeting`, `unclear` | `topic` |
+| **Action** | 10, such as `explain`, `create`, `edit`, `fix` | `fix` |
+| **Topic** | words copied from the message | python code for sorting a list |
+
+The opening line is a fixed template filled with the topic: "Working on python code for sorting a list…". No LLM is involved.
+
+**It follows the chat.** A small memory outside the model keeps the current subject, so a follow-up gets a sensible line:
+
+| You type | Kind | Opening line |
+|---|---|---|
+| how do i make pasta at home | `topic` | Looking up pasta at home… |
+| make it spicier | `follow_up` | Looking up pasta at home… |
+| thanks | `greeting` | You're welcome! |
+
+- When a message may not stand on its own, the model reads it again next to the previous one.
+- When the category is unsure but the topic is clear, it says "Looking into {topic}…" instead of guessing a category.
+- The memory lives only in RAM. It clears on "Forget", "New chat", closing the app, 30 quiet minutes, or an urgent message.
+
+**How good is it?** On real messages that were kept out of training:
+
+| Test | Result |
+|---|---|
+| Category, 400 messages | 80.8% |
+| Kind | 96.8% |
+| Action | 78.0% |
+| Topic, on the 387 that have one | 77.0% |
+| Follow-ups found, 500 pairs of messages from real chats | 172 of 240 (9 false alarms in the other 260) |
+| Right category inside a chat, same 500 pairs | 68.6% |
+| Phone and Python give the same answer | 531 of 531 |
+| Time on the phone (Snapdragon 8+ Gen 1), median | 14.5 ms, or 23 ms when it reads the previous message too |
+
+These tests were also run on earlier versions during development, so expect slightly lower numbers on new messages.
+The times come from a quick check, not the full benchmark used for version 1.
+
+**Where it still fails**
+- It misses more than a quarter of follow-ups. After "plan a trip to goa", it takes "what if it rains" as a new topic.
+- Some topics are too long, such as "laptop is good for video editing".
+- It is tuned for English. Hinglish often works, but less reliably.
+- The model file is 91 MB. A smaller 8-bit version has not been made yet.
+
+**Try it.** The side app is in `v2/check100/phone_app/`, with its own README. It installs next to the demo app.
+The code is in `src/firstword/v2/`, and `v2/NIGHT_LOG.md` tells the story of each training round.
+The trained v2 model and its training messages are not in this repo, because they include real people's chat messages.
+You can read the code and run its fast tests (`pytest tests/test_v2_memory.py`), but the exact model can't be rebuilt from here.
+
 Layout: `data/` inputs, `work/` intermediates, `results/` final numbers + charts.
 
 ## Not in this repo
-Trained models and raw teacher output stay out of git because of their size. The cleaned training data is here, in `work/clean/`.
-To rebuild the model the phone app uses, run these before the phone steps above:
+Trained models and raw teacher output stay out of git because of their size. The cleaned training data for version 1 is here, in `work/clean/`.
+To rebuild the model the demo app uses, run these before the phone steps above:
 ```
 python -m firstword.students.b_minilm --arms clinc   # -> work/models/b_minilm__clinc
 python -m firstword.export_phone                     # -> android/app/src/*/assets
@@ -57,8 +108,14 @@ python -m firstword.export_phone                     # -> android/app/src/*/asse
 A retrained model can differ slightly from the one behind the published numbers.
 
 ## Credits
-- **CLINC150** (`data/clinc/`, converted to JSONL): Larson et al., "An Evaluation Dataset for Intent Classification and
+- **CLINC150** (`data/clinc/`, converted to JSONL; a few messages in `v2/label/`): Larson et al., "An Evaluation Dataset for Intent Classification and
   Out-of-Scope Prediction", EMNLP-IJCNLP 2019, https://www.aclweb.org/anthology/D19-1131.
   Licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- **OpenAssistant OASST1** (messages in `v2/label/`, also used for training): https://huggingface.co/datasets/OpenAssistant/oasst1.
+  Licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+- **Databricks Dolly 15k** (messages in `v2/label/` and `v2/test3/`, also used for training): https://huggingface.co/datasets/databricks/databricks-dolly-15k.
+  Licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Labels were added; the messages keep that licence.
+- **WildChat-1M** (used for training and testing, messages not included here): https://huggingface.co/datasets/allenai/WildChat-1M.
+  Licensed under [ODC-BY](https://opendatacommons.org/licenses/by/1-0/).
 - **Base model:** [`sentence-transformers/all-MiniLM-L6-v2`](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2).
 - **Roboto Flex** font: SIL Open Font License, see `android/licences/RobotoFlex-OFL.txt`.

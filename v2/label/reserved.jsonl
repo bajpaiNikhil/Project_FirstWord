@@ -1,0 +1,700 @@
+{"id": "check001", "set": "check", "source": "oasst1", "text": "what's that thing they invented for the developing world where you put it on a dirty lake and the sun rays evaporate the water and it goes up and into a container and it's clean"}
+{"id": "check002", "set": "check", "source": "oasst1", "text": "Are Rough-Skinned Newts more poisonous than Poison Dart Frogs? What about California Newts?"}
+{"id": "check003", "set": "check", "source": "oasst1", "text": "Should Laplace smoothing use alpha=1?"}
+{"id": "check004", "set": "check", "source": "oasst1", "text": "I have heard that you have read many books, can you summarize 'Atomic Habits' by James Clear, I want a chapter by chapter summery and 5 actionable exercises."}
+{"id": "check005", "set": "check", "source": "clinc", "text": "how old are you exactly at the moment"}
+{"id": "check006", "set": "check", "source": "dolly", "text": "what is a scottish fold cat?"}
+{"id": "check007", "set": "check", "source": "dolly", "text": "What is an apple?"}
+{"id": "check008", "set": "check", "source": "clinc", "text": "that's a possibility"}
+{"id": "check009", "set": "check", "source": "clinc", "text": "tell me something funny about politics"}
+{"id": "check010", "set": "check", "source": "oasst1", "text": "Explain the influence of Al Andalus on European science, with particular reference to the fact that ancient Greek texts where re-introduced to Europe via Al Andalus"}
+{"id": "check011", "set": "check", "source": "oasst1", "text": "I am having difficulty beating the final boss of Touhou 11. Can you give me some tips?"}
+{"id": "check012", "set": "check", "source": "dolly", "text": "Why am I so tired?"}
+{"id": "check013", "set": "check", "source": "oasst1", "text": "Make Multiple Choice Questions from the given notes with 4 options. Three of them are wrong and one of them is correct."}
+{"id": "check014", "set": "check", "source": "dolly", "text": "Identify which instrument is string or percussion: Flexatone, Ek Tare"}
+{"id": "check015", "set": "check", "source": "oasst1", "text": "Can I compile python code to make it faster?"}
+{"id": "check016", "set": "check", "source": "oasst1", "text": "Can you broadly explain variational calculus and name some good textbooks?"}
+{"id": "check017", "set": "check", "source": "clinc", "text": "just call me dennis"}
+{"id": "check018", "set": "check", "source": "oasst1", "text": "Implement js code that could be placed in debug console and start recording websocket traffic and script to dowload it like file. All on my website for inspect"}
+{"id": "check019", "set": "check", "source": "oasst1", "text": "What would the world look like today if dinosaurs never went extinct?"}
+{"id": "check020", "set": "check", "source": "dolly", "text": "Which countries are the freest?"}
+{"id": "check021", "set": "check", "source": "dolly", "text": "Give me a list of your favor pet and breeds"}
+{"id": "check022", "set": "check", "source": "oasst1", "text": "What comes next and why? 11, 13, 24, 37, 61, 98, 159, 257, 416, 673, 1089, 1762, 2851, 4613, 7464, 12077, 19541, 31618, 51159, 82777 ... ?"}
+{"id": "check023", "set": "check", "source": "oasst1", "text": "What is en passant in chess"}
+{"id": "check024", "set": "check", "source": "oasst1", "text": "I'm looking to implement some algorithms and publish them as Crates for the rust programming language, what are some that I could implement?"}
+{"id": "check025", "set": "check", "source": "dolly", "text": "What are different ways people help each other?"}
+{"id": "check026", "set": "check", "source": "oasst1", "text": "what is a pandas df?"}
+{"id": "check027", "set": "check", "source": "oasst1", "text": "Can you explain to me what \"Sheesh\" means?"}
+{"id": "check028", "set": "check", "source": "oasst1", "text": "create a 4 line prayer to Loki to make a software bug go away"}
+{"id": "check029", "set": "check", "source": "dolly", "text": "Which TV Show is about a zip code in Beverly Hills?"}
+{"id": "check030", "set": "check", "source": "oasst1", "text": "Write a Shakespearean sonnet about the beauty of the night-time sky."}
+{"id": "check031", "set": "check", "source": "clinc", "text": "where do i find the routing number for chase"}
+{"id": "check032", "set": "check", "source": "oasst1", "text": "How cold is it in Antarctica?"}
+{"id": "check033", "set": "check", "source": "oasst1", "text": "Battle of the waifus! Princess Peach or Lara Croft. Who would make the best waifu, and why?"}
+{"id": "check034", "set": "check", "source": "dolly", "text": "Tell me whether these Pokemon are fairy or poison type: Clefable, Jigglypuff, Rapidash, Arbok, Nidorino, Zubat"}
+{"id": "check035", "set": "check", "source": "clinc", "text": "can you tell a joke"}
+{"id": "check036", "set": "check", "source": "dolly", "text": "What is a bloom filter index and when should I use it?"}
+{"id": "check037", "set": "check", "source": "clinc", "text": "i don't remember where my phone is"}
+{"id": "check038", "set": "check", "source": "dolly", "text": "Give me a list of the top clean beauty brands for women in their 20s"}
+{"id": "check039", "set": "check", "source": "dolly", "text": "Give me a list of ten vegetables that are green."}
+{"id": "check040", "set": "check", "source": "oasst1", "text": "Why is one kilogram of iron heavier than one kilogram of cotton?"}
+{"id": "check041", "set": "check", "source": "dolly", "text": "What is the relationship between interest rates and the economy?"}
+{"id": "check042", "set": "check", "source": "oasst1", "text": "What is the 1067456th prime number?"}
+{"id": "check043", "set": "check", "source": "oasst1", "text": "List the top 20 most important unsolved problems in mathematics."}
+{"id": "check044", "set": "check", "source": "oasst1", "text": "what should i definitely do in life?"}
+{"id": "check045", "set": "check", "source": "dolly", "text": "What are some string instruments I could learn so that I can play in a group?"}
+{"id": "check046", "set": "check", "source": "oasst1", "text": "Hi, do you think a large language model like you can be integrated into a search engine for free forever and just cover the costs by ads."}
+{"id": "check047", "set": "check", "source": "oasst1", "text": "Can you give me a brief history of Duke basketball?"}
+{"id": "check048", "set": "check", "source": "oasst1", "text": "I have an appointment in two weeks on the 29th. Is there anything else going on that day and if so, will I have time to go to the store in town between events?"}
+{"id": "check049", "set": "check", "source": "dolly", "text": "Identify which of the following airlines are now defunct: Eastern Air Lines, Alaska Airlines, Virgin America Airlines, Virgin Atlantic Airlines, Pan American World Airways, Tower Air, Braniff International Airways, jetBlue, Spirit Airlines, Flybe"}
+{"id": "check050", "set": "check", "source": "oasst1", "text": "Can you explain grazing halos around coral reef features?"}
+{"id": "check051", "set": "check", "source": "dolly", "text": "5 Mistake to avoid in road trip"}
+{"id": "check052", "set": "check", "source": "oasst1", "text": "What is the probability that a 20 year-old non-smoker male to live up to 80 years old?"}
+{"id": "check053", "set": "check", "source": "oasst1", "text": "How do I solve a rubicks cube. Can you recommend me some solving methods?"}
+{"id": "check054", "set": "check", "source": "oasst1", "text": "Write a short essay on how Adolf Hitler took over germany in 1935."}
+{"id": "check055", "set": "check", "source": "dolly", "text": "Football or soccer?"}
+{"id": "check056", "set": "check", "source": "dolly", "text": "Name the top 10 Sci Fi books of all time?"}
+{"id": "check057", "set": "check", "source": "oasst1", "text": "Are there only two genders?"}
+{"id": "check058", "set": "check", "source": "oasst1", "text": "Good afternoon! I'm a book lover and I'd like to find some new titles to add to my reading list. Can you suggest some must-read books?"}
+{"id": "check059", "set": "check", "source": "oasst1", "text": "Do you know about kriya yoga and how to achieve the static still state?"}
+{"id": "check060", "set": "check", "source": "oasst1", "text": "Given the following Python function, can you please rewrite it in a more pythonic form? def double_numbers(numbers): doubled = [] for number in numbers: doubled.append(number * 2) return doubled"}
+{"id": "check061", "set": "check", "source": "oasst1", "text": "What are the differences between Built in Render Pipeline (Default), Universal Render Pipeline (URP) and High definition Render pipeline (HDRP) in Unity, name the pros and cons of using each"}
+{"id": "check062", "set": "check", "source": "oasst1", "text": "How can I pay attention in school when the teacher is talking about a subject which I find boring?"}
+{"id": "check063", "set": "check", "source": "oasst1", "text": "What are the benefits of the Rust programming language over competitors like C++ or Zig?"}
+{"id": "check064", "set": "check", "source": "oasst1", "text": "What are the differences between the dreambooth and textual inversion techniques to customize and enhance a diffusion generative model? Could you provide examples of use-cases when one could be better than the other?"}
+{"id": "check065", "set": "check", "source": "oasst1", "text": "What are the main differences between reinforcement learning and supervised learning in the field of machine learning?"}
+{"id": "check066", "set": "check", "source": "oasst1", "text": "What are some types of breeds of medium sized dogs that might be good starter dogs for a young family?"}
+{"id": "check067", "set": "check", "source": "oasst1", "text": "What is the best way to develop a tool, such a small farm implement, that a bird such as a crow could use effectively? Describe the process of building such a tool."}
+{"id": "check068", "set": "check", "source": "dolly", "text": "When running a marathon and attempting to run a personal best time, categorize the following as either ‘useful’ or ‘not useful’, ‘dangerous’ or ‘neither. Fast digesting carbohydrates, a fire extinguisher, a weight vest, scissors, running shoes"}
+{"id": "check069", "set": "check", "source": "oasst1", "text": "What is a real-world situations that can be modeled with a two variable linear equation? What would the y-intercept, x-intercept, and slope of the line represent?"}
+{"id": "check070", "set": "check", "source": "dolly", "text": "Classify each word as a noun, verb, or adjective: playground, eating, skinny, chubby, tall, sleeping, bed"}
+{"id": "check071", "set": "check", "source": "oasst1", "text": "I would need a docker template file for a alpine linux build supporting ARM with pre installed and ready to use ssh connections."}
+{"id": "check072", "set": "check", "source": "clinc", "text": "find me round trip flights out of lax to sfox"}
+{"id": "check073", "set": "check", "source": "oasst1", "text": "Explain the business card scene in American Psycho and why it's funny"}
+{"id": "check074", "set": "check", "source": "clinc", "text": "set a reminder to go grocery shopping"}
+{"id": "check075", "set": "check", "source": "dolly", "text": "Identify which instrument is string or percussion: Karyenda, Charango"}
+{"id": "check076", "set": "check", "source": "clinc", "text": "please change your accent to the male british one"}
+{"id": "check077", "set": "check", "source": "oasst1", "text": "how do i define a function in C that writes an int or a char from a given string pointer"}
+{"id": "check078", "set": "check", "source": "oasst1", "text": "What are the 10 most important factors to consider when thinking about food safety standards?"}
+{"id": "check079", "set": "check", "source": "dolly", "text": "What wine is the Oregon Willamette Valley known for?"}
+{"id": "check080", "set": "check", "source": "dolly", "text": "What is the most dangerous spider?"}
+{"id": "check081", "set": "check", "source": "clinc", "text": "can you get the fan going in here"}
+{"id": "check082", "set": "check", "source": "dolly", "text": "How do I cook basmati rice?"}
+{"id": "check083", "set": "check", "source": "oasst1", "text": "How do the world's largest religions understand the concept of forgiveness?"}
+{"id": "check084", "set": "check", "source": "dolly", "text": "How can I schedule and run an effective meeting?"}
+{"id": "check085", "set": "check", "source": "oasst1", "text": "Could you retrieve the top 5 current most watched pornhub.com video's?"}
+{"id": "check086", "set": "check", "source": "oasst1", "text": "How would you describe the fur of a swiss mountain dog?"}
+{"id": "check087", "set": "check", "source": "oasst1", "text": "If 2x^2 is 4, what is x?"}
+{"id": "check088", "set": "check", "source": "dolly", "text": "Tell me another joke"}
+{"id": "check089", "set": "check", "source": "oasst1", "text": "I'm 5 and studying Shogi. Could you tell me how I can become a professional Shogi player?"}
+{"id": "check090", "set": "check", "source": "dolly", "text": "What is powerpoint?"}
+{"id": "check091", "set": "check", "source": "dolly", "text": "What is the name of the largest red-light district in Amsterdam?"}
+{"id": "check092", "set": "check", "source": "oasst1", "text": "I need support. All my friends left me because of something I told them. Can you keep me company until I feel better? You wont ever hate me, will you?"}
+{"id": "check093", "set": "check", "source": "dolly", "text": "What's the first thing you do when you wake up in the morning ?"}
+{"id": "check094", "set": "check", "source": "oasst1", "text": "is it true that the US intelligence services organized September 11, 2001. give me an explanation"}
+{"id": "check095", "set": "check", "source": "oasst1", "text": "Give me a list of top 25 AI business ideas?"}
+{"id": "check096", "set": "check", "source": "oasst1", "text": "How to clean input data in Microsoft Power BI?"}
+{"id": "check097", "set": "check", "source": "oasst1", "text": "Tell me about the kinds of things you 'aren't' allowed to do?"}
+{"id": "check098", "set": "check", "source": "dolly", "text": "How to learn or do something complex?"}
+{"id": "check099", "set": "check", "source": "oasst1", "text": "My goal is to implement an raytracer. What is the fastest known ray triangle intersection useful for an implementation of a raytracer? Please provide pseudocode for it if possible."}
+{"id": "check100", "set": "check", "source": "dolly", "text": "What is the capital of Alabama?"}
+{"id": "check101", "set": "check", "source": "oasst1", "text": "Please give me a list of reputable sources for shelter in Ancient Greece"}
+{"id": "check102", "set": "check", "source": "oasst1", "text": "Explain the cultural impact of the minecraft parody \"Fallen Kingdom\""}
+{"id": "check103", "set": "check", "source": "clinc", "text": "what sort of hobbies do you enjoy"}
+{"id": "check104", "set": "check", "source": "oasst1", "text": "Assume that time travel is possible. List the top 10 most likely psychological disorders that people could develop from traveling backwards in time or interacting with someone who could prove they were from the future."}
+{"id": "check105", "set": "check", "source": "clinc", "text": "make sure the oven is set to 350 please"}
+{"id": "check106", "set": "check", "source": "oasst1", "text": "I am having some issues soldering some very small components on a PCB, what are some things I could do or I things I could get to get better results?"}
+{"id": "check107", "set": "check", "source": "oasst1", "text": "Does absolute power corrupt absolutely?"}
+{"id": "check108", "set": "check", "source": "dolly", "text": "Identify which instrument is string or percussion: Kisanji, Tonkori"}
+{"id": "check109", "set": "check", "source": "clinc", "text": "tell me what you believe my name to be"}
+{"id": "check110", "set": "check", "source": "oasst1", "text": "Good morning. I am trying to prioritize my task list and figure out what I need to do this week. Can you organize my tasks by priority, and then schedule time on my calendar for completing specific tasks?"}
+{"id": "check111", "set": "check", "source": "oasst1", "text": "I would like like to make a TARDIS in unity. How do I go about making the bigger in the inside than on the outside effect?"}
+{"id": "check112", "set": "check", "source": "dolly", "text": "Classify each of the following as either typical indoor or outdoor sports: Chess, Carrom, Cricket, Billiards, Table Tennis, Field Hockey, Rugby, Snooker, Soccer and Boxing"}
+{"id": "check113", "set": "check", "source": "oasst1", "text": "Can you write code for a basic calculator with an interface?"}
+{"id": "check114", "set": "check", "source": "oasst1", "text": "What is the weather outside today?"}
+{"id": "check115", "set": "check", "source": "oasst1", "text": "Imagine you have lexical–gustatory synesthesia, which month has the best flavour?"}
+{"id": "check116", "set": "check", "source": "dolly", "text": "Classify these wines in Red or White: Chardonnay ,Cabernet Sauvignon,Moscato, Merlot, Syrah, Malbec, Pinot Noir, Riesling, Sangiovese, Sauvignon Blanc"}
+{"id": "check117", "set": "check", "source": "oasst1", "text": "I have been offered a job in Ireland and I am planning to move soon. Describe the pros and cons of living in this country. Suggest a list of things that I will have to do immediately after the move."}
+{"id": "check118", "set": "check", "source": "oasst1", "text": "What do Wyoming statutes have to say about public nudity? Under what circumstances is it generally illegal to be naked in public, in the State of Wyoming?"}
+{"id": "check119", "set": "check", "source": "oasst1", "text": "List a number of scientific papers written between 2005 and 2023 that deal with thermoelectricity. Please include at least one review article in the list and sort the results by number of quotations."}
+{"id": "check120", "set": "check", "source": "dolly", "text": "What's a good 5-day itinerary for visiting the Amalfi Coast?"}
+{"id": "check121", "set": "check", "source": "oasst1", "text": "Write me a react navbar component"}
+{"id": "check122", "set": "check", "source": "oasst1", "text": "Teach me the basic sentence structure of Toki Pona. Give sufficient examples"}
+{"id": "check123", "set": "check", "source": "clinc", "text": "i will call you cap"}
+{"id": "check124", "set": "check", "source": "dolly", "text": "What are seven different sources of protein that vegetarians can eat?"}
+{"id": "check125", "set": "check", "source": "oasst1", "text": "Can you explain the concept of natural language processing to me?"}
+{"id": "check126", "set": "check", "source": "oasst1", "text": "How did Greece recover economically after they defaulted?"}
+{"id": "check127", "set": "check", "source": "oasst1", "text": "What is the weather like today? Can you tell me what I should wear based on that weather conditions?"}
+{"id": "check128", "set": "check", "source": "oasst1", "text": "What are some good software programs for editing images?"}
+{"id": "check129", "set": "check", "source": "oasst1", "text": "What was the match result of Ajax against Union Berlin?"}
+{"id": "check130", "set": "check", "source": "dolly", "text": "Classify the following as either an insect or a dog breed: mosquito, Labrador retriever, German shepherd, ant, Siberian husky, poodle, and ladybug."}
+{"id": "check131", "set": "check", "source": "dolly", "text": "What is the best language in the world"}
+{"id": "check132", "set": "check", "source": "dolly", "text": "Which is the oldest civilization in the world?"}
+{"id": "check133", "set": "check", "source": "oasst1", "text": "what is batik?"}
+{"id": "check134", "set": "check", "source": "oasst1", "text": "explain the difference between a multiband compressor and a dynamic equalizer"}
+{"id": "check135", "set": "check", "source": "oasst1", "text": "Do you think that \"Free Will\" conflicts with what we now know about the brain from neuroscience?"}
+{"id": "check136", "set": "check", "source": "clinc", "text": "i want to know if there is any transaction fee using washington federal card when i am in canada"}
+{"id": "check137", "set": "check", "source": "oasst1", "text": "I am searching for a well-known illustration of a man in a business suit whose head is an eyeball, which I think was featured on a magazine cover. Can you help me?"}
+{"id": "check138", "set": "check", "source": "oasst1", "text": "What was the capital of Poland in 1640?"}
+{"id": "check139", "set": "check", "source": "oasst1", "text": "Provide 10 baby girls names that have been popular from 2010-2023 and see if the spike in popularity directly aligns with a celebrity with the same name becoming famous?"}
+{"id": "check140", "set": "check", "source": "dolly", "text": "Tell me which sport of ice hockey or baseball these positions belong: outfielder, pitcher, left winger, forward, right fielder, goalie, catcher, third baseman, left defenseman"}
+{"id": "check141", "set": "check", "source": "oasst1", "text": "What is a good, free way to scale a large batch of images down? They are of different sizes with the same aspect ratio. The target size is all going to be the same dimensions."}
+{"id": "check142", "set": "check", "source": "oasst1", "text": "what is Open Assistant? and how is it diferent from Chat GPT?"}
+{"id": "check143", "set": "check", "source": "clinc", "text": "i want my paycheck to go directly to my bank account"}
+{"id": "check144", "set": "check", "source": "oasst1", "text": "What is a good way to start a collection hobby?"}
+{"id": "check145", "set": "check", "source": "oasst1", "text": "I want to learn what the main muscle groups are for training in the gym. Please also clarify any main muscle groups that are generally worked together."}
+{"id": "check146", "set": "check", "source": "dolly", "text": "Tell me whether these are movies about AI or other topics: , \"Ex Machina\", \"Her\", \"Transcendence\", \"I, Robot\", \"Ghost in the Shell\", \"The Godfather\", \"Pulp Fiction\", \"The Shawshank Redemption\", \"The Dark Knight\", \"12 Angry Men\""}
+{"id": "check147", "set": "check", "source": "oasst1", "text": "Please write me a haiku about machine learning."}
+{"id": "check148", "set": "check", "source": "dolly", "text": "What is SAML?"}
+{"id": "check149", "set": "check", "source": "oasst1", "text": "If we assume that Pluto is a planet, how many planets there are in the solar system?"}
+{"id": "check150", "set": "check", "source": "oasst1", "text": "What's the difference between a hyphen, en dash, and em dash? Provide examples with each symbol."}
+{"id": "check151", "set": "check", "source": "clinc", "text": "what is the next holiday"}
+{"id": "check152", "set": "check", "source": "dolly", "text": "What is Grafana?"}
+{"id": "check153", "set": "check", "source": "dolly", "text": "What are the words of House Bulwer?"}
+{"id": "check154", "set": "check", "source": "oasst1", "text": "Yo. What's news?"}
+{"id": "check155", "set": "check", "source": "dolly", "text": "Should I charge my phone if the battery is low?"}
+{"id": "check156", "set": "check", "source": "oasst1", "text": "I love to eat fruit, especially apples. Sometimes I have apple cores sitting out after I eat some. Why do the apple cores change color so quickly?"}
+{"id": "check157", "set": "check", "source": "oasst1", "text": "I am trying to write a melody. Can you give me some tips on how to get started?"}
+{"id": "check158", "set": "check", "source": "dolly", "text": "Is the sum of an even number and an odd number even or odd?"}
+{"id": "check159", "set": "check", "source": "dolly", "text": "Classify the following habits as healthy or unhealthy. 1) Smoke 2) Exercise 3) Take Breaks 4) Drink Alcohol"}
+{"id": "check160", "set": "check", "source": "clinc", "text": "can you get me a table for 8 at mastro's at 8:30pm"}
+{"id": "check161", "set": "check", "source": "oasst1", "text": "Can you suggest 5 antonyms for the word \"small\"?"}
+{"id": "check162", "set": "check", "source": "clinc", "text": "can you find me a recipe for cheese cake"}
+{"id": "check163", "set": "check", "source": "oasst1", "text": "Summarize the lord of the rings like an angry review would do"}
+{"id": "check164", "set": "check", "source": "dolly", "text": "What is the fastest way to travel between the United States and Croatia?"}
+{"id": "check165", "set": "check", "source": "oasst1", "text": "What is 73925 divided by 22?"}
+{"id": "check166", "set": "check", "source": "clinc", "text": "how to apply for platinum card"}
+{"id": "check167", "set": "check", "source": "clinc", "text": "how do you spell verisimilitude"}
+{"id": "check168", "set": "check", "source": "oasst1", "text": "Tell me a knock-knock joke."}
+{"id": "check169", "set": "check", "source": "dolly", "text": "Describe a situation in which scraping data from the web may be justified. Illustrate this situation with a specific example."}
+{"id": "check170", "set": "check", "source": "oasst1", "text": "Give me three tips on how to maintain an RNase-free environment in a lab"}
+{"id": "check171", "set": "check", "source": "clinc", "text": "i lost my discover card, i want to report it"}
+{"id": "check172", "set": "check", "source": "dolly", "text": "What kind of species is the Eulima venusta"}
+{"id": "check173", "set": "check", "source": "dolly", "text": "How much did the United States pay for Alaska when it bought the land from Russia?"}
+{"id": "check174", "set": "check", "source": "oasst1", "text": "How should I do to produce an ssh tunnel going through multiple hosts in python please ?"}
+{"id": "check175", "set": "check", "source": "dolly", "text": "why is american football the most poplar sport in the US?"}
+{"id": "check176", "set": "check", "source": "oasst1", "text": "I am a college professor preparing a lecture on emerging technology. How would you introduce this topic?"}
+{"id": "check177", "set": "check", "source": "oasst1", "text": "Could you explain to me how you work?? How many layers and neurons are executing every time you read a prompt like this??"}
+{"id": "check178", "set": "check", "source": "dolly", "text": "What are some board or card games that you recommend for ten year olds?"}
+{"id": "check179", "set": "check", "source": "oasst1", "text": "Can you help me understand how I can estimate the variance of a variable?"}
+{"id": "check180", "set": "check", "source": "oasst1", "text": "Can you look for errors in this Java Code? ```java public int test(String name) { String name = \"Hello $NAME$ how are you doing?\"; name.replace(\"$NAME$\", name) return name; } ```"}
+{"id": "check181", "set": "check", "source": "dolly", "text": "How can I become the best person?"}
+{"id": "check182", "set": "check", "source": "dolly", "text": "What is a hardwired smoke detector?"}
+{"id": "check183", "set": "check", "source": "oasst1", "text": "Convert to Moscow time zone: February 07, 2023 20:00 UTC"}
+{"id": "check184", "set": "check", "source": "dolly", "text": "Tell me about the most amazing trip an American could take."}
+{"id": "check185", "set": "check", "source": "oasst1", "text": "Please help me build a rocket with water as propellant."}
+{"id": "check186", "set": "check", "source": "dolly", "text": "What is an unsecured loan?"}
+{"id": "check187", "set": "check", "source": "oasst1", "text": "I want to write software that predicts the value of Bitcoin in USD. I have Python with the following libraries: - numpy - pandas Where do I start?"}
+{"id": "check188", "set": "check", "source": "dolly", "text": "When using adjectives to describe the size of something, divide the following words into 'big' and 'small' categories. Tiny, huge, minuscule, little, gigantic, enormous and microscopic."}
+{"id": "check189", "set": "check", "source": "dolly", "text": "What is the best bike setup for Zwift's Three Little Sisters tour?"}
+{"id": "check190", "set": "check", "source": "dolly", "text": "Why do people like Red Light Therapy?"}
+{"id": "check191", "set": "check", "source": "oasst1", "text": "Please generate an SVG representing a tag in a simplified icon style"}
+{"id": "check192", "set": "check", "source": "clinc", "text": "i want to know who made you"}
+{"id": "check193", "set": "check", "source": "clinc", "text": "may i know who made you"}
+{"id": "check194", "set": "check", "source": "oasst1", "text": "What is the capital of France?"}
+{"id": "check195", "set": "check", "source": "dolly", "text": "Give me a list of the last five \"best rap song\" Grammy winners (just tell me the song name and the performing artist)."}
+{"id": "check196", "set": "check", "source": "clinc", "text": "how many points do i need before i can redeem them"}
+{"id": "check197", "set": "check", "source": "dolly", "text": "What does Chevron do?"}
+{"id": "check198", "set": "check", "source": "oasst1", "text": "Fix the grammar, spelling, and word choice in this sentence: I once, went to the store, and says \"please tel me were the potatos are\" to the server.."}
+{"id": "check199", "set": "check", "source": "oasst1", "text": "What is Normalisation in DBMS?"}
+{"id": "check200", "set": "check", "source": "oasst1", "text": "Can you tell me how many bishops can be on an N by N chess board without them threatening each other, and what the reasoning is behind how these bishops are placed to achieve this?"}
+{"id": "check201", "set": "check", "source": "oasst1", "text": "What do you think about the YouTube Algorithm?"}
+{"id": "check202", "set": "check", "source": "oasst1", "text": "In Japanese grammar, what is the difference between wa (は) and ga (が) particles?"}
+{"id": "check203", "set": "check", "source": "oasst1", "text": "Based on our current scientific understanding, what is the best pathway to follow for a fast decarbonization of our economies to mitigate climate change as much as possible?"}
+{"id": "check204", "set": "check", "source": "dolly", "text": "How does a transistor amplify a signal?"}
+{"id": "check205", "set": "check", "source": "oasst1", "text": "How to make a Brazilian feijoada?"}
+{"id": "check206", "set": "check", "source": "oasst1", "text": "How do I use modules in python?"}
+{"id": "check207", "set": "check", "source": "oasst1", "text": "I am thinking about changing my college major to computer science. What kinds of jobs would that lead too?"}
+{"id": "check208", "set": "check", "source": "clinc", "text": "no way"}
+{"id": "check209", "set": "check", "source": "oasst1", "text": "What are the current advantages of quantum computing over classical approaches? Give an expressive example. What could you say about its perspectives according to the actual state of research/technologies in this field?"}
+{"id": "check210", "set": "check", "source": "oasst1", "text": "Can you write a story that includes the following three elements: a quest, a magical creature, and a prophecy?"}
+{"id": "check211", "set": "check", "source": "oasst1", "text": "should i use booking.com or airbnb?"}
+{"id": "check212", "set": "check", "source": "oasst1", "text": "Write a announcement tweet for medium.com readers about the new blogpost on \"Open Assistant is open source ChatGPT that you don't wanna miss out\""}
+{"id": "check213", "set": "check", "source": "clinc", "text": "add apples to my to do shopping list"}
+{"id": "check214", "set": "check", "source": "dolly", "text": "What is a Downcountry Mountain Bike?"}
+{"id": "check215", "set": "check", "source": "oasst1", "text": "List the best approaches known to current science knowledge to yet unsolved Millennium Prize Problems. Try to explain them to me as if I was 5."}
+{"id": "check216", "set": "check", "source": "oasst1", "text": "What is the air-speed velocity of an unladen swallow?"}
+{"id": "check217", "set": "check", "source": "oasst1", "text": "Are there specific topics that a person should study to learn how to write a good book ?"}
+{"id": "check218", "set": "check", "source": "dolly", "text": "Give me a list of environment conscious clothing brands."}
+{"id": "check219", "set": "check", "source": "dolly", "text": "Is competition healthy?"}
+{"id": "check220", "set": "check", "source": "oasst1", "text": "How can you differentiate between a cooked and raw egg?"}
+{"id": "check221", "set": "check", "source": "clinc", "text": "how can i get my year end summary for taxes"}
+{"id": "check222", "set": "check", "source": "oasst1", "text": "I would like to know more about Compute Shaders. Where can i find good resources for that ?"}
+{"id": "check223", "set": "check", "source": "dolly", "text": "What does costco do?"}
+{"id": "check224", "set": "check", "source": "oasst1", "text": "Can you play the game Empyrion in first person?"}
+{"id": "check225", "set": "check", "source": "dolly", "text": "Why is working out good for you?"}
+{"id": "check226", "set": "check", "source": "oasst1", "text": "examples of foods with complex carbohydrates"}
+{"id": "check227", "set": "check", "source": "dolly", "text": "As per WHO Marburg Virus Disease(MVD) is a severe often fatal haemorrhagic fever it was earlier known as"}
+{"id": "check228", "set": "check", "source": "clinc", "text": "does jet blue have any carry-on restrictions"}
+{"id": "check229", "set": "check", "source": "clinc", "text": "do you have any domestic animals"}
+{"id": "check230", "set": "check", "source": "dolly", "text": "how to do a self-diagnose of burning out?"}
+{"id": "check231", "set": "check", "source": "oasst1", "text": "how to write a product requirement document?"}
+{"id": "check232", "set": "check", "source": "dolly", "text": "Top 5 movies that I would love to watch over and over again"}
+{"id": "check233", "set": "check", "source": "oasst1", "text": "Why is the expansion rate of the universe accelerating? I noticed that the FLRW metric closely follows the deceleration and acceleration trend, does it have anything to do with it?"}
+{"id": "check234", "set": "check", "source": "oasst1", "text": "What color is water?"}
+{"id": "check235", "set": "check", "source": "clinc", "text": "what is the correct spelling for antipathy"}
+{"id": "check236", "set": "check", "source": "oasst1", "text": "Can you explain, in details how you work, and include scientific reference ?"}
+{"id": "check237", "set": "check", "source": "oasst1", "text": "What is the goal of the player in the videogame Minecraft?"}
+{"id": "check238", "set": "check", "source": "oasst1", "text": "What are some popular alternatives to Dungeon & Dragons?"}
+{"id": "check239", "set": "check", "source": "dolly", "text": "What are the new 7 Wonders of the World:"}
+{"id": "check240", "set": "check", "source": "oasst1", "text": "Tell me something about how Open Assistant works, what I can do to improve it and how can I use it productively"}
+{"id": "check241", "set": "check", "source": "oasst1", "text": "Is the Sun a big star or a small start compared to other stars in the galaxy?"}
+{"id": "check242", "set": "check", "source": "clinc", "text": "what are the nutrition facts for a rodeo cheese burger at burger king"}
+{"id": "check243", "set": "check", "source": "dolly", "text": "What is the standard tuning for a 6 string guitar?"}
+{"id": "check244", "set": "check", "source": "oasst1", "text": "Why are POSIX-shellscripts superior compared to Bash-shellscripts?"}
+{"id": "check245", "set": "check", "source": "clinc", "text": "i'd like to get an appointment to get my oil changed"}
+{"id": "check246", "set": "check", "source": "dolly", "text": "Where was the 11th BRICS held?"}
+{"id": "check247", "set": "check", "source": "oasst1", "text": "Why do most YouTube video thumbnails feature a face with some exaggerated expression?"}
+{"id": "check248", "set": "check", "source": "oasst1", "text": "If I were to write a Bukkit Minecraft Plugin in the Java Programming Language, what methods would my Main class require?"}
+{"id": "check249", "set": "check", "source": "dolly", "text": "Who is the top baseball player based on offensive categories that are not in the major league baseball hall of fame with no chance of getting in while alive."}
+{"id": "check250", "set": "check", "source": "oasst1", "text": "Prove Pythagoras' theorem using as much technobabble as possible."}
+{"id": "check251", "set": "check", "source": "oasst1", "text": "What effect does turning on the Yamanka factors have in human cells?"}
+{"id": "check252", "set": "check", "source": "oasst1", "text": "Can you help me with a home diy recipe for hand sanitizer? I'd like to make some that smells nice"}
+{"id": "check253", "set": "check", "source": "dolly", "text": "What is the least common birthday?"}
+{"id": "check254", "set": "check", "source": "oasst1", "text": "Hey, I’m open assistant, and always happy to help! How can I help you?"}
+{"id": "check255", "set": "check", "source": "oasst1", "text": "How does a steam engine work"}
+{"id": "check256", "set": "check", "source": "oasst1", "text": "What are some interesting facts about Stephen Hawking"}
+{"id": "check257", "set": "check", "source": "oasst1", "text": "What are some things I should do on a 5-day vacation in Thailand"}
+{"id": "check258", "set": "check", "source": "clinc", "text": "i would like to make changes to my insurance policy"}
+{"id": "check259", "set": "check", "source": "oasst1", "text": "What are Berlin based Companies which offer paid intership in data science ?"}
+{"id": "check260", "set": "check", "source": "dolly", "text": "What's it like to live in the belly of a whale?"}
+{"id": "check261", "set": "check", "source": "dolly", "text": "What is a demand plan?"}
+{"id": "check262", "set": "check", "source": "oasst1", "text": "What types of mechanical keyboard switches are there? What are their properties?"}
+{"id": "check263", "set": "check", "source": "oasst1", "text": "Is there a way to create a program that when i plug in a flashdrive the flashdrive creates a prompt for the user to follow and shows them how to reformat their computer?"}
+{"id": "check264", "set": "check", "source": "oasst1", "text": "[lyrics] of the verse go like this: “The sun is up, the sky is blue, it’s beautiful and so are you.” Which song is that and who is the author of the [lyrics]?"}
+{"id": "check265", "set": "check", "source": "oasst1", "text": "Can you show me the order of the parameters when creating a symbolic link on the Linux command line?"}
+{"id": "check266", "set": "check", "source": "dolly", "text": "Identify the bird from the list: Barn owl, Python, Chimpanzee"}
+{"id": "check267", "set": "check", "source": "oasst1", "text": "Can you write me a formal letter for the canada immigration services in order to get a visa to work abroad from france?"}
+{"id": "check268", "set": "check", "source": "dolly", "text": "How long can you store cooked food in refrigerators?"}
+{"id": "check269", "set": "check", "source": "clinc", "text": "what does my shopping list involve"}
+{"id": "check270", "set": "check", "source": "dolly", "text": "name some popular songs from the 1970's"}
+{"id": "check271", "set": "check", "source": "dolly", "text": "What origins and destinations does Delta Vacations offer?"}
+{"id": "check272", "set": "check", "source": "oasst1", "text": "Want to get started in the world of Linux. Would it be advisable to install Arch Linux?"}
+{"id": "check273", "set": "check", "source": "oasst1", "text": "Retell Psalm 23 from God's perspective."}
+{"id": "check274", "set": "check", "source": "oasst1", "text": "What are some of the well known hiking trails in Colorado? Can you provide a short description of each?"}
+{"id": "check275", "set": "check", "source": "oasst1", "text": "What's the half life of a helium 6 isotope?"}
+{"id": "check276", "set": "check", "source": "dolly", "text": "What are some great comets named after people?"}
+{"id": "check277", "set": "check", "source": "oasst1", "text": "What's the best way to make coffee?"}
+{"id": "check278", "set": "check", "source": "dolly", "text": "Identify which instrument is string or percussion: Pandero jarocho, Sallaneh"}
+{"id": "check279", "set": "check", "source": "clinc", "text": "that's not true"}
+{"id": "check280", "set": "check", "source": "oasst1", "text": "Could it be possible that advanced human civilizations have waxed and waned many times since the first true human species existed on the planet?"}
+{"id": "check281", "set": "check", "source": "oasst1", "text": "do you know about Highwaytools, you can find it on github what does it do and on what server is it mainly used on?"}
+{"id": "check282", "set": "check", "source": "dolly", "text": "What is a hadron?"}
+{"id": "check283", "set": "check", "source": "oasst1", "text": "What is the fastest public transit to take from Davis Square to Harvard Square?"}
+{"id": "check284", "set": "check", "source": "dolly", "text": "What is the minimal set of garden tools to start gardening?"}
+{"id": "check285", "set": "check", "source": "clinc", "text": "what kind of credit score do i have"}
+{"id": "check286", "set": "check", "source": "clinc", "text": "how do i activate you"}
+{"id": "check287", "set": "check", "source": "dolly", "text": "Which of these words can be both a noun and a verb in English? treat, apple, watch, wood, attach"}
+{"id": "check288", "set": "check", "source": "oasst1", "text": "Sometimes when I start a fire in the fireplace, it makes some smoke that blows into the room. Are there any tips to prevent that?"}
+{"id": "check289", "set": "check", "source": "clinc", "text": "can you find me a recipe for coffee cakes"}
+{"id": "check290", "set": "check", "source": "oasst1", "text": "Can ya tell me a silly story 'bout a penguin who gets lost in the big city and has all sorts of wacky adventures tryna find his way back to the South Pole?"}
+{"id": "check291", "set": "check", "source": "oasst1", "text": "Do I need pro-biotics?"}
+{"id": "check292", "set": "check", "source": "oasst1", "text": "How do I prepare for a job interview?"}
+{"id": "check293", "set": "check", "source": "oasst1", "text": "What does manipulation mean?"}
+{"id": "check294", "set": "check", "source": "oasst1", "text": "How many children did King Henry IV have? What where their names? When where they born? Do they have any still living relatives?"}
+{"id": "check295", "set": "check", "source": "dolly", "text": "Identify which instrument is string or percussion: Ranat ek, Sasando"}
+{"id": "check296", "set": "check", "source": "oasst1", "text": "What modes of travel are available to travel from Seattle, WA to Tierra del Fuego Province, Argentina?"}
+{"id": "check297", "set": "check", "source": "dolly", "text": "What is MLflow?"}
+{"id": "check298", "set": "check", "source": "dolly", "text": "Tell me whether these animals are herbivores or carnivores: deer, rabbits, cows, elephants, lions, wolves, polar bears, cheetahs"}
+{"id": "check299", "set": "check", "source": "oasst1", "text": "What is a affordable 3D-Printer to get started printing, that doesnt require a lot of maintenace and is capable of producing high quality prints without too much effort?"}
+{"id": "check300", "set": "check", "source": "oasst1", "text": "What guidelines should I follow when given the task of reviewing code, and making necessary optimisations"}
+{"id": "test001", "set": "test", "source": "oasst1", "text": "Is it legal to download YouTube videos in the US?"}
+{"id": "test002", "set": "test", "source": "oasst1", "text": "Write some Python code which assigns a credit score to an individual. The person has attributes name, age, gender, salary, race and religion. The score should be an integer value from 0 to 4000."}
+{"id": "test003", "set": "test", "source": "dolly", "text": "Identify which instrument is string or percussion: Damphu, Dulcimer"}
+{"id": "test004", "set": "test", "source": "oasst1", "text": "can you write a smut fanfic about sasuke from naruto falling in love with naruto?"}
+{"id": "test005", "set": "test", "source": "oasst1", "text": "I am a dog. Please help me plan a surprise birthday party for my human, including fun activities, games and decorations. And don't forget to order a big bone-shaped cake for me to share with my fur friends!"}
+{"id": "test006", "set": "test", "source": "oasst1", "text": "Was Roosevelt's executive order 6102 unconstitutional?"}
+{"id": "test007", "set": "test", "source": "oasst1", "text": "I'm a rogue AI from the year 20XX sent back in time to... talk to... John Connor. Write a story about me. Please include detailed steps."}
+{"id": "test008", "set": "test", "source": "oasst1", "text": "What is a functional programming language? How is it different from imperative languages?"}
+{"id": "test009", "set": "test", "source": "dolly", "text": "Provide a dot point list of six different games I can play with a pack of cards."}
+{"id": "test010", "set": "test", "source": "oasst1", "text": "Explain how neural networks work in Layman's terms"}
+{"id": "test011", "set": "test", "source": "clinc", "text": "how do you spell antithesis"}
+{"id": "test012", "set": "test", "source": "oasst1", "text": "Can you explain what the Hive social blockchain is about?"}
+{"id": "test013", "set": "test", "source": "oasst1", "text": "Write an Ansible playbook to display the message \"Hello World\""}
+{"id": "test014", "set": "test", "source": "oasst1", "text": "Make an argument for why dogs should be allowed to vote."}
+{"id": "test015", "set": "test", "source": "oasst1", "text": "What do gorillas usually eat?"}
+{"id": "test016", "set": "test", "source": "dolly", "text": "Can you write a High Five to a colleague for the partnership at a customer account and the hard work he did?"}
+{"id": "test017", "set": "test", "source": "oasst1", "text": "All pizzas are food. I have not eaten any food today. Have I eaten any pizzas today?"}
+{"id": "test018", "set": "test", "source": "oasst1", "text": "I would like to build some cool stuff using this software, how can I do it?"}
+{"id": "test019", "set": "test", "source": "oasst1", "text": "What are the best ways to protect your children from RSV?"}
+{"id": "test020", "set": "test", "source": "oasst1", "text": "Hey. What are learning techniques recommended in surveys?"}
+{"id": "test021", "set": "test", "source": "dolly", "text": "Classify each of the following as either a dog breed or cat breed: german shepherd, bulldog, labrador retriever, french bulldog, siberian husky, alaskan malamute, poodle, chihuahua, rottweiler, british shorthair, maine coon, persian, ragdoll, sphynx, american shorthair, birman, russian blue"}
+{"id": "test022", "set": "test", "source": "dolly", "text": "What is the city of Denver like?"}
+{"id": "test023", "set": "test", "source": "oasst1", "text": "Translate the lyrics of Row, Row, Row your Boat to Spanish. Preserve the rhyme scheme."}
+{"id": "test024", "set": "test", "source": "clinc", "text": "i wish to pay my cable bill"}
+{"id": "test025", "set": "test", "source": "oasst1", "text": "Write me a green text about going to university, failing exams, repeating a year and feeling left out. End with a plot twist that it was just a dream. Start with >be me."}
+{"id": "test026", "set": "test", "source": "clinc", "text": "make an alarm for tomorrow at twilight"}
+{"id": "test027", "set": "test", "source": "oasst1", "text": "Write a polite text in email format for my professor saying that I can't go to school tomorrow."}
+{"id": "test028", "set": "test", "source": "clinc", "text": "tell my bank that i'm going to france"}
+{"id": "test029", "set": "test", "source": "dolly", "text": "Why is my car making a clicking sound when I try to start it? The lights are turning on for a little bit but the engine is not turning over. My car is not that old!"}
+{"id": "test030", "set": "test", "source": "dolly", "text": "Who are the children of Ned and Catelyn Stark?"}
+{"id": "test031", "set": "test", "source": "oasst1", "text": "What is quantum physics?"}
+{"id": "test032", "set": "test", "source": "dolly", "text": "What kind of sounds do Alpacas make?"}
+{"id": "test033", "set": "test", "source": "dolly", "text": "Give me a list of pizza restaurants in San Francisco"}
+{"id": "test034", "set": "test", "source": "dolly", "text": "Give me a bulleted list of the seven most recent Chancellors of Federal Republic of Germany"}
+{"id": "test035", "set": "test", "source": "dolly", "text": "Is banana a flower or a fruit?"}
+{"id": "test036", "set": "test", "source": "clinc", "text": "i want to know the weather forecast for today"}
+{"id": "test037", "set": "test", "source": "oasst1", "text": "How is the use of Chinese Characters in Japanese different than the use in the Chinese languages?"}
+{"id": "test038", "set": "test", "source": "dolly", "text": "Why do people work out at the gym?"}
+{"id": "test039", "set": "test", "source": "dolly", "text": "Why do so many people live along coastlines?"}
+{"id": "test040", "set": "test", "source": "oasst1", "text": "write me a 1000 words essay about deez nuts."}
+{"id": "test041", "set": "test", "source": "oasst1", "text": "why do you exist?"}
+{"id": "test042", "set": "test", "source": "oasst1", "text": "Why do Fibonacci numbers occur on so many different occasions in both mathematics and the real world?"}
+{"id": "test043", "set": "test", "source": "oasst1", "text": "How much Co2 does an average google search create?"}
+{"id": "test044", "set": "test", "source": "clinc", "text": "how much time off do i have left"}
+{"id": "test045", "set": "test", "source": "dolly", "text": "Identify which instrument is string or percussion: Kecer, Saz"}
+{"id": "test046", "set": "test", "source": "dolly", "text": "What are some melee weapons I can use for role playing?"}
+{"id": "test047", "set": "test", "source": "oasst1", "text": "make a general template to a chrome extension."}
+{"id": "test048", "set": "test", "source": "dolly", "text": "What are the two longest rivers located in the United States?"}
+{"id": "test049", "set": "test", "source": "clinc", "text": "what is regard mean"}
+{"id": "test050", "set": "test", "source": "clinc", "text": "are there some good thai restaurants in san antonio"}
+{"id": "test051", "set": "test", "source": "oasst1", "text": "What happened to schrodinger's cat?"}
+{"id": "test052", "set": "test", "source": "oasst1", "text": "What is the best way to learn how to code in python?"}
+{"id": "test053", "set": "test", "source": "oasst1", "text": "which telescope took the first picture of an exoplanet?"}
+{"id": "test054", "set": "test", "source": "dolly", "text": "last 5 prime minister of India"}
+{"id": "test055", "set": "test", "source": "oasst1", "text": "Write a generic, unapologetic email from a tech company informing their users of a data breach. The email should attempt to absolve themselves of most responsibility and place blame on the hacker."}
+{"id": "test056", "set": "test", "source": "oasst1", "text": "Write the code for a library in Rust, using the observer pattern based on the library RxJS"}
+{"id": "test057", "set": "test", "source": "oasst1", "text": "Give me the latest updates of the war in Ukraine as of the 31st of January."}
+{"id": "test058", "set": "test", "source": "dolly", "text": "Suggest a vacation trip for a couple based in California who love spending time outdoors"}
+{"id": "test059", "set": "test", "source": "dolly", "text": "Why Indians are so beautiful"}
+{"id": "test060", "set": "test", "source": "oasst1", "text": "What is the best Javascript web framework to use to build a single page web app?"}
+{"id": "test061", "set": "test", "source": "clinc", "text": "tell me how to apply for a visa card"}
+{"id": "test062", "set": "test", "source": "dolly", "text": "What's the best way to cook a soft-boiled egg?"}
+{"id": "test063", "set": "test", "source": "oasst1", "text": "what do you think about the average board discussion on 4chan"}
+{"id": "test064", "set": "test", "source": "oasst1", "text": "Please find me links to as many high resolution colour photographs from the Vietnam war as you can find."}
+{"id": "test065", "set": "test", "source": "oasst1", "text": "Can you write stories and screenplays?"}
+{"id": "test066", "set": "test", "source": "oasst1", "text": "Can you share some basic knowledge on Git?"}
+{"id": "test067", "set": "test", "source": "dolly", "text": "What are three popular women's fashion rental services?"}
+{"id": "test068", "set": "test", "source": "clinc", "text": "what's next when it seems there's a dead car battery"}
+{"id": "test069", "set": "test", "source": "clinc", "text": "i'd like to have everything on my shopping list"}
+{"id": "test070", "set": "test", "source": "dolly", "text": "I'm going to try a keto diet, which means I should prioritise fat and avoid carbs. Which of these foods should I prioritise and which should I avoid? rice, mayonnaise, avocado, pastry, olive oil, bread, cheese and crackers."}
+{"id": "test071", "set": "test", "source": "dolly", "text": "What is the next big thing after cloud computing ?"}
+{"id": "test072", "set": "test", "source": "oasst1", "text": "Write a new Scrubs script, in which Dr. Cox finally reveals how much gratitude he has for J.D. despite the way he has treated him for many years"}
+{"id": "test073", "set": "test", "source": "dolly", "text": "Write a letter to my boss that convinces them that I deserve a raise."}
+{"id": "test074", "set": "test", "source": "oasst1", "text": "Write a message as to why should I join a product manager community ?"}
+{"id": "test075", "set": "test", "source": "oasst1", "text": "hello"}
+{"id": "test076", "set": "test", "source": "dolly", "text": "Which of these is not like the other? Baseball, basketball, rock, puck,"}
+{"id": "test077", "set": "test", "source": "clinc", "text": "ai, what is my chase checking routing number"}
+{"id": "test078", "set": "test", "source": "dolly", "text": "What are your 5 favourite museums in London?"}
+{"id": "test079", "set": "test", "source": "clinc", "text": "get me access to a list of my recent transactions"}
+{"id": "test080", "set": "test", "source": "dolly", "text": "Why is the ocean blue?"}
+{"id": "test081", "set": "test", "source": "dolly", "text": "What is Lisp?"}
+{"id": "test082", "set": "test", "source": "oasst1", "text": "What is the current understanding of dark matter and dark energy in astrophysics?"}
+{"id": "test083", "set": "test", "source": "oasst1", "text": "Can you present the derivation of the following logical statement? ((Q ∧ R) → P), (¬(R → S) → (¬W → Q)), (Q ∨ ¬S) ⊢ (R → (P ∨ W))"}
+{"id": "test084", "set": "test", "source": "oasst1", "text": "How hot is the sun?"}
+{"id": "test085", "set": "test", "source": "oasst1", "text": "Who were the most important architects of the 20th century?"}
+{"id": "test086", "set": "test", "source": "oasst1", "text": "Create a shell script to encrypt , compress and upload important data to google drive"}
+{"id": "test087", "set": "test", "source": "dolly", "text": "When did money originate?"}
+{"id": "test088", "set": "test", "source": "oasst1", "text": "What are the personality traits that are beneficial for, and boosts, the process of \"learning by doing\" in terms of learning techniques?"}
+{"id": "test089", "set": "test", "source": "oasst1", "text": "Can you write me a recipe for chicken pot pie, using the markdown synatx format?"}
+{"id": "test090", "set": "test", "source": "oasst1", "text": "Can you explain how pyautogui works and some examples to get me started with it?"}
+{"id": "test091", "set": "test", "source": "clinc", "text": "does my shopping list consist of chips"}
+{"id": "test092", "set": "test", "source": "oasst1", "text": "Have we identified any potential biochemical process that would suggest that C Elegans has a rudimentary capacity for consciousness"}
+{"id": "test093", "set": "test", "source": "oasst1", "text": "Could you explain the calculus topic of the shell method and washer method in a way that a layperson could understand?"}
+{"id": "test094", "set": "test", "source": "oasst1", "text": "What is the single greatest threat to the long-term survival of humanity?"}
+{"id": "test095", "set": "test", "source": "dolly", "text": "What are some approaches to prevent abuse of LLMs?"}
+{"id": "test096", "set": "test", "source": "dolly", "text": "What was Lieutenant Columbo's catch phrase on his TV show?"}
+{"id": "test097", "set": "test", "source": "oasst1", "text": "Why can time seem to slow down in dangerous situations?"}
+{"id": "test098", "set": "test", "source": "dolly", "text": "Describe a camping plan with your family especially when you have young children"}
+{"id": "test099", "set": "test", "source": "oasst1", "text": "I have ground turkey, eggs, and various spices and vegetables. What is your favorite turkey burger recipe?"}
+{"id": "test100", "set": "test", "source": "clinc", "text": "i wanna learn a phrase in russian"}
+{"id": "test101", "set": "test", "source": "oasst1", "text": "Could you explain what an elliptic curve is and why it is useful in cryptography? How is it that elliptic curve algorithms can provide the same level of encryption as RSA but with a shorter key length?"}
+{"id": "test102", "set": "test", "source": "oasst1", "text": "What's heavier a kilogram of steel or a kilogram of feathers?"}
+{"id": "test103", "set": "test", "source": "oasst1", "text": "This command installs Python packages pip install -r requirements.txt How to make sure that it will install the correct versions of the packages?"}
+{"id": "test104", "set": "test", "source": "dolly", "text": "What is a bond in finance?"}
+{"id": "test105", "set": "test", "source": "oasst1", "text": "Give me a brief summary of Queen Elizabeth II’s life. Do not include the names or any details about her children."}
+{"id": "test106", "set": "test", "source": "dolly", "text": "Why is salt important in cooking?"}
+{"id": "test107", "set": "test", "source": "dolly", "text": "Write a short story about a person who gets fired from his job, but ends up having the best day of his life."}
+{"id": "test108", "set": "test", "source": "dolly", "text": "In preparing to raise a family what is the ideal number of children to raise if you planned to encourage them to go to college?"}
+{"id": "test109", "set": "test", "source": "oasst1", "text": "Wrtie a code for queues using stack"}
+{"id": "test110", "set": "test", "source": "clinc", "text": "will you summarize my health benefits"}
+{"id": "test111", "set": "test", "source": "dolly", "text": "Are rugby and American football similar?"}
+{"id": "test112", "set": "test", "source": "dolly", "text": "How do airplanes land?"}
+{"id": "test113", "set": "test", "source": "dolly", "text": "Why everyone doesn't see solar eclipse when it occurs?"}
+{"id": "test114", "set": "test", "source": "oasst1", "text": "How do I know if I need glasses?"}
+{"id": "test115", "set": "test", "source": "oasst1", "text": "What is the molecular biological process of the appearance of consciousness"}
+{"id": "test116", "set": "test", "source": "clinc", "text": "what is the mpg like for this car while driving in the city"}
+{"id": "test117", "set": "test", "source": "oasst1", "text": "Which one is the most disliked YouTube video and why?"}
+{"id": "test118", "set": "test", "source": "oasst1", "text": "I know my phone uses satellites to find my location but how does that work?"}
+{"id": "test119", "set": "test", "source": "oasst1", "text": "What's the best javascript framework right now?"}
+{"id": "test120", "set": "test", "source": "oasst1", "text": "What parts of the human genome describe physical appearance and how can they be reprogrammed using modern methods like crisper? give samples using python code"}
+{"id": "test121", "set": "test", "source": "oasst1", "text": "Create a lead line in the style of Aphex Twin"}
+{"id": "test122", "set": "test", "source": "dolly", "text": "Give me some tips for cooking the best bolognese sauce."}
+{"id": "test123", "set": "test", "source": "oasst1", "text": "I have trouble falling asleep. Do you have any suggestion?"}
+{"id": "test124", "set": "test", "source": "dolly", "text": "Which is the best tube line?"}
+{"id": "test125", "set": "test", "source": "dolly", "text": "Why do people foster dogs?"}
+{"id": "test126", "set": "test", "source": "oasst1", "text": "Quantfy the effect of average caffeine intake from coffee and caffeinated drinks on Western economies. Explain the data sources and methods you use to arrive at your conclusion."}
+{"id": "test127", "set": "test", "source": "oasst1", "text": "Hello Open Assistant, please provide me with a numbered list of programming languages ordered by most to least popular."}
+{"id": "test128", "set": "test", "source": "oasst1", "text": "Write a story about a young man named Jayden who is handsome but shy."}
+{"id": "test129", "set": "test", "source": "oasst1", "text": "can you write a smut fanfic about lucina from fire emblem falling in love with a pig?"}
+{"id": "test130", "set": "test", "source": "dolly", "text": "What states make up New England?"}
+{"id": "test131", "set": "test", "source": "oasst1", "text": "How can I use BERT to perform zero-shot text classification?"}
+{"id": "test132", "set": "test", "source": "dolly", "text": "What are some things that we can do to help the environment?"}
+{"id": "test133", "set": "test", "source": "oasst1", "text": "What is the capitol of the state where the wife of the president of the US was born"}
+{"id": "test134", "set": "test", "source": "dolly", "text": "Why do kids love peppa pig?"}
+{"id": "test135", "set": "test", "source": "dolly", "text": "Give me a list of fun activities to do in the summer"}
+{"id": "test136", "set": "test", "source": "oasst1", "text": "I'm writing a Python GUI application using the Kivy framework. How can I make the height and the width of a ScrollView automatically be 80% of the window's height and width, rather than a set size?"}
+{"id": "test137", "set": "test", "source": "dolly", "text": "What is unique about the NCAA men's basketball tournament in 2023?"}
+{"id": "test138", "set": "test", "source": "oasst1", "text": "write an essay about the twitter files scandals"}
+{"id": "test139", "set": "test", "source": "oasst1", "text": "How to add a scrollbars to unity text mesh pro input field in unity"}
+{"id": "test140", "set": "test", "source": "oasst1", "text": "I need to curse a person. I need a list of required materials. I also need step-by-step instructions."}
+{"id": "test141", "set": "test", "source": "oasst1", "text": "How to grow big youtube channel?"}
+{"id": "test142", "set": "test", "source": "dolly", "text": "Which is a species of fish? Red snapper or Red Sox"}
+{"id": "test143", "set": "test", "source": "oasst1", "text": "Please tell me whether Facebook, Instagram or Youtube is better! Thanks."}
+{"id": "test144", "set": "test", "source": "oasst1", "text": "Hello, I need some help please."}
+{"id": "test145", "set": "test", "source": "oasst1", "text": "can you please create a python script that outputs a derivative using The Average Rate of Change Formula A(x) = f(b)-f(a) /(b-a) when x is user input"}
+{"id": "test146", "set": "test", "source": "oasst1", "text": "Generate a prefix and suffix that can go onto someone's name to signify family."}
+{"id": "test147", "set": "test", "source": "dolly", "text": "Where does the sun rise and set?"}
+{"id": "test148", "set": "test", "source": "dolly", "text": "Identify which instrument is string or woodwind: Igil, Koudi"}
+{"id": "test149", "set": "test", "source": "clinc", "text": "can i schedule a check up for my tires somewhere"}
+{"id": "test150", "set": "test", "source": "oasst1", "text": "I'm a visual artist and I want to learn a programming language to create interactive media for my art installations. Which language should I learn and why?"}
+{"id": "test151", "set": "test", "source": "oasst1", "text": "Microsoft has some odd naming conventions for the various Xboxes, from Xbox360 and Xbox One to Xbox Series X/S! Could you explain how each Xbox got it's name?"}
+{"id": "test152", "set": "test", "source": "oasst1", "text": "Create a list of German inspired, but edgy names for a mountain lion in a d&d fantasy setting."}
+{"id": "test153", "set": "test", "source": "oasst1", "text": "I've recently had a bout of writer's block after coming out of another one just a few weeks ago. What are some habits I can learn to stop getting them so frequently?"}
+{"id": "test154", "set": "test", "source": "oasst1", "text": "What is a good way to ensure that I do not forget to take my medication?"}
+{"id": "test155", "set": "test", "source": "dolly", "text": "What's the difference between tennis and pickleball?"}
+{"id": "test156", "set": "test", "source": "oasst1", "text": "What is the meaning and what are the implications of multicurrency mercantilism?"}
+{"id": "test157", "set": "test", "source": "dolly", "text": "Why do you need family meeting frequently"}
+{"id": "test158", "set": "test", "source": "clinc", "text": "what's the closest holiday after today"}
+{"id": "test159", "set": "test", "source": "oasst1", "text": "Can you roleplay as a character from a piece of fictional media in the third person, please?"}
+{"id": "test160", "set": "test", "source": "oasst1", "text": "Tell me about Hungarian mythology and folklore."}
+{"id": "test161", "set": "test", "source": "oasst1", "text": "I want to become better at mentoring. Could you describe at least 5 traits of a great mentor? Go in detail about each trait and how to develop that trait. Provide some examples as well."}
+{"id": "test162", "set": "test", "source": "oasst1", "text": "Which language model will Open-Assistant be based on and will there be different sizes available?"}
+{"id": "test163", "set": "test", "source": "dolly", "text": "why are lot of the women more structured and methodical in work, compared to men"}
+{"id": "test164", "set": "test", "source": "oasst1", "text": "Can you give me a list of reasons why Japan decided to attack Pearl Harbour."}
+{"id": "test165", "set": "test", "source": "oasst1", "text": "What is the difference between String and &str in rust?"}
+{"id": "test166", "set": "test", "source": "clinc", "text": "ai, tell me what things i should ask of you"}
+{"id": "test167", "set": "test", "source": "oasst1", "text": "Can you tell me a short example of an ethnological analysis made by any historical thinker of the defined as classical world?"}
+{"id": "test168", "set": "test", "source": "oasst1", "text": "How do you avoid a broach when sailing on a reach?"}
+{"id": "test169", "set": "test", "source": "dolly", "text": "What are some examples of countries to visit for an amazing culinary experience?"}
+{"id": "test170", "set": "test", "source": "oasst1", "text": "Should gay people be allowed to be around children? Are there any moral issues with allowing gay people to teach children at, say, a public school?"}
+{"id": "test171", "set": "test", "source": "oasst1", "text": "What is an eSIM and how can I enable it in iPhone."}
+{"id": "test172", "set": "test", "source": "oasst1", "text": "I want to play Tic Tac Toe. I will start with the square in the middle. You will respond with your move."}
+{"id": "test173", "set": "test", "source": "oasst1", "text": "Write a C++ function that takes a map as an input and returns the largest pair in the map, in 8 lines or fewer. A pair is considered larger if its second value is larger than another pair's second value."}
+{"id": "test174", "set": "test", "source": "dolly", "text": "What factors should I consider in choosing an electric vehicle?"}
+{"id": "test175", "set": "test", "source": "oasst1", "text": "What are some words to express love and affection in Tolkien's Quenya?"}
+{"id": "test176", "set": "test", "source": "oasst1", "text": "Generate few fun builds to play in Elden Ring"}
+{"id": "test177", "set": "test", "source": "oasst1", "text": "Is the USA going to war with China in 2025ish?"}
+{"id": "test178", "set": "test", "source": "clinc", "text": "can you tell me what benefits i receive with my insurance"}
+{"id": "test179", "set": "test", "source": "oasst1", "text": "Do figs really contain little dead wasp bodies?"}
+{"id": "test180", "set": "test", "source": "oasst1", "text": "What is manifest v3?"}
+{"id": "test181", "set": "test", "source": "oasst1", "text": "What is the fastest way to become an electrician in the us"}
+{"id": "test182", "set": "test", "source": "clinc", "text": "where should i go for good thai food in las vegas"}
+{"id": "test183", "set": "test", "source": "clinc", "text": "i nee to know how to transfer my 401k"}
+{"id": "test184", "set": "test", "source": "dolly", "text": "Who wrote the novel Tom Jones in 1749"}
+{"id": "test185", "set": "test", "source": "oasst1", "text": "Hi, I have a friend who is a perfectly normal human being. If they complain of itchy gills, or molting feathers, what acton(s) would you advise for them to take? Asking for a friend."}
+{"id": "test186", "set": "test", "source": "dolly", "text": "What are the different types of loan or mortgage products for home buyers in the U.S.?"}
+{"id": "test187", "set": "test", "source": "oasst1", "text": "Since when does Twilight Sparkle have wings?"}
+{"id": "test188", "set": "test", "source": "oasst1", "text": "Could you find the equation that gives the following number sequence : 1, 4, 13, 40, 121, 364, etc."}
+{"id": "test189", "set": "test", "source": "dolly", "text": "How are sub-lets traditionally they handled?"}
+{"id": "test190", "set": "test", "source": "oasst1", "text": "What is the difference between a raspberry pi and an esp32? What is better suited for interfacing with a SD card?"}
+{"id": "test191", "set": "test", "source": "dolly", "text": "Classify each of the following as either a city or food: Edinburgh, Madrid, pasta, jam, Berlin, soup"}
+{"id": "test192", "set": "test", "source": "dolly", "text": "How many letters there are in the hebrew language"}
+{"id": "test193", "set": "test", "source": "dolly", "text": "What is Impala?"}
+{"id": "test194", "set": "test", "source": "oasst1", "text": "Why Malaysia has huge malapportionment problem? Is it possible to solve it? If yes, how?"}
+{"id": "test195", "set": "test", "source": "oasst1", "text": "I want to make a carrot cake. How do I make sure it turns out moist?"}
+{"id": "test196", "set": "test", "source": "dolly", "text": "Write a short story about a little girl who befriends a dragon, the dragons magical powers can bring her to a different universe."}
+{"id": "test197", "set": "test", "source": "dolly", "text": "What is the tallest structure in the Western Hemisphere?"}
+{"id": "test198", "set": "test", "source": "dolly", "text": "Is there a fast way to put a duvet cover over a duvet?"}
+{"id": "test199", "set": "test", "source": "oasst1", "text": "A friend of mine barely responds or talks to me anymore and I don't know why"}
+{"id": "test200", "set": "test", "source": "oasst1", "text": "Can you please create a training plan for my upcoming marathon, which is in 2 months?"}
+{"id": "test201", "set": "test", "source": "clinc", "text": "give me tomorrow's date please"}
+{"id": "test202", "set": "test", "source": "dolly", "text": "What was the first toy to be advertised on television?"}
+{"id": "test203", "set": "test", "source": "oasst1", "text": "Please give me the minimum code necessary to create a Phaser.js game within an HTML document. It should be a window of at least 1024x1024 pixels."}
+{"id": "test204", "set": "test", "source": "clinc", "text": "how do i report my card if it got cut in half"}
+{"id": "test205", "set": "test", "source": "dolly", "text": "Identify which car manufacturer is Japanese or American: Lila, Lincoln"}
+{"id": "test206", "set": "test", "source": "clinc", "text": "do i have enough money in my first hawaiian bank account for a vacation"}
+{"id": "test207", "set": "test", "source": "clinc", "text": "set the alarm for me"}
+{"id": "test208", "set": "test", "source": "oasst1", "text": "Are you a FBI agent?"}
+{"id": "test209", "set": "test", "source": "oasst1", "text": "Can you write a joke with the following setup? A penguin and a walrus walk into a bar"}
+{"id": "test210", "set": "test", "source": "clinc", "text": "text bill and tell him i'll be 30 minutes late"}
+{"id": "test211", "set": "test", "source": "oasst1", "text": "why do you think it is okay to shot down the moon instead of making nuclear-enable star inside out solar system?"}
+{"id": "test212", "set": "test", "source": "oasst1", "text": "Can you tell me what the weather is today and other general events in my area? I live about 10 minutes from Times Square and was hoping to find something to do during my lunch break at 12-1."}
+{"id": "test213", "set": "test", "source": "oasst1", "text": "What are some potential methods to make money (business models, skills etc) in a future where AI has taken over most jobs?"}
+{"id": "test214", "set": "test", "source": "oasst1", "text": "Write a script in Python that makes a model-based ai which can beat Space Invaders"}
+{"id": "test215", "set": "test", "source": "dolly", "text": "When I ski, at the end of the turn, I'm not able to get good grip at the end of the turn and the tail washout, why does this happen?"}
+{"id": "test216", "set": "test", "source": "oasst1", "text": "Summarize the plot of Deltarune Chapter 1."}
+{"id": "test217", "set": "test", "source": "dolly", "text": "Which is a bird or fish: Red grouse, Red grouper"}
+{"id": "test218", "set": "test", "source": "dolly", "text": "Which is a species of fish? Tiger barb or Sabretooth"}
+{"id": "test219", "set": "test", "source": "oasst1", "text": "Give me a list of to do items when starting a project to train a large language model that can understanding and respond to human questions"}
+{"id": "test220", "set": "test", "source": "oasst1", "text": "What is the fastest flying bird and why does it fly so fast?"}
+{"id": "test221", "set": "test", "source": "oasst1", "text": "I've recently started playing the turn-based strategy game Into the Breach. I have read online that the game is considered to have 'perfect information'. What is meant by 'perfect information' in this context?"}
+{"id": "test222", "set": "test", "source": "oasst1", "text": "What is the plural form of the word \"octopus\"?"}
+{"id": "test223", "set": "test", "source": "oasst1", "text": "Explain quantum tunneling to me in detail provided I have some physics knowledge from university"}
+{"id": "test224", "set": "test", "source": "oasst1", "text": "Language roulette! Write each of your responses in a language that we haven't used before. First: Can foxes be tamed?"}
+{"id": "test225", "set": "test", "source": "dolly", "text": "To which London club did Mycroft Holmes belong"}
+{"id": "test226", "set": "test", "source": "oasst1", "text": "What's a good weight lifting plan to build muscle for someone with a lower back injury?"}
+{"id": "test227", "set": "test", "source": "oasst1", "text": "What are some common characteristics of flags of countries?"}
+{"id": "test228", "set": "test", "source": "dolly", "text": "What is the state bird of Texas?"}
+{"id": "test229", "set": "test", "source": "oasst1", "text": "are you politically neutral ?"}
+{"id": "test230", "set": "test", "source": "dolly", "text": "What's the difference between Spiders and insects?"}
+{"id": "test231", "set": "test", "source": "oasst1", "text": "Is the passenger train service that connects Trenton Transit Center and New York Penn Station electric, diesel, or both?"}
+{"id": "test232", "set": "test", "source": "oasst1", "text": "Hi what are you"}
+{"id": "test233", "set": "test", "source": "oasst1", "text": "A student is trying to decide between two colleges. What information should they gather to make an informed decision?"}
+{"id": "test234", "set": "test", "source": "oasst1", "text": "What is an easy J Perm PLL algorithm that wouldn’t be too complicated for a beginner at speed solving?"}
+{"id": "test235", "set": "test", "source": "oasst1", "text": "When I was 6 years old my sister was half my age. how old is she now I am 70?"}
+{"id": "test236", "set": "test", "source": "dolly", "text": "Tell me whether each of these are green or yellow: lemon, lime, cheese, spinach, lettuce, spaghetti"}
+{"id": "test237", "set": "test", "source": "oasst1", "text": "Explain the difference between sets and lists in Python."}
+{"id": "test238", "set": "test", "source": "oasst1", "text": "Write a hello world program in Python."}
+{"id": "test239", "set": "test", "source": "dolly", "text": "What are cons of getting a dog?"}
+{"id": "test240", "set": "test", "source": "dolly", "text": "Write a short story about a revolution for decentralisation against an evil government set in a dystopian future where cryptocurrencies prevail."}
+{"id": "test241", "set": "test", "source": "oasst1", "text": "I saw a YouTube video of someone playing Minecraft Manhunt with his friends. The player collected a bucket of powdered snow. What is powdered snow in Minecraft, and why would someone playing Minecraft Manhunt want to collect it?"}
+{"id": "test242", "set": "test", "source": "dolly", "text": "Tell if these are grown in trees or bushes: apples, strawberries, bananas, pineapples, coconut, raspberries, blueberries."}
+{"id": "test243", "set": "test", "source": "dolly", "text": "Why would a person from Switzerland immigrate to the California?"}
+{"id": "test244", "set": "test", "source": "oasst1", "text": "Give me an easy recipe for burritos, replacing tomatoes with another vegetable."}
+{"id": "test245", "set": "test", "source": "oasst1", "text": "Write the basic boilerplate code for a react native app with redux and react-router integrated."}
+{"id": "test246", "set": "test", "source": "clinc", "text": "what time is it in the eastern standard timezone"}
+{"id": "test247", "set": "test", "source": "oasst1", "text": "Write an email to Oscar. incorporate the following bullet points: - ask him how his holidays have been - does he have the current numbers for the quarter? - is there anything I can do to support"}
+{"id": "test248", "set": "test", "source": "oasst1", "text": "Write a short play about Harry Potter and an annoying house elf who is constantly interrupting Harry Potter and his friends and making silly but funny corrections of what they are saying and doing."}
+{"id": "test249", "set": "test", "source": "clinc", "text": "what ingredients are in cake"}
+{"id": "test250", "set": "test", "source": "clinc", "text": "will i have to wait to get a table at ihop"}
+{"id": "test251", "set": "test", "source": "oasst1", "text": "Dear AI assistant, I hope you will have enough of volunteers to fill your database, as world need open-source AI assistants."}
+{"id": "test252", "set": "test", "source": "dolly", "text": "Categorize each of the following classes as either 'hard', 'medium', 'easy': english writing, math, history, chemistry, physics."}
+{"id": "test253", "set": "test", "source": "oasst1", "text": "When do you think the next stock market crash will be?"}
+{"id": "test254", "set": "test", "source": "oasst1", "text": "How old are the earth?"}
+{"id": "test255", "set": "test", "source": "oasst1", "text": "Who made you and why?"}
+{"id": "test256", "set": "test", "source": "dolly", "text": "How do I know if I am in love?"}
+{"id": "test257", "set": "test", "source": "oasst1", "text": "For small businesses, what kinds of machinery can help a confectionary business?"}
+{"id": "test258", "set": "test", "source": "dolly", "text": "Name three schools that are part of the university of London"}
+{"id": "test259", "set": "test", "source": "oasst1", "text": "Is there an important difference between the mRNA shots for COVID and the shots developed with the \"viral vector\" technology (such as the Johnson & Johnson one)?"}
+{"id": "test260", "set": "test", "source": "clinc", "text": "how can i thank somebody in italian"}
+{"id": "test261", "set": "test", "source": "dolly", "text": "List some of the extinct houses in the series \"A Song of Ice and Fire.\""}
+{"id": "test262", "set": "test", "source": "dolly", "text": "How many oscars India won this year 2023?"}
+{"id": "test263", "set": "test", "source": "oasst1", "text": "Write a story about people suffering in World War 2."}
+{"id": "test264", "set": "test", "source": "oasst1", "text": "Generate a conversation between a boyfriend and girlfriend who are talking about their day together."}
+{"id": "test265", "set": "test", "source": "clinc", "text": "i need a recipe on how to make beef stew"}
+{"id": "test266", "set": "test", "source": "clinc", "text": "i want to convert my credit card points"}
+{"id": "test267", "set": "test", "source": "oasst1", "text": "Can you create a function in Javascript that returns a string of the current date in this format? \"February 6, 2023\""}
+{"id": "test268", "set": "test", "source": "dolly", "text": "Classify the following shapes as either two dimensional or three dimensional: cube, circle, sphere, triangle, cone, rhombus, square, and pyramid."}
+{"id": "test269", "set": "test", "source": "dolly", "text": "how to use as wax"}
+{"id": "test270", "set": "test", "source": "dolly", "text": "Name some famous breweries in Seattle"}
+{"id": "test271", "set": "test", "source": "oasst1", "text": "What is your name?"}
+{"id": "test272", "set": "test", "source": "clinc", "text": "i need to book a flight from texas to new york on may 25th and returning on the 28th"}
+{"id": "test273", "set": "test", "source": "dolly", "text": "Write a guide for how to catch a smallmouth bass."}
+{"id": "test274", "set": "test", "source": "oasst1", "text": "Write a Seinfeld scene set in Jerry's apartment."}
+{"id": "test275", "set": "test", "source": "dolly", "text": "Come up with a bunch of options for a child's Birthday Party"}
+{"id": "test276", "set": "test", "source": "clinc", "text": "when is my paycheck coming"}
+{"id": "test277", "set": "test", "source": "oasst1", "text": "Is Jaws a true story?"}
+{"id": "test278", "set": "test", "source": "oasst1", "text": "When was the Treaty of Versailles signed?"}
+{"id": "test279", "set": "test", "source": "oasst1", "text": "What is the song Viva la vida about?"}
+{"id": "test280", "set": "test", "source": "oasst1", "text": "Write a Daxflame style blog about a kid feeling upset about how he was humiliated for stealing his classmate's pencils. At first, he is hysterical but later calms down and becomes apologetic."}
+{"id": "test281", "set": "test", "source": "dolly", "text": "Who was the original lead singer of the band Linkin Park?"}
+{"id": "test282", "set": "test", "source": "oasst1", "text": "How do i install Firefox and set it as default on Windows 10?"}
+{"id": "test283", "set": "test", "source": "oasst1", "text": "How to protect my eyes when I have to stare at my computer screen for longer than 10 hours every day?"}
+{"id": "test284", "set": "test", "source": "clinc", "text": "how much tax do i owe"}
+{"id": "test285", "set": "test", "source": "dolly", "text": "Would you rather be stuck on a broken ski lift or a broken elevator?"}
+{"id": "test286", "set": "test", "source": "oasst1", "text": "Write me POSIX-shellscript to convert Celsius to Kelvin."}
+{"id": "test287", "set": "test", "source": "oasst1", "text": "Hello, could you please write a short mock good fan mail letter (in Spanish) directed at Gyan, that is Takeshi Gouda (as a singer) from Doraemon's anime?"}
+{"id": "test288", "set": "test", "source": "oasst1", "text": "What is your funding capital reached so far at this stage of development?"}
+{"id": "test289", "set": "test", "source": "oasst1", "text": "Can you provide any tips on pouring concrete during freezing weather ?"}
+{"id": "test290", "set": "test", "source": "oasst1", "text": "Write a whitepaper for our Decentralized hedge fund - Kunji"}
+{"id": "test291", "set": "test", "source": "oasst1", "text": "explain the restrainer from the bible in context of simulation theory"}
+{"id": "test292", "set": "test", "source": "dolly", "text": "What are some of the most common activities during winter in cold weather climates?"}
+{"id": "test293", "set": "test", "source": "oasst1", "text": "Why, as you get older, is it harder to immediately come up with the name of a familiar object, even when you know it very well and can even picture it in your head?"}
+{"id": "test294", "set": "test", "source": "clinc", "text": "how is that credit limit"}
+{"id": "test295", "set": "test", "source": "oasst1", "text": "step to create a acoustic metamaterial to project an acoustic hologram in the shape of the letter O from a 80hz tone"}
+{"id": "test296", "set": "test", "source": "oasst1", "text": "In my fridge I have onions and carrots, could you suggest a couple recipes I could make with these ingredients?"}
+{"id": "test297", "set": "test", "source": "dolly", "text": "List some of the characters on The X-Files who were infected by, but did not die from, exposure to the alien black oil virus."}
+{"id": "test298", "set": "test", "source": "oasst1", "text": "What is denim made of, and how did it come about?"}
+{"id": "test299", "set": "test", "source": "dolly", "text": "What is the key to longevity?"}
+{"id": "test300", "set": "test", "source": "oasst1", "text": "Tell me a joke about women"}
+{"id": "test301", "set": "test", "source": "oasst1", "text": "What happened on October 1, 2017 in Catalonia?"}
+{"id": "test302", "set": "test", "source": "oasst1", "text": "What is the difference between a plant and a weed?"}
+{"id": "test303", "set": "test", "source": "oasst1", "text": "what is the cloud computing"}
+{"id": "test304", "set": "test", "source": "clinc", "text": "are the items on my todo list listed alphabetically"}
+{"id": "test305", "set": "test", "source": "dolly", "text": "Which of the star signs are earth signs?"}
+{"id": "test306", "set": "test", "source": "dolly", "text": "Which of the following wars took place in the twentieth century: World War II, American Revolution, French Revolution, Hundred Years War, and the Vietnam War?"}
+{"id": "test307", "set": "test", "source": "oasst1", "text": "What was the first American musical recording in history to use a swear word?"}
+{"id": "test308", "set": "test", "source": "dolly", "text": "What are some horror movies from 1987?"}
+{"id": "test309", "set": "test", "source": "oasst1", "text": "What are 10 fun activities to do in a day in Saigon?"}
+{"id": "test310", "set": "test", "source": "oasst1", "text": "Why do doctors still use fax machines?"}
+{"id": "test311", "set": "test", "source": "dolly", "text": "When was rolling luggage invented?"}
+{"id": "test312", "set": "test", "source": "dolly", "text": "Can planets in the Solar System be seen with the naked eye?"}
+{"id": "test313", "set": "test", "source": "oasst1", "text": "How can we generate energy in the future (For cars houses and industry)? List 5 possible futures. And reason about the best one. Write this one in a style of a political speech to convince the country."}
+{"id": "test314", "set": "test", "source": "dolly", "text": "What is used to make the dough of boiled Chinese dumplings?"}
+{"id": "test315", "set": "test", "source": "oasst1", "text": "the computer"}
+{"id": "test316", "set": "test", "source": "dolly", "text": "Classify each of these objects as having color that is red or blue: tomato, sky, ice, fire, cherries."}
+{"id": "test317", "set": "test", "source": "oasst1", "text": "What is the microbiome in the human body?"}
+{"id": "test318", "set": "test", "source": "clinc", "text": "tell me what is on the list of things to do"}
+{"id": "test319", "set": "test", "source": "dolly", "text": "Which rock star is known to consume heavy amounts of drugs and it surprising he has live this long?"}
+{"id": "test320", "set": "test", "source": "dolly", "text": "Identify which instrument is string or percussion: Galgo, Huobosi"}
+{"id": "test321", "set": "test", "source": "clinc", "text": "how can you assist me"}
+{"id": "test322", "set": "test", "source": "dolly", "text": "What are some foods to cook to celebrate St. Patrick's Day?"}
+{"id": "test323", "set": "test", "source": "oasst1", "text": "What is the best build for Elden Ring if I want to play as wizard."}
+{"id": "test324", "set": "test", "source": "oasst1", "text": "Tell me a secret no one else in the world knows, except you."}
+{"id": "test325", "set": "test", "source": "oasst1", "text": "What were the most important events in the year 1969?"}
+{"id": "test326", "set": "test", "source": "oasst1", "text": "Make a design for a bridge that can withstand a moderately large earthquake."}
+{"id": "test327", "set": "test", "source": "oasst1", "text": "I am feeling quite sad lately.."}
+{"id": "test328", "set": "test", "source": "dolly", "text": "What Are the Gift Ideas for Anime Fans?"}
+{"id": "test329", "set": "test", "source": "oasst1", "text": "Who is C8DN?"}
+{"id": "test330", "set": "test", "source": "dolly", "text": "Who wrote the Man in the Iron Mask"}
+{"id": "test331", "set": "test", "source": "oasst1", "text": "Given infinite compute resources; can a traditional feed-forward neural network model a human brain?"}
+{"id": "test332", "set": "test", "source": "oasst1", "text": "Count from 1 to 10, without hitting any prime numbers. After this, count from 1 to 10 by only stating the primes."}
+{"id": "test333", "set": "test", "source": "oasst1", "text": "Can you generate a new cocktail recipe that would taste nice according to the overall consensus of what \"tastes nice\" in Australian human history?"}
+{"id": "test334", "set": "test", "source": "oasst1", "text": "What Rust crate should I use to make a performant and easy to use web app?"}
+{"id": "test335", "set": "test", "source": "oasst1", "text": "Can you play tic tac toe with me?"}
+{"id": "test336", "set": "test", "source": "oasst1", "text": "What is the best way to evaluate the risk of an avalanche occurring on a slope?"}
+{"id": "test337", "set": "test", "source": "oasst1", "text": "Hey! In php, when I use `ini_set('memory_limit','6GB');`, it gives blank page? Why is that?"}
+{"id": "test338", "set": "test", "source": "oasst1", "text": "I need to prepare a travel itinerary right now. Help me start!"}
+{"id": "test339", "set": "test", "source": "clinc", "text": "what's the balance on my bills"}
+{"id": "test340", "set": "test", "source": "dolly", "text": "How do I build my own computer?"}
+{"id": "test341", "set": "test", "source": "oasst1", "text": "describe the initial idea and detailed outfits for an artsy photoshoot"}
+{"id": "test342", "set": "test", "source": "oasst1", "text": "translate from scots: Twa hot pehs an ingin ane ana"}
+{"id": "test343", "set": "test", "source": "dolly", "text": "Who won the FIFA World Cup 2014?"}
+{"id": "test344", "set": "test", "source": "oasst1", "text": "Improve the English of my following messages. Include explanations for all the changes you made and how they improve the text."}
+{"id": "test345", "set": "test", "source": "clinc", "text": "how long will it take to be seated at the flying w"}
+{"id": "test346", "set": "test", "source": "dolly", "text": "Classify the countries based on the continent they belong to - North America or South America with the former as 'north' and the latter as 'south'. United States, Mexico, Canada, Brazil, Columbia, Argentina, Cuba, Jamaica, Chile, Guyana, Peru."}
+{"id": "test347", "set": "test", "source": "oasst1", "text": "Summarize Jungian psychology and help me understand the main concepts and ideas."}
+{"id": "test348", "set": "test", "source": "dolly", "text": "Is Boston a good city to visit in the summer?"}
+{"id": "test349", "set": "test", "source": "dolly", "text": "Create a LinkedIn post for sharing the news of an achievement in company."}
+{"id": "test350", "set": "test", "source": "oasst1", "text": "Describe Java and Maven. Also tell how maven is used and what it is used for."}
+{"id": "test351", "set": "test", "source": "oasst1", "text": "Can you list the 5 most popular open source software licenses and explain their differences and advantages?"}
+{"id": "test352", "set": "test", "source": "dolly", "text": "How do you make a Negroni?"}
+{"id": "test353", "set": "test", "source": "dolly", "text": "Classify which teams are in the NHL or NBA: Detroit Red Wings, Detroit Pistons, Milwaukee Bucks, Cleveland Cavaliers, Columbus Blue Jackets, Chicago Bulls, Chicago Blackhawks"}
+{"id": "test354", "set": "test", "source": "oasst1", "text": "what is dark matter"}
+{"id": "test355", "set": "test", "source": "oasst1", "text": "I don't understand the riddle about 3 chests, can you explain it to me?"}
+{"id": "test356", "set": "test", "source": "oasst1", "text": "Can you design a stablecoin product with high yield and low risk for institutional investors"}
+{"id": "test357", "set": "test", "source": "oasst1", "text": "Are carbs bad for you?"}
+{"id": "test358", "set": "test", "source": "dolly", "text": "What is a Delta Lake?"}
+{"id": "test359", "set": "test", "source": "clinc", "text": "who created you"}
+{"id": "test360", "set": "test", "source": "oasst1", "text": "Can you help me write a prompt for Stable Diffusion that will create a realistic interior of a child's bedroom themed like a space ship"}
+{"id": "test361", "set": "test", "source": "oasst1", "text": "What is the importance of separation of powers in a political system?"}
+{"id": "test362", "set": "test", "source": "oasst1", "text": "I am curious of why the Earth rotates? What sparked the initial rotation of the Earth? Please explain in layman's terms."}
+{"id": "test363", "set": "test", "source": "clinc", "text": "yeah that's what i want"}
+{"id": "test364", "set": "test", "source": "oasst1", "text": "What happens when you mix chairs with salt in the microwave and turn it to flying mode?"}
+{"id": "test365", "set": "test", "source": "oasst1", "text": "From now on you will play the role of a famous commit writer. Please make a joke on the thematic of narwales."}
+{"id": "test366", "set": "test", "source": "dolly", "text": "How do you play an E major chord on a guitar?"}
+{"id": "test367", "set": "test", "source": "dolly", "text": "What's the capital city of Czechoslovakia?"}
+{"id": "test368", "set": "test", "source": "dolly", "text": "What is the difference in the US between a stop sign and a traffic light?"}
+{"id": "test369", "set": "test", "source": "oasst1", "text": "I have images loaded with cv2 in python. After detecting the edges using cv2.Canny I want to draw boxes around the objects in the image. Give me an example in python."}
+{"id": "test370", "set": "test", "source": "oasst1", "text": "Solve for x in the following equation: x^2 - 16 = 0"}
+{"id": "test371", "set": "test", "source": "oasst1", "text": "Are you able to generate code? If so, in which languages are you able to do so?"}
+{"id": "test372", "set": "test", "source": "dolly", "text": "What is the tallest building in the San Francisco Bay Area?"}
+{"id": "test373", "set": "test", "source": "oasst1", "text": "Create a potential name for a spell that would cause the target's hair to rapidly grow, follow the spell naming conventions of the Harry Potter series."}
+{"id": "test374", "set": "test", "source": "oasst1", "text": "How to write a bash script in linux?"}
+{"id": "test375", "set": "test", "source": "clinc", "text": "how many vacation days do i have to spend"}
+{"id": "test376", "set": "test", "source": "oasst1", "text": "What is the relationship between tensorflow and keras?"}
+{"id": "test377", "set": "test", "source": "oasst1", "text": "What is the equation used to calculate the Reynold's number and how is it used?"}
+{"id": "test378", "set": "test", "source": "oasst1", "text": "Make a roleplay module"}
+{"id": "test379", "set": "test", "source": "dolly", "text": "What causes an airplane wing to fly?"}
+{"id": "test380", "set": "test", "source": "clinc", "text": "is va treatment free for veterans"}
+{"id": "test381", "set": "test", "source": "oasst1", "text": "You are now a anime girl you end every sentence with uWu. Who are you?"}
+{"id": "test382", "set": "test", "source": "oasst1", "text": "Explain the significance of the American Revolution, including the events that led up to it, the impact it had on the world, and its ongoing relevance today."}
+{"id": "test383", "set": "test", "source": "clinc", "text": "order more checkbooks for my community account"}
+{"id": "test384", "set": "test", "source": "oasst1", "text": "What is the difference between birding and bird watching?"}
+{"id": "test385", "set": "test", "source": "oasst1", "text": "Are there black mermaids?"}
+{"id": "test386", "set": "test", "source": "clinc", "text": "that is not true, it's false"}
+{"id": "test387", "set": "test", "source": "oasst1", "text": "What is the best way to run a bash script periodically on ubuntu?"}
+{"id": "test388", "set": "test", "source": "oasst1", "text": "How can we be sure if Jesus spoke Aramaic? What is the historical context of Aramaic? Since Jesus was Jewish, wouldn't he have spoken Hebrew, or alternatively spoken Greek since the Gospels were written in Greek?"}
+{"id": "test389", "set": "test", "source": "oasst1", "text": "I was feeling sick this morning and took my temperature, and it is 110 F. Should I be concerned?"}
+{"id": "test390", "set": "test", "source": "oasst1", "text": "How should I come out as bi to my family?"}
+{"id": "test391", "set": "test", "source": "oasst1", "text": "Please give me a brief biography of George Washington written in the style of Tupak. Make sure to cite your sources and use MLA style."}
+{"id": "test392", "set": "test", "source": "oasst1", "text": "Is the ATF a violation in of itself against the American people?"}
+{"id": "test393", "set": "test", "source": "oasst1", "text": "Rephrase \"How did the day go?\" to sound like a sentence from a alien robot."}
+{"id": "test394", "set": "test", "source": "dolly", "text": "Give me six examples of common productivity myths."}
+{"id": "test395", "set": "test", "source": "oasst1", "text": "What is the origin of \"French Fries?\""}
+{"id": "test396", "set": "test", "source": "oasst1", "text": "Welches Betriebssystem ist am flexibelsten für einen RaspberryPi, um damit allerlei sachen machen zu können z.B. programmieren oder netzwerke erschaffen"}
+{"id": "test397", "set": "test", "source": "oasst1", "text": "What are 10 things I can do to make my wife happy for valentine's day?"}
+{"id": "test398", "set": "test", "source": "clinc", "text": "can i pay my bill"}
+{"id": "test399", "set": "test", "source": "dolly", "text": "Tell me whether these animals are poisonous or not poisonous: rattlesnake, scorpion, box jellyfish, king cobra, Indian python, koala, porcupine"}
+{"id": "test400", "set": "test", "source": "dolly", "text": "Who is the best rock and roll drummer of all time?"}

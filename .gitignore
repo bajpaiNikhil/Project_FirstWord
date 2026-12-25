@@ -39,3 +39,6 @@ work/*
 /LAB_LOG.md
 /results/val_v1_raw/
 /work/clean/pilot2/
+
+# Real people's chat messages: never publish
+/v2/data/

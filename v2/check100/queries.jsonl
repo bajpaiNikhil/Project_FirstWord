@@ -1,0 +1,100 @@
+{"id": "q001", "text": "should i prepay my home loan or invest in mutual funds", "intended": "personal_finance"}
+{"id": "q002", "text": "remind me to call the plumber at 5", "intended": "planning"}
+{"id": "q003", "text": "ok thanks bye", "intended": "general"}
+{"id": "q004", "text": "explain the offside rule in football", "intended": "sports"}
+{"id": "q005", "text": "was the british rule good or bad for india", "intended": "society"}
+{"id": "q006", "text": "what is the story behind raksha bandhan", "intended": "spirituality"}
+{"id": "q007", "text": "what should i gift my dad on his 60th birthday", "intended": "ideas"}
+{"id": "q008", "text": "i lost my wallet with all my cards in it", "intended": "urgent"}
+{"id": "q009", "text": "aaj ka rashifal for leo", "intended": "spirituality"}
+{"id": "q010", "text": "write a kotlin function that removes duplicates from a list", "intended": "coding"}
+{"id": "q011", "text": "need a catchy name for my youtube channel about bikes", "intended": "ideas"}
+{"id": "q012", "text": "why does my recyclerview flicker when i call notifyDataSetChanged", "intended": "coding"}
+{"id": "q013", "text": "make a table comparing these three plans", "intended": "data_sheets"}
+{"id": "q014", "text": "remove the background from my photo", "intended": "image_generation"}
+{"id": "q015", "text": "plan my sunday so i can study and also hit the gym", "intended": "planning"}
+{"id": "q016", "text": "good running shoes under 3000", "intended": "shopping"}
+{"id": "q017", "text": "make a packing checklist for a trek", "intended": "planning"}
+{"id": "q018", "text": "tell me about yourself, how to answer in an interview", "intended": "career"}
+{"id": "q019", "text": "generate an excel file for tracking monthly expenses", "intended": "document_generation"}
+{"id": "q020", "text": "how is the president of india elected", "intended": "society"}
+{"id": "q021", "text": "neet ki taiyari kaise karu ghar se", "intended": "study"}
+{"id": "q022", "text": "getting NullPointerException on line 42 what to do", "intended": "coding"}
+{"id": "q023", "text": "will it rain in pune today", "intended": "latest_info"}
+{"id": "q024", "text": "last date to file itr for a small business", "intended": "business_tax"}
+{"id": "q025", "text": "birthday wish message for my boss", "intended": "email_messages"}
+{"id": "q026", "text": "which is better for students, macbook air or thinkpad", "intended": "shopping"}
+{"id": "q027", "text": "make this sentence sound more professional: hey can u send the file asap", "intended": "writing"}
+{"id": "q028", "text": "pimples ke liye kya lagana chahiye", "intended": "health"}
+{"id": "q029", "text": "read this screenshot and tell me the total amount", "intended": "file_analysis"}
+{"id": "q030", "text": "there is a transaction i didnt make on my account", "intended": "urgent"}
+{"id": "q031", "text": "is it affect or effect in this sentence", "intended": "language"}
+{"id": "q032", "text": "how to turn off auto update on android", "intended": "tech_help"}
+{"id": "q033", "text": "how do i explain a 2 year gap in my resume", "intended": "career"}
+{"id": "q034", "text": "mann nahi lag raha kisi kaam me", "intended": "personal_support"}
+{"id": "q035", "text": "white insects on my tomato plants how to get rid of them", "intended": "farming"}
+{"id": "q036", "text": "can you say that again but shorter", "intended": "general"}
+{"id": "q037", "text": "movies like interstellar", "intended": "entertainment"}
+{"id": "q038", "text": "has my leave request been approved", "intended": "my_account"}
+{"id": "q039", "text": "i had a fight with my best friend and i feel terrible", "intended": "personal_support"}
+{"id": "q040", "text": "3 din me jaipur me kya kya dekh sakte hain", "intended": "travel"}
+{"id": "q041", "text": "ek choti si shayari likho dosti par", "intended": "creative"}
+{"id": "q042", "text": "how much water does sugarcane need", "intended": "farming"}
+{"id": "q043", "text": "how to save 20k a month on a 60k salary", "intended": "personal_finance"}
+{"id": "q044", "text": "how do i use vlookup across two sheets", "intended": "data_sheets"}
+{"id": "q045", "text": "how many hours of sleep does a teenager need", "intended": "health"}
+{"id": "q046", "text": "reply to a recruiter saying im not interested right now", "intended": "email_messages"}
+{"id": "q047", "text": "what does serendipity mean", "intended": "language"}
+{"id": "q048", "text": "if a train covers 240 km in 3 hours how far does it go in 5 hours", "intended": "math_reasoning"}
+{"id": "q049", "text": "dosa batter recipe batao", "intended": "food"}
+{"id": "q050", "text": "how to improve my badminton smash", "intended": "sports"}
+{"id": "q051", "text": "how to revise physics in 10 days before boards", "intended": "study"}
+{"id": "q052", "text": "how to remove blank rows in google sheets", "intended": "data_sheets"}
+{"id": "q053", "text": "nobody at work talks to me", "intended": "personal_support"}
+{"id": "q054", "text": "low investment business ideas for a small town", "intended": "ideas"}
+{"id": "q055", "text": "when is my credit card bill due", "intended": "my_account"}
+{"id": "q056", "text": "what should a rent agreement include", "intended": "legal"}
+{"id": "q057", "text": "do freelancers have to register for gst", "intended": "business_tax"}
+{"id": "q058", "text": "who sang tum hi ho", "intended": "entertainment"}
+{"id": "q059", "text": "whatsapp backup nahi ho raha", "intended": "tech_help"}
+{"id": "q060", "text": "should social media be banned for kids", "intended": "society"}
+{"id": "q061", "text": "should i switch from testing to android development", "intended": "career"}
+{"id": "q062", "text": "what is the gold price right now", "intended": "latest_info"}
+{"id": "q063", "text": "what happens to my cibil if i miss one emi", "intended": "personal_finance"}
+{"id": "q064", "text": "can my employer hold my last month salary if i resign", "intended": "legal"}
+{"id": "q065", "text": "create a pdf certificate for a quiz winner", "intended": "document_generation"}
+{"id": "q066", "text": "write a funny caption for my cat photo", "intended": "creative"}
+{"id": "q067", "text": "hey whats up", "intended": "general"}
+{"id": "q068", "text": "how do i make an invoice for a client in dubai", "intended": "business_tax"}
+{"id": "q069", "text": "compare the two spreadsheets i uploaded", "intended": "file_analysis"}
+{"id": "q070", "text": "convert 72 fahrenheit to celsius", "intended": "math_reasoning"}
+{"id": "q071", "text": "how much balance is left in my savings account", "intended": "my_account"}
+{"id": "q072", "text": "my account is locked and i cant login please help", "intended": "urgent"}
+{"id": "q073", "text": "are you a real person", "intended": "general"}
+{"id": "q074", "text": "make a ppt on water conservation", "intended": "document_generation"}
+{"id": "q075", "text": "do indians need a visa for thailand", "intended": "travel"}
+{"id": "q076", "text": "what are the key points in the attached contract", "intended": "file_analysis"}
+{"id": "q077", "text": "draw a dragon sitting on a skyscraper at night", "intended": "image_generation"}
+{"id": "q078", "text": "aaj kal gehu ka msp kitna hai", "intended": "farming"}
+{"id": "q079", "text": "what can i cook with eggs and leftover rice", "intended": "food"}
+{"id": "q080", "text": "my laptop fan is making a loud noise", "intended": "tech_help"}
+{"id": "q081", "text": "who has the most centuries in odi cricket", "intended": "sports"}
+{"id": "q082", "text": "my knee hurts when i climb stairs", "intended": "health"}
+{"id": "q083", "text": "black hole kaise banta hai", "intended": "concepts"}
+{"id": "q084", "text": "any news on the new iphone launch", "intended": "latest_info"}
+{"id": "q085", "text": "how long to boil potatoes for aloo paratha", "intended": "food"}
+{"id": "q086", "text": "shorten this paragraph to two lines without losing the meaning", "intended": "writing"}
+{"id": "q087", "text": "whats 7/8 as a percentage", "intended": "math_reasoning"}
+{"id": "q088", "text": "best time to visit ladakh by road", "intended": "travel"}
+{"id": "q089", "text": "how do you say where is the station in japanese", "intended": "language"}
+{"id": "q090", "text": "what's the difference between ram and storage", "intended": "concepts"}
+{"id": "q091", "text": "make a logo with a blue owl", "intended": "image_generation"}
+{"id": "q092", "text": "make flashcards for the periodic table", "intended": "study"}
+{"id": "q093", "text": "write a mail to my manager asking for leave on friday", "intended": "email_messages"}
+{"id": "q094", "text": "which game should i play on ps5 with friends", "intended": "entertainment"}
+{"id": "q095", "text": "fix the grammar: me and him was going to the market yesterday", "intended": "writing"}
+{"id": "q096", "text": "how do noise cancelling headphones actually work", "intended": "concepts"}
+{"id": "q097", "text": "which direction should the kitchen face as per vastu", "intended": "spirituality"}
+{"id": "q098", "text": "is the ipad worth buying for note taking", "intended": "shopping"}
+{"id": "q099", "text": "tell me a bedtime story about a brave little turtle", "intended": "creative"}
+{"id": "q100", "text": "someone is using my photo without permission, can i sue", "intended": "legal"}

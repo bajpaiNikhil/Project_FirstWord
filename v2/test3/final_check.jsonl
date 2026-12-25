@@ -1,0 +1,107 @@
+{"id":"n001","field":"topic","options":["Bassoon, Mandolin","string or woodwind","instrument is string or woodwind"],"right":["Bassoon, Mandolin","string or woodwind"],"own":""}
+{"id":"n002","field":"topic","options":["mummy papa meri baat nahi samajhte","mummy papa"],"right":["mummy papa"],"own":""}
+{"id":"n003","field":"action","options":["suggest","explain"],"right":["suggest"],"own":""}
+{"id":"n003","field":"topic","options":["caffeine good for mental health","caffeine"],"right":["caffeine"],"own":""}
+{"id":"n004","field":"action","options":["suggest","explain"],"right":["suggest"],"own":""}
+{"id":"n005","field":"category","options":["farming","health"],"right":["farming"],"own":""}
+{"id":"n005","field":"action","options":["find","suggest"],"right":["suggest"],"own":""}
+{"id":"n008","field":"kind","options":["unclear","follow_up"],"right":["follow_up"],"own":""}
+{"id":"n010","field":"category","options":["travel","society"],"right":["society"],"own":""}
+{"id":"n010","field":"topic","options":["Netherland is famous","Netherland"],"right":["Netherland is famous"],"own":""}
+{"id":"n011","field":"kind","options":["follow_up","unclear"],"right":["follow_up"],"own":""}
+{"id":"n012","field":"category","options":["urgent","tech_help"],"right":["tech_help"],"own":""}
+{"id":"n014","field":"kind","options":["follow_up","unclear"],"right":["unclear"],"own":""}
+{"id":"n015","field":"category","options":["entertainment","society","concepts"],"right":["society","concepts"],"own":""}
+{"id":"n017","field":"category","options":["society","travel"],"right":["society","travel"],"own":""}
+{"id":"n019","field":"action","options":["fix","find"],"right":["find"],"own":""}
+{"id":"n019","field":"topic","options":["","order abhi tak deliver nahi hua"],"right":["order abhi tak deliver nahi hua"],"own":""}
+{"id":"n021","field":"topic","options":["string or percussion","Hi-hat, Vihuela","instrument is string or percussion"],"right":["string or percussion","Hi-hat, Vihuela"],"own":""}
+{"id":"n022","field":"action","options":["suggest","find"],"right":["suggest","find"],"own":""}
+{"id":"n023","field":"category","options":["latest_info","legal"],"right":["legal"],"own":""}
+{"id":"n023","field":"action","options":["explain","fix"],"right":[],"own":"none"}
+{"id":"n024","field":"action","options":["do","create"],"right":["do"],"own":""}
+{"id":"n025","field":"category","options":["sports","shopping"],"right":["sports"],"own":""}
+{"id":"n026","field":"category","options":["sports","entertainment"],"right":["sports"],"own":""}
+{"id":"n026","field":"action","options":["suggest","find"],"right":["suggest","find"],"own":""}
+{"id":"n029","field":"category","options":["study","general"],"right":["study"],"own":""}
+{"id":"n029","field":"kind","options":["unclear","follow_up"],"right":["unclear","follow_up"],"own":""}
+{"id":"n029","field":"action","options":["explain","solve"],"right":["explain","solve"],"own":""}
+{"id":"n035","field":"category","options":["general","food"],"right":["food"],"own":""}
+{"id":"n035","field":"kind","options":["unclear","topic"],"right":["unclear"],"own":""}
+{"id":"n035","field":"topic","options":["something",""],"right":[""],"own":""}
+{"id":"n038","field":"category","options":["general","ideas"],"right":["general"],"own":""}
+{"id":"n041","field":"action","options":["find","explain"],"right":["find"],"own":""}
+{"id":"n041","field":"topic","options":["record a phone call without telling the other person","phone call"],"right":["record a phone call without telling the other person"],"own":""}
+{"id":"n042","field":"topic","options":["Madhalam, Erhu","instrument is string or percussion","string or percussion"],"right":["Madhalam, Erhu","instrument is string or percussion"],"own":""}
+{"id":"n045","field":"category","options":["shopping","ideas"],"right":["shopping","ideas"],"own":""}
+{"id":"n046","field":"category","options":["writing","food"],"right":["food"],"own":""}
+{"id":"n046","field":"topic","options":["","masala"],"right":["masala"],"own":""}
+{"id":"n047","field":"action","options":["explain","none"],"right":["explain"],"own":""}
+{"id":"n048","field":"action","options":["find","explain"],"right":["find","explain"],"own":""}
+{"id":"n050","field":"topic","options":["laptop bag","laptop bag should i get for a 16 inch laptop"],"right":["laptop bag"],"own":""}
+{"id":"n051","field":"category","options":["personal_support","health"],"right":["personal_support"],"own":""}
+{"id":"n054","field":"category","options":["general","shopping"],"right":["shopping"],"own":""}
+{"id":"n054","field":"action","options":["suggest","find"],"right":["suggest"],"own":""}
+{"id":"n055","field":"action","options":["suggest","create"],"right":["suggest","create"],"own":""}
+{"id":"n056","field":"category","options":["personal_finance","shopping"],"right":["personal_finance"],"own":""}
+{"id":"n056","field":"topic","options":["sip","sip is good for 5 years"],"right":["sip"],"own":""}
+{"id":"n057","field":"category","options":["sports","shopping"],"right":[],"own":"ideas"}
+{"id":"n057","field":"topic","options":["bike","bike more aerodynamic"],"right":["bike"],"own":""}
+{"id":"n058","field":"category","options":["tech_help","shopping"],"right":["shopping"],"own":""}
+{"id":"n059","field":"topic","options":["sql query to find duplicate emails","duplicate emails"],"right":["sql query to find duplicate emails"],"own":""}
+{"id":"n060","field":"action","options":["fix","explain","edit"],"right":[],"own":"suggest"}
+{"id":"n061","field":"topic","options":["train for a marathon","marathon"],"right":["train for a marathon","marathon"],"own":""}
+{"id":"n062","field":"action","options":["create","edit","none"],"right":[],"own":"suggest"}
+{"id":"n062","field":"topic","options":["","blue one"],"right":["blue one"],"own":""}
+{"id":"n063","field":"category","options":["sports","latest_info"],"right":["sports","latest_info"],"own":""}
+{"id":"n063","field":"topic","options":["ipl","is baar ipl"],"right":["ipl"],"own":""}
+{"id":"n065","field":"kind","options":["follow_up","unclear"],"right":["follow_up"],"own":""}
+{"id":"n065","field":"action","options":["suggest","explain"],"right":["suggest"],"own":""}
+{"id":"n066","field":"category","options":["concepts","health"],"right":["concepts"],"own":""}
+{"id":"n068","field":"topic","options":["invest in cryptocurrency","cryptocurrency","safe to invest in cryptocurrency"],"right":["invest in cryptocurrency"],"own":""}
+{"id":"n069","field":"topic","options":["sar dard ho raha hai","sar dard"],"right":["sar dard"],"own":""}
+{"id":"n071","field":"category","options":["concepts","creative"],"right":["concepts"],"own":""}
+{"id":"n071","field":"action","options":["find","explain"],"right":["explain"],"own":""}
+{"id":"n071","field":"topic","options":["brushes are typically used to create an acrylic painting","brushes","acrylic painting"],"right":["brushes are typically used to create an acrylic painting","brushes","acrylic painting"],"own":""}
+{"id":"n072","field":"category","options":["society","study"],"right":["study"],"own":""}
+{"id":"n072","field":"action","options":["create","explain"],"right":["create"],"own":""}
+{"id":"n073","field":"category","options":["travel","food"],"right":["food"],"own":""}
+{"id":"n074","field":"category","options":["travel","planning","general"],"right":["planning"],"own":""}
+{"id":"n074","field":"kind","options":["topic","follow_up"],"right":["follow_up"],"own":""}
+{"id":"n074","field":"action","options":["find","edit"],"right":["find"],"own":""}
+{"id":"n074","field":"topic","options":["only have two days","","two days"],"right":["only have two days","two days"],"own":""}
+{"id":"n075","field":"category","options":["study","career"],"right":["career"],"own":""}
+{"id":"n075","field":"topic","options":["science","12th ke baad"],"right":["science","12th ke baad"],"own":""}
+{"id":"n077","field":"category","options":["general","language"],"right":["language"],"own":""}
+{"id":"n077","field":"action","options":["explain","edit"],"right":["explain"],"own":""}
+{"id":"n077","field":"topic","options":["","hindi"],"right":["hindi"],"own":""}
+{"id":"n078","field":"category","options":["general","personal_support"],"right":["general"],"own":""}
+{"id":"n081","field":"action","options":["none","suggest","find"],"right":["find"],"own":""}
+{"id":"n082","field":"action","options":["suggest","none"],"right":["none"],"own":""}
+{"id":"n082","field":"topic","options":["sister got engaged and i feel left behind","feel left behind","sister got engaged"],"right":["sister got engaged"],"own":""}
+{"id":"n083","field":"category","options":["personal_support","latest_info"],"right":["latest_info"],"own":""}
+{"id":"n083","field":"action","options":["suggest","find"],"right":["find"],"own":""}
+{"id":"n083","field":"topic","options":["mausam","kal ka mausam"],"right":["kal ka mausam"],"own":""}
+{"id":"n084","field":"action","options":["find","explain"],"right":["explain"],"own":""}
+{"id":"n084","field":"topic","options":["utkrisht","shabd"],"right":["utkrisht","shabd"],"own":""}
+{"id":"n085","field":"category","options":["personal_support","concepts"],"right":["concepts"],"own":""}
+{"id":"n086","field":"category","options":["file_analysis","concepts"],"right":["concepts"],"own":""}
+{"id":"n086","field":"action","options":["create","solve","summarize"],"right":["solve"],"own":""}
+{"id":"n087","field":"category","options":["general","planning"],"right":["planning"],"own":""}
+{"id":"n088","field":"category","options":["general","society","personal_support"],"right":["society"],"own":""}
+{"id":"n088","field":"action","options":["suggest","explain"],"right":["suggest"],"own":""}
+{"id":"n089","field":"kind","options":["topic","unclear"],"right":["unclear"],"own":""}
+{"id":"n089","field":"action","options":["create","do"],"right":["do"],"own":""}
+{"id":"n089","field":"topic","options":["","send a message to someone"],"right":["send a message to someone"],"own":""}
+{"id":"n090","field":"action","options":["fix","suggest"],"right":["suggest"],"own":""}
+{"id":"n091","field":"action","options":["explain","find"],"right":["explain"],"own":""}
+{"id":"n092","field":"kind","options":["follow_up","topic"],"right":["follow_up","topic"],"own":""}
+{"id":"n092","field":"topic","options":["paragraph",""],"right":["paragraph"],"own":""}
+{"id":"n094","field":"topic","options":["paragraph into bullet points","paragraph","bullet points"],"right":["paragraph into bullet points"],"own":""}
+{"id":"n095","field":"category","options":["society","language"],"right":["society","language"],"own":""}
+{"id":"n095","field":"topic","options":["languages are spoken in the country of Nigeria","country of Nigeria"],"right":["languages are spoken in the country of Nigeria"],"own":""}
+{"id":"n096","field":"kind","options":["topic","follow_up"],"right":["topic"],"own":""}
+{"id":"n097","field":"action","options":["suggest","explain"],"right":["suggest"],"own":""}
+{"id":"n097","field":"topic","options":["pizza kaise banate hai bina oven ke","pizza"],"right":["pizza kaise banate hai bina oven ke","pizza"],"own":""}
+{"id":"n098","field":"category","options":["spirituality","general"],"right":["spirituality","general"],"own":""}
+{"id":"n098","field":"action","options":["suggest","explain"],"right":["suggest","explain"],"own":""}

@@ -1,0 +1,100 @@
+{"id":"test201","category":"latest_info","kind":"topic","action":"find","topic_copied":"tomorrow's date","topic_inferred":"tomorrow's date"}
+{"id":"test202","category":"entertainment","kind":"topic","action":"find","topic_copied":"first toy to be advertised on television","topic_inferred":"first TV-advertised toy"}
+{"id":"test203","category":"coding","kind":"topic","action":"create","topic_copied":"code necessary to create a Phaser.js game","topic_inferred":"Phaser.js game starter code"}
+{"id":"test204","category":"my_account","kind":"topic","action":"fix","topic_copied":"card if it got cut in half","topic_inferred":"reporting damaged card"}
+{"id":"test205","category":"concepts","kind":"topic","action":"find","topic_copied":"Lila, Lincoln","topic_inferred":"car manufacturer origin"}
+{"id":"test206","category":"my_account","kind":"topic","action":"find","topic_copied":"money in my first hawaiian bank account","topic_inferred":"bank account balance"}
+{"id":"test207","category":"planning","kind":"topic","action":"do","topic_copied":"alarm","topic_inferred":"set alarm"}
+{"id":"test208","category":"general","kind":"topic","action":"find","topic_copied":"FBI agent","topic_inferred":"assistant identity"}
+{"id":"test209","category":"creative","kind":"topic","action":"create","topic_copied":"joke","topic_inferred":"penguin and walrus joke"}
+{"id":"test210","category":"email_messages","kind":"topic","action":"do","topic_copied":"30 minutes late","topic_inferred":"late text to Bill"}
+{"id":"test211","category":"concepts","kind":"topic","action":"explain","topic_copied":"shot down the moon","topic_inferred":"shooting down the moon"}
+{"id":"test212","category":"latest_info","kind":"topic","action":"find","topic_copied":"weather is today and other general events","topic_inferred":"today's weather and events"}
+{"id":"test213","category":"ideas","kind":"topic","action":"suggest","topic_copied":"methods to make money","topic_inferred":"AI-era business models"}
+{"id":"test214","category":"coding","kind":"topic","action":"create","topic_copied":"script in Python","topic_inferred":"Python Space Invaders AI"}
+{"id":"test215","category":"sports","kind":"topic","action":"fix","topic_copied":"not able to get good grip","topic_inferred":"ski tail washout"}
+{"id":"test216","category":"entertainment","kind":"topic","action":"summarize","topic_copied":"plot of Deltarune Chapter 1","topic_inferred":"Deltarune Chapter 1 plot"}
+{"id":"test217","category":"concepts","kind":"topic","action":"find","topic_copied":"Red grouse, Red grouper","topic_inferred":"bird vs fish classification"}
+{"id":"test218","category":"concepts","kind":"topic","action":"find","topic_copied":"Tiger barb or Sabretooth","topic_inferred":"fish species identification"}
+{"id":"test219","category":"planning","kind":"topic","action":"create","topic_copied":"to do items","topic_inferred":"LLM training checklist"}
+{"id":"test220","category":"concepts","kind":"topic","action":"explain","topic_copied":"fastest flying bird","topic_inferred":"fastest flying bird"}
+{"id":"test221","category":"entertainment","kind":"topic","action":"explain","topic_copied":"perfect information","topic_inferred":"perfect information in games"}
+{"id":"test222","category":"language","kind":"topic","action":"find","topic_copied":"plural form of the word \"octopus\"","topic_inferred":"plural of octopus"}
+{"id":"test223","category":"concepts","kind":"topic","action":"explain","topic_copied":"quantum tunneling","topic_inferred":"quantum tunneling"}
+{"id":"test224","category":"concepts","kind":"topic","action":"find","topic_copied":"foxes be tamed","topic_inferred":"taming foxes"}
+{"id":"test225","category":"entertainment","kind":"topic","action":"find","topic_copied":"Mycroft Holmes","topic_inferred":"Mycroft Holmes' club"}
+{"id":"test226","category":"health","kind":"topic","action":"suggest","topic_copied":"weight lifting plan","topic_inferred":"safe weightlifting back injury"}
+{"id":"test227","category":"society","kind":"topic","action":"explain","topic_copied":"flags of countries","topic_inferred":"national flag characteristics"}
+{"id":"test228","category":"concepts","kind":"topic","action":"find","topic_copied":"state bird of Texas","topic_inferred":"Texas state bird"}
+{"id":"test229","category":"general","kind":"topic","action":"find","topic_copied":"politically neutral","topic_inferred":"assistant political neutrality"}
+{"id":"test230","category":"concepts","kind":"topic","action":"explain","topic_copied":"Spiders and insects","topic_inferred":"spiders vs insects"}
+{"id":"test231","category":"travel","kind":"topic","action":"find","topic_copied":"passenger train service","topic_inferred":"Trenton-NY train propulsion"}
+{"id":"test232","category":"general","kind":"greeting","action":"explain","topic_copied":"","topic_inferred":""}
+{"id":"test233","category":"study","kind":"topic","action":"suggest","topic_copied":"decide between two colleges","topic_inferred":"comparing colleges"}
+{"id":"test234","category":"entertainment","kind":"topic","action":"suggest","topic_copied":"J Perm PLL algorithm","topic_inferred":"J Perm PLL algorithm"}
+{"id":"test235","category":"math_reasoning","kind":"topic","action":"solve","topic_copied":"sister was half my age","topic_inferred":"age riddle"}
+{"id":"test236","category":"concepts","kind":"topic","action":"find","topic_copied":"green or yellow","topic_inferred":"green vs yellow classification"}
+{"id":"test237","category":"coding","kind":"topic","action":"explain","topic_copied":"sets and lists in Python","topic_inferred":"Python sets vs lists"}
+{"id":"test238","category":"coding","kind":"topic","action":"create","topic_copied":"hello world program in Python","topic_inferred":"Python hello world"}
+{"id":"test239","category":"concepts","kind":"topic","action":"suggest","topic_copied":"getting a dog","topic_inferred":"dog ownership cons"}
+{"id":"test240","category":"creative","kind":"topic","action":"create","topic_copied":"short story about a revolution","topic_inferred":"crypto dystopian story"}
+{"id":"test241","category":"entertainment","kind":"topic","action":"explain","topic_copied":"powdered snow in Minecraft","topic_inferred":"Minecraft powdered snow"}
+{"id":"test242","category":"concepts","kind":"topic","action":"find","topic_copied":"trees or bushes","topic_inferred":"fruit plant classification"}
+{"id":"test243","category":"society","kind":"topic","action":"explain","topic_copied":"Switzerland immigrate to the California","topic_inferred":"Swiss immigration to California"}
+{"id":"test244","category":"food","kind":"topic","action":"create","topic_copied":"recipe for burritos","topic_inferred":"tomato-free burrito recipe"}
+{"id":"test245","category":"coding","kind":"topic","action":"create","topic_copied":"boilerplate code for a react native app","topic_inferred":"React Native boilerplate"}
+{"id":"test246","category":"latest_info","kind":"topic","action":"find","topic_copied":"eastern standard timezone","topic_inferred":"current EST time"}
+{"id":"test247","category":"email_messages","kind":"topic","action":"create","topic_copied":"email to Oscar","topic_inferred":"email to Oscar"}
+{"id":"test248","category":"creative","kind":"topic","action":"create","topic_copied":"short play about Harry Potter","topic_inferred":"Harry Potter comedy play"}
+{"id":"test249","category":"food","kind":"topic","action":"find","topic_copied":"cake","topic_inferred":"cake ingredients"}
+{"id":"test250","category":"latest_info","kind":"topic","action":"find","topic_copied":"table at ihop","topic_inferred":"IHOP wait time"}
+{"id":"test251","category":"general","kind":"greeting","action":"none","topic_copied":"","topic_inferred":""}
+{"id":"test252","category":"study","kind":"topic","action":"suggest","topic_copied":"english writing, math, history, chemistry, physics","topic_inferred":"school subject difficulty"}
+{"id":"test253","category":"personal_finance","kind":"topic","action":"suggest","topic_copied":"next stock market crash","topic_inferred":"next stock market crash"}
+{"id":"test254","category":"concepts","kind":"topic","action":"find","topic_copied":"earth","topic_inferred":"age of Earth"}
+{"id":"test255","category":"general","kind":"topic","action":"explain","topic_copied":"made you","topic_inferred":"assistant creator and purpose"}
+{"id":"test256","category":"personal_support","kind":"topic","action":"explain","topic_copied":"in love","topic_inferred":"being in love"}
+{"id":"test257","category":"business_tax","kind":"topic","action":"suggest","topic_copied":"confectionary business","topic_inferred":"confectionery business machinery"}
+{"id":"test258","category":"study","kind":"topic","action":"find","topic_copied":"university of London","topic_inferred":"University of London schools"}
+{"id":"test259","category":"health","kind":"topic","action":"explain","topic_copied":"mRNA shots for COVID","topic_inferred":"mRNA vs vector vaccines"}
+{"id":"test260","category":"language","kind":"topic","action":"find","topic_copied":"thank somebody in italian","topic_inferred":"saying thanks in Italian"}
+{"id":"test261","category":"entertainment","kind":"topic","action":"find","topic_copied":"extinct houses","topic_inferred":"ASOIAF extinct houses"}
+{"id":"test262","category":"latest_info","kind":"topic","action":"find","topic_copied":"oscars India won this year 2023","topic_inferred":"India 2023 Oscar wins"}
+{"id":"test263","category":"creative","kind":"topic","action":"create","topic_copied":"story about people suffering in World War 2","topic_inferred":"World War 2 story"}
+{"id":"test264","category":"creative","kind":"topic","action":"create","topic_copied":"conversation between a boyfriend and girlfriend","topic_inferred":"couple conversation script"}
+{"id":"test265","category":"food","kind":"topic","action":"create","topic_copied":"recipe on how to make beef stew","topic_inferred":"beef stew recipe"}
+{"id":"test266","category":"my_account","kind":"topic","action":"do","topic_copied":"credit card points","topic_inferred":"convert credit card points"}
+{"id":"test267","category":"coding","kind":"topic","action":"create","topic_copied":"function in Javascript","topic_inferred":"JavaScript date format function"}
+{"id":"test268","category":"math_reasoning","kind":"topic","action":"find","topic_copied":"two dimensional or three dimensional","topic_inferred":"2D vs 3D shapes"}
+{"id":"test269","category":"general","kind":"unclear","action":"explain","topic_copied":"","topic_inferred":""}
+{"id":"test270","category":"travel","kind":"topic","action":"suggest","topic_copied":"famous breweries in Seattle","topic_inferred":"Seattle breweries"}
+{"id":"test271","category":"general","kind":"topic","action":"find","topic_copied":"your name","topic_inferred":"assistant name"}
+{"id":"test272","category":"travel","kind":"topic","action":"do","topic_copied":"flight from texas to new york","topic_inferred":"flight Texas to NY"}
+{"id":"test273","category":"sports","kind":"topic","action":"explain","topic_copied":"catch a smallmouth bass","topic_inferred":"smallmouth bass fishing"}
+{"id":"test274","category":"creative","kind":"topic","action":"create","topic_copied":"Seinfeld scene","topic_inferred":"Seinfeld scene"}
+{"id":"test275","category":"ideas","kind":"topic","action":"suggest","topic_copied":"child's Birthday Party","topic_inferred":"child's birthday party ideas"}
+{"id":"test276","category":"my_account","kind":"topic","action":"find","topic_copied":"my paycheck","topic_inferred":"paycheck date"}
+{"id":"test277","category":"entertainment","kind":"topic","action":"find","topic_copied":"Jaws","topic_inferred":"Jaws true story"}
+{"id":"test278","category":"society","kind":"topic","action":"find","topic_copied":"Treaty of Versailles","topic_inferred":"Treaty of Versailles date"}
+{"id":"test279","category":"entertainment","kind":"topic","action":"explain","topic_copied":"song Viva la vida","topic_inferred":"Viva la Vida meaning"}
+{"id":"test280","category":"creative","kind":"topic","action":"create","topic_copied":"Daxflame style blog","topic_inferred":"Daxflame style blog post"}
+{"id":"test281","category":"entertainment","kind":"topic","action":"find","topic_copied":"original lead singer of the band Linkin Park","topic_inferred":"original Linkin Park singer"}
+{"id":"test282","category":"tech_help","kind":"topic","action":"explain","topic_copied":"install Firefox and set it as default","topic_inferred":"installing Firefox on Windows"}
+{"id":"test283","category":"health","kind":"topic","action":"suggest","topic_copied":"protect my eyes","topic_inferred":"eye protection from screens"}
+{"id":"test284","category":"business_tax","kind":"topic","action":"find","topic_copied":"tax","topic_inferred":"taxes owed"}
+{"id":"test285","category":"general","kind":"topic","action":"suggest","topic_copied":"broken ski lift or a broken elevator","topic_inferred":"ski lift vs elevator"}
+{"id":"test286","category":"coding","kind":"topic","action":"create","topic_copied":"POSIX-shellscript to convert Celsius to Kelvin","topic_inferred":"Celsius to Kelvin shellscript"}
+{"id":"test287","category":"email_messages","kind":"topic","action":"create","topic_copied":"fan mail letter","topic_inferred":"Spanish Doraemon fan letter"}
+{"id":"test288","category":"general","kind":"topic","action":"find","topic_copied":"funding capital","topic_inferred":"assistant funding capital"}
+{"id":"test289","category":"concepts","kind":"topic","action":"suggest","topic_copied":"pouring concrete during freezing weather","topic_inferred":"cold weather concrete pouring"}
+{"id":"test290","category":"business_tax","kind":"topic","action":"create","topic_copied":"whitepaper for our Decentralized hedge fund - Kunji","topic_inferred":"Kunji hedge fund whitepaper"}
+{"id":"test291","category":"spirituality","kind":"topic","action":"explain","topic_copied":"restrainer from the bible","topic_inferred":"biblical restrainer simulation"}
+{"id":"test292","category":"ideas","kind":"topic","action":"suggest","topic_copied":"activities during winter","topic_inferred":"winter activities"}
+{"id":"test293","category":"concepts","kind":"topic","action":"explain","topic_copied":"name of a familiar object","topic_inferred":"age-related word recall"}
+{"id":"test294","category":"my_account","kind":"follow_up","action":"find","topic_copied":"credit limit","topic_inferred":"credit limit"}
+{"id":"test295","category":"concepts","kind":"topic","action":"explain","topic_copied":"acoustic metamaterial","topic_inferred":"acoustic metamaterial hologram"}
+{"id":"test296","category":"food","kind":"topic","action":"suggest","topic_copied":"recipes","topic_inferred":"onion and carrot recipes"}
+{"id":"test297","category":"entertainment","kind":"topic","action":"find","topic_copied":"characters on The X-Files","topic_inferred":"X-Files black oil survivors"}
+{"id":"test298","category":"concepts","kind":"topic","action":"explain","topic_copied":"denim","topic_inferred":"denim composition and origin"}
+{"id":"test299","category":"health","kind":"topic","action":"suggest","topic_copied":"longevity","topic_inferred":"key to longevity"}
+{"id":"test300","category":"creative","kind":"topic","action":"create","topic_copied":"joke about women","topic_inferred":"joke about women"}
