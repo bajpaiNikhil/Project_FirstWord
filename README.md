@@ -46,6 +46,13 @@ ONNX Runtime's official builds report usage to Microsoft by default. The app rem
 reporting component, and both the app and `export_phone` set `ORT_DISABLE_TELEMETRY=1`.
 
 ## Version 2: what the message is about, and a memory for the chat
+<p align="center">
+  <img src="media/demo_v2.gif" width="400" alt="The firstword v2 app: after a question about making pasta, 'make it spicier' is answered about the pasta. After 'plan a trip to goa' the remembered subject changes, and 'make it cheaper' is answered about the trip.">
+</p>
+
+The v2 side app, fully offline. "Make it spicier" and "make it cheaper" don't say what "it" is, so the app uses the subject it remembers.
+*Recorded on an emulator.*
+
 Version 1 (the demo above) names one category. Version 2 reads four things from a message, in one pass of one small model:
 
 | It reads | Choices | "fix my python code for sorting a list" |
@@ -80,16 +87,28 @@ The opening line is a fixed template filled with the topic: "Working on python c
 | Follow-ups found, 500 pairs of messages from real chats | 172 of 240 (9 false alarms in the other 260) |
 | Right category inside a chat, same 500 pairs | 68.6% |
 | Phone and Python give the same answer | 531 of 531 |
-| Time on the phone (Snapdragon 8+ Gen 1), median | 14.5 ms, or 23 ms when it reads the previous message too |
 
 These tests were also run on earlier versions during development, so expect slightly lower numbers on new messages.
-The times come from a quick check, not the full benchmark used for version 1.
+
+**How fast is it?** Measured on the same phone and in the same way as version 1 (Snapdragon 8+ Gen 1):
+
+| | Version 1 | Version 2 |
+|---|---|---|
+| While typing, message read alone, median | 10.7 ms | 12.4 ms |
+| While typing in a chat, median | – | 26.2 ms |
+| While typing in a chat, slowest 5% take longer than | – | 36.9 ms |
+| Load the model | 252 ms | 206 ms |
+| Memory added by the model, after 1,000 runs | 130 MB | 131 MB |
+| Battery temperature change, 10 minutes of typing | -0.5 °C | 0.0 °C |
+
+In that 10-minute test, version 2 became about 7 ms slower after the sixth minute. The phone reported no overheating, and the cause is not known yet.
+All numbers: `results/phone_v2/summary.csv`.
 
 **Where it still fails**
 - It misses more than a quarter of follow-ups. After "plan a trip to goa", it takes "what if it rains" as a new topic.
 - Some topics are too long, such as "laptop is good for video editing".
 - It is tuned for English. Hinglish often works, but less reliably.
-- The model file is 91 MB. A smaller 8-bit version has not been made yet.
+- The model file is 91 MB. An 8-bit version is 23 MB and twice as fast, but finds fewer follow-ups (163 instead of 172 of 240), so the app uses the full one.
 
 **Try it.** The side app is in `v2/check100/phone_app/`, with its own README. It installs next to the demo app.
 The code is in `src/firstword/v2/`, and `v2/NIGHT_LOG.md` tells the story of each training round.

@@ -213,3 +213,13 @@ This choice came after the sealed long chats were opened, so `avg_p2` has no unt
 | Long chats with a small word mistyped: follow-ups found (65) | 40 | 42 (could be luck) |
 
 So the typo gain is clear on the practice messages (+29 of 369) but small on the long chats. Installed in the side app: phone and Python agree on 531 of 531; 14.5 ms alone, about 23 ms when it looks back.
+
+## Step 17: the full phone benchmark
+Same method as version 1, plus typing in a real chat and the 8-bit model. Table: `results/phone_v2/summary.csv`.
+- Typing, message alone: 12.4 ms (version 1: 10.7). In a chat: 26.2 ms, because half-typed messages make it look back 86% of the time. The 23 ms in step 16 was a quick check and too low.
+- Load 206 ms. Memory added by the model 131 MB. Battery 31.6 °C before and after 10 minutes of typing.
+- Open question: after minute 6 of that test, runs on messages of the same length took about 7 ms longer. Battery temperature and the phone's thermal status did not move. Seen once. Version 1 did not show it.
+- 8-bit: 23 MB, 3.3 ms instead of 6.7. Main exam category 323 -> 316 of 400 (luck 0.21), category in the chat 343 -> 330 of 500 (luck 0.04), follow-ups 172 -> 163 of 240 (luck 0.06). Not used.
+
+## Step 18: a script to make data on another computer
+`v2/make_data/make_data.py` asks any local LLM for pairs and single messages, then labels them in a separate step. Tried here with Qwen only.

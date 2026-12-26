@@ -85,9 +85,9 @@ fun Answerer.read(text: String, previous: String?): Read {
 }
 
 /** Mirrors firstword/v2/decode.py rule for rule. */
-class V2(modelPath: String, vocab: List<String>, private val spec: JSONObject) : Answerer, AutoCloseable {
+class V2(modelPath: String, vocab: List<String>, private val spec: JSONObject, threads: Int = 2) : Answerer, AutoCloseable {
     private val env = OrtEnvironment.getEnvironment().apply { setTelemetry(false) }
-    private val session = OrtSession.SessionOptions().use { it.setIntraOpNumThreads(2); env.createSession(modelPath, it) }
+    private val session = OrtSession.SessionOptions().use { it.setIntraOpNumThreads(threads); env.createSession(modelPath, it) }
     private val tokenizer = OffsetWordPiece(vocab, spec.getInt("max_tokens"))
     private val categories = spec.getJSONArray("categories").strings()
     private val kinds = spec.getJSONArray("kinds").strings()

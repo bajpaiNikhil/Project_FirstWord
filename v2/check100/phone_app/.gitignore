@@ -3,3 +3,4 @@ build/
 .kotlin/
 local.properties
 app/src/main/assets/
+app/src/benchmark/assets/

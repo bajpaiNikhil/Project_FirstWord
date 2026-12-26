@@ -1,0 +1,4 @@
+{"measured": "2026-12-25", "model": "CPH2413", "chip": "SM8475", "android": "15",
+ "build": "CPH2413_15.0.0.1901(EX01)", "app_build": "benchmark (release, not debuggable)",
+ "onnxruntime": "1.32.0", "model_id": "5a764dece95e",
+ "threads": 2, "battery_percent_at_start": 100, "battery_c_at_start": 31}

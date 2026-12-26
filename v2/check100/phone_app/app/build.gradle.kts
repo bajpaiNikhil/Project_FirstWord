@@ -13,7 +13,14 @@ android {
         versionName = "1.0"
         ndk { abiFilters += "arm64-v8a" }
     }
-    buildTypes { release { signingConfig = signingConfigs.getByName("debug") } }
+    buildTypes {
+        release { signingConfig = signingConfigs.getByName("debug") }
+        create("benchmark") {
+            initWith(getByName("release"))
+            matchingFallbacks += "release"
+            applicationIdSuffix = ".bench"
+        }
+    }
     buildFeatures { compose = true }
     androidResources { noCompress += "onnx" }
 }

@@ -19,7 +19,7 @@ import org.json.JSONObject
 import java.io.File
 
 /** Copies the model out of the app once per install, then opens it. */
-fun loadV2(context: Context): V2 {
+fun loadV2(context: Context, threads: Int = 2): V2 {
     Os.setenv("ORT_DISABLE_TELEMETRY", "1", true)
     val installed = context.packageManager.getPackageInfo(context.packageName, 0).lastUpdateTime
     val model = File(context.noBackupFilesDir, "chat-$installed.onnx")
@@ -30,7 +30,7 @@ fun loadV2(context: Context): V2 {
         check(part.renameTo(model))
     }
     val vocab = context.assets.open("vocab.txt").bufferedReader().use { it.readLines() }
-    return V2(model.path, vocab, JSONObject(context.assets.open("spec.json").bufferedReader().use { it.readText() }))
+    return V2(model.path, vocab, JSONObject(context.assets.open("spec.json").bufferedReader().use { it.readText() }), threads)
 }
 
 class ChatActivity : ComponentActivity() {

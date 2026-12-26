@@ -1,0 +1,82 @@
+what,measure,value,unit
+"while typing, 1 threads",p50,17.7624,ms
+"while typing, 1 threads",p95,24.5132,ms
+"while typing, 1 threads",p99,32.1185,ms
+"while typing, 2 threads",p50,12.3575,ms
+"while typing, 2 threads",p95,17.0373,ms
+"while typing, 2 threads",p99,20.3843,ms
+"while typing, 4 threads",p50,12.4739,ms
+"while typing, 4 threads",p95,20.786,ms
+"while typing, 4 threads",p99,25.5219,ms
+"in a chat, all",p50,26.2281,ms
+"in a chat, all",p95,36.8889,ms
+"in a chat, all",p99,40.8656,ms
+"in a chat, all",looked back,0.8632,share
+"in a chat, looked back",p50,27.6611,ms
+"in a chat, looked back",p95,37.3759,ms
+"in a chat, looked back",p99,41.2921,ms
+"in a chat, did not look back",p50,12.5548,ms
+"in a chat, did not look back",p95,17.2545,ms
+"in a chat, did not look back",p99,18.0066,ms
+"in a chat, whole message typed",p50,26.8972,ms
+"in a chat, whole message typed",p95,40.5072,ms
+"in a chat, whole message typed",p99,43.6276,ms
+"back to back, 1 threads",p50,7.4566,ms
+"back to back, 1 threads",p95,11.3628,ms
+"back to back, 1 threads",p99,13.7244,ms
+"back to back, 2 threads",p50,5.368,ms
+"back to back, 2 threads",p95,8.0277,ms
+"back to back, 2 threads",p99,9.6331,ms
+"back to back, 4 threads",p50,3.9582,ms
+"back to back, 4 threads",p95,5.6142,ms
+"back to back, 4 threads",p99,6.9855,ms
+"first launch, copies the model",once,685.0784,ms
+model load in a fresh process,median,205.5873,ms
+model load in a fresh process,slowest,246.4548,ms
+"memory, bare process",before load,32.4413,MB
+"memory, bare process",after load,206.6893,MB
+"memory, bare process",after 1000 runs,163.5441,MB
+"memory, bare process",added by the model after load,174.2479,MB
+"memory, bare process",added by the model after 1000 runs,131.1027,MB
+10 min idle,battery at start,31.4,°C
+10 min idle,battery change,0.2,°C
+10 min idle,battery peak,31.8,°C
+10 min idle,worst thermal status (0 = none),0.0,level
+10 min typing,battery at start,31.6,°C
+10 min typing,battery change,0.0,°C
+10 min typing,battery peak,31.6,°C
+10 min typing,worst thermal status (0 = none),0.0,level
+10 min typing,messages scored,3001.0,runs
+10 min typing,p50 first minute,26.5667,ms
+10 min typing,p50 last minute,31.9827,ms
+10 min typing,p95 whole run,50.2975,ms
+full,"main exam, category",0.8075,share
+full,"main exam, kind",0.9675,share
+full,"main exam, action",0.78,share
+full,"main exam, topic",0.77,share
+full,"first sealed set, category",0.73,share
+full,"first sealed set, kind",0.9367,share
+full,"first sealed set, action",0.7533,share
+full,"chat pairs, category in the chat",0.686,share
+full,"chat pairs, follow-ups found",0.7167,share
+full,"chat pairs, others left alone",0.9654,share
+"full, back to back, one run",p50,6.6849,ms
+"full, back to back, one run",p95,14.0004,ms
+"full, back to back, one run",p99,18.515,ms
+int8,"main exam, category",0.79,share
+int8,"main exam, kind",0.965,share
+int8,"main exam, action",0.7625,share
+int8,"main exam, topic",0.7597,share
+int8,"first sealed set, category",0.7267,share
+int8,"first sealed set, kind",0.9433,share
+int8,"first sealed set, action",0.7533,share
+int8,"chat pairs, category in the chat",0.66,share
+int8,"chat pairs, follow-ups found",0.6792,share
+int8,"chat pairs, others left alone",0.9538,share
+"int8, back to back, one run",p50,3.3385,ms
+"int8, back to back, one run",p95,6.6795,ms
+"int8, back to back, one run",p99,8.2617,ms
+int8 gives the same answer as full,category,0.8967,share
+int8 gives the same answer as full,kind,0.9717,share
+int8 gives the same answer as full,action,0.91,share
+int8 gives the same answer as full,topic,0.8283,share
