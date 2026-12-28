@@ -1,0 +1,221 @@
+{
+  "generated_at": "2026-12-26T15:20:36Z",
+  "teacher_model": "openai/DeepSeek-V4.1-Flash-1214",
+  "rubric_version": "v2-synth-pilot-2026-12-26",
+  "seed": 13,
+  "votes_per_row": 2,
+  "pilot_total": 100,
+  "accepted": 100,
+  "attempts": 115,
+  "rejected": 15,
+  "rounds": 6,
+  "slot_plan": {
+    "category": {
+      "business_tax": 3,
+      "career": 3,
+      "coding": 3,
+      "concepts": 3,
+      "creative": 3,
+      "data_sheets": 3,
+      "document_generation": 2,
+      "email_messages": 3,
+      "entertainment": 2,
+      "farming": 2,
+      "file_analysis": 2,
+      "food": 3,
+      "general": 8,
+      "health": 3,
+      "ideas": 2,
+      "image_generation": 2,
+      "language": 3,
+      "latest_info": 3,
+      "legal": 3,
+      "math_reasoning": 7,
+      "my_account": 3,
+      "personal_finance": 3,
+      "personal_support": 4,
+      "planning": 3,
+      "shopping": 3,
+      "society": 2,
+      "spirituality": 2,
+      "sports": 2,
+      "study": 3,
+      "tech_help": 3,
+      "travel": 3,
+      "urgent": 3,
+      "writing": 3
+    },
+    "action": {
+      "create": 12,
+      "do": 8,
+      "edit": 10,
+      "explain": 12,
+      "find": 12,
+      "fix": 10,
+      "none": 10,
+      "solve": 7,
+      "suggest": 10,
+      "summarize": 9
+    },
+    "kind": {
+      "follow_up": 15,
+      "greeting": 8,
+      "topic": 67,
+      "unclear": 10
+    },
+    "language": {
+      "english": 70,
+      "hinglish": 30
+    },
+    "hinglish_mode": {
+      "english_matrix": 12,
+      "hindi_matrix": 12,
+      "roman_hindi": 6
+    },
+    "noise_profile": {
+      "clean": 25,
+      "heavy": 10,
+      "light": 45,
+      "typo": 20
+    },
+    "pair_subtype": {
+      "change": 4,
+      "detail": 4,
+      "hidden": 7
+    }
+  },
+  "accepted_counts": {
+    "category": {
+      "business_tax": 3,
+      "career": 3,
+      "coding": 3,
+      "concepts": 2,
+      "creative": 2,
+      "data_sheets": 2,
+      "document_generation": 2,
+      "email_messages": 5,
+      "entertainment": 2,
+      "farming": 2,
+      "file_analysis": 6,
+      "food": 2,
+      "general": 10,
+      "health": 2,
+      "ideas": 4,
+      "language": 3,
+      "latest_info": 2,
+      "legal": 3,
+      "math_reasoning": 7,
+      "my_account": 1,
+      "personal_finance": 4,
+      "personal_support": 3,
+      "planning": 5,
+      "shopping": 3,
+      "society": 2,
+      "study": 2,
+      "tech_help": 3,
+      "travel": 4,
+      "urgent": 4,
+      "writing": 4
+    },
+    "chat_category": {
+      "business_tax": 3,
+      "career": 3,
+      "coding": 3,
+      "concepts": 2,
+      "creative": 2,
+      "data_sheets": 2,
+      "document_generation": 2,
+      "email_messages": 5,
+      "entertainment": 2,
+      "farming": 2,
+      "file_analysis": 6,
+      "food": 2,
+      "general": 10,
+      "health": 2,
+      "ideas": 4,
+      "language": 3,
+      "latest_info": 2,
+      "legal": 3,
+      "math_reasoning": 7,
+      "my_account": 1,
+      "personal_finance": 4,
+      "personal_support": 3,
+      "planning": 5,
+      "shopping": 3,
+      "society": 2,
+      "study": 2,
+      "tech_help": 3,
+      "travel": 4,
+      "urgent": 4,
+      "writing": 4
+    },
+    "kind": {
+      "follow_up": 15,
+      "greeting": 9,
+      "topic": 68,
+      "unclear": 8
+    },
+    "action": {
+      "create": 11,
+      "do": 7,
+      "edit": 10,
+      "explain": 11,
+      "find": 10,
+      "fix": 12,
+      "none": 10,
+      "solve": 7,
+      "suggest": 11,
+      "summarize": 11
+    },
+    "language": {
+      "english": 70,
+      "hinglish": 30
+    },
+    "hinglish_mode": {
+      "english_matrix": 12,
+      "hindi_matrix": 12,
+      "roman_hindi": 6
+    },
+    "noise_profile": {
+      "clean": 25,
+      "heavy": 10,
+      "light": 45,
+      "typo": 20
+    },
+    "pair_subtype": {
+      "change": 4,
+      "detail": 4,
+      "hidden": 7
+    }
+  },
+  "rejected_reasons": {
+    "label_missing": 1,
+    "no_consensus": 5,
+    "too_little_hinglish": 9
+  },
+  "consensus_rate": 1.0,
+  "target_match_rate": 0.69,
+  "re_bucketed_rows": 31,
+  "needs_review_rows": 38,
+  "blind_disagreement_rows": 14,
+  "target_mismatch_reasons": {
+    "action": 8,
+    "category": 17,
+    "chat_category": 19,
+    "kind": 5,
+    "topic_empty": 2,
+    "unclear_topic_nonempty": 3
+  },
+  "limitations": [
+    "Pilot: 100 rows cover all 33 categories and all 10 actions globally, not every category x action cell.",
+    "One teacher model was served in this environment; blind action consensus uses two passes of that model; target mismatches are re-bucketed and flagged per strategy §7.",
+    "A human review of the 100 rows is the human gate before scaling or training integration.",
+    "Data.py/pair.py training integration is not part of this pilot."
+  ],
+  "files": {
+    "jsonl": "v2/make_data/pilot/synthetic_100.jsonl",
+    "review": "v2/make_data/pilot/review.md",
+    "rejected": "v2/make_data/pilot/rejected.jsonl",
+    "summary": "v2/make_data/pilot/summary.json"
+  }
+}
