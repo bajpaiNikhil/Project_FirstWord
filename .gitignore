@@ -31,6 +31,10 @@ work/*
 !work/clean/
 !work/subtopics.json
 
+# Kept: generated synthetic dataset (accepted rows, rejected attempts, run summary)
+!work/synthetic/
+!work/synthetic/**
+
 # Kept on this Mac only: article drafts and design notes
 /articles/
 /docs/

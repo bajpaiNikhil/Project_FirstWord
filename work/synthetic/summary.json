@@ -1,0 +1,231 @@
+{
+  "generated_at": "2026-12-28T11:26:22Z",
+  "teacher_model": "deepseek-v4.1-flash",
+  "rubric_version": "v2-synth-scale-2026-12-27",
+  "seed": 13,
+  "votes_per_row": 2,
+  "target_total": 25000,
+  "accepted": 25000,
+  "rejected_attempts": 4981,
+  "waves": 372,
+  "elapsed_seconds": 53580.9,
+  "finished": true,
+  "target_quotas": {
+    "category": {
+      "creative": 750,
+      "my_account": 750,
+      "entertainment": 500,
+      "file_analysis": 500,
+      "planning": 750,
+      "math_reasoning": 1750,
+      "data_sheets": 750,
+      "personal_support": 1000,
+      "society": 500,
+      "latest_info": 750,
+      "business_tax": 750,
+      "tech_help": 750,
+      "language": 750,
+      "study": 750,
+      "sports": 500,
+      "shopping": 750,
+      "food": 750,
+      "farming": 500,
+      "general": 2000,
+      "health": 750,
+      "concepts": 750,
+      "personal_finance": 750,
+      "image_generation": 500,
+      "ideas": 500,
+      "spirituality": 500,
+      "legal": 750,
+      "travel": 750,
+      "urgent": 750,
+      "writing": 750,
+      "coding": 750,
+      "email_messages": 750,
+      "career": 750,
+      "document_generation": 500
+    },
+    "action": {
+      "create": 3000,
+      "fix": 2500,
+      "summarize": 2250,
+      "explain": 3000,
+      "do": 2000,
+      "solve": 1750,
+      "edit": 2500,
+      "suggest": 2500,
+      "find": 3000,
+      "none": 2500
+    },
+    "kind": {
+      "follow_up": 3750,
+      "topic": 16750,
+      "greeting": 2000,
+      "unclear": 2500
+    },
+    "language": {
+      "english": 17500,
+      "hinglish": 7500
+    },
+    "hinglish_mode": {
+      "roman_hindi": 1500,
+      "english_matrix": 3000,
+      "hindi_matrix": 3000
+    },
+    "noise_profile": {
+      "light": 11250,
+      "clean": 6250,
+      "typo": 5000,
+      "heavy": 2500
+    },
+    "pair_subtype": {
+      "hidden": 1750,
+      "detail": 1000,
+      "change": 1000
+    }
+  },
+  "accepted_counts": {
+    "category": {
+      "business_tax": 823,
+      "career": 697,
+      "coding": 731,
+      "concepts": 571,
+      "creative": 521,
+      "data_sheets": 605,
+      "document_generation": 97,
+      "email_messages": 994,
+      "entertainment": 132,
+      "farming": 96,
+      "file_analysis": 1975,
+      "food": 684,
+      "general": 2095,
+      "health": 354,
+      "ideas": 494,
+      "image_generation": 525,
+      "language": 671,
+      "latest_info": 729,
+      "legal": 746,
+      "math_reasoning": 1788,
+      "my_account": 575,
+      "personal_finance": 571,
+      "personal_support": 1010,
+      "planning": 1029,
+      "shopping": 753,
+      "society": 92,
+      "spirituality": 432,
+      "sports": 455,
+      "study": 803,
+      "tech_help": 1091,
+      "travel": 821,
+      "urgent": 752,
+      "writing": 1288
+    },
+    "chat_category": {
+      "business_tax": 824,
+      "career": 698,
+      "coding": 731,
+      "concepts": 555,
+      "creative": 535,
+      "data_sheets": 642,
+      "document_generation": 103,
+      "email_messages": 1015,
+      "entertainment": 133,
+      "farming": 96,
+      "file_analysis": 1975,
+      "food": 692,
+      "general": 2002,
+      "health": 352,
+      "ideas": 492,
+      "image_generation": 525,
+      "language": 667,
+      "latest_info": 729,
+      "legal": 787,
+      "math_reasoning": 1788,
+      "my_account": 612,
+      "personal_finance": 589,
+      "personal_support": 1010,
+      "planning": 1024,
+      "shopping": 752,
+      "society": 92,
+      "spirituality": 470,
+      "sports": 455,
+      "study": 814,
+      "tech_help": 1067,
+      "travel": 821,
+      "urgent": 752,
+      "writing": 1201
+    },
+    "kind": {
+      "follow_up": 3613,
+      "greeting": 1774,
+      "topic": 18119,
+      "unclear": 1494
+    },
+    "action": {
+      "create": 2484,
+      "do": 1851,
+      "edit": 2764,
+      "explain": 2449,
+      "find": 3076,
+      "fix": 2839,
+      "none": 2302,
+      "solve": 1798,
+      "suggest": 2977,
+      "summarize": 2460
+    },
+    "language": {
+      "english": 17774,
+      "hinglish": 7226
+    },
+    "hinglish_mode": {
+      "english_matrix": 2857,
+      "hindi_matrix": 2875,
+      "roman_hindi": 1494
+    },
+    "noise_profile": {
+      "clean": 6190,
+      "heavy": 2538,
+      "light": 11215,
+      "typo": 5057
+    },
+    "pair_subtype": {
+      "change": 988,
+      "detail": 1028,
+      "hidden": 1771
+    }
+  },
+  "coverage": {
+    "missing_categories": [],
+    "missing_actions": [],
+    "missing_kinds": []
+  },
+  "rejected_reasons": {
+    "duplicate": 3761,
+    "exam_collision": 2,
+    "label_missing": 200,
+    "no_consensus": 513,
+    "too_little_hinglish": 505
+  },
+  "token_usage": {
+    "labeller": {
+      "calls": 1765,
+      "prompt_tokens": 5149816,
+      "completion_tokens": 15328768,
+      "total_tokens": 20478584,
+      "reasoning_tokens": 13686742
+    },
+    "writer": {
+      "calls": 753,
+      "prompt_tokens": 6179418,
+      "completion_tokens": 4991591,
+      "total_tokens": 11171009,
+      "reasoning_tokens": 4235551
+    }
+  },
+  "files": {
+    "jsonl": "work/synthetic/synthetic.jsonl",
+    "rejected": "work/synthetic/rejected.jsonl",
+    "summary": "work/synthetic/summary.json"
+  }
+}
